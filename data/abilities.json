@@ -1,0 +1,1062 @@
+[
+ {
+  "id": "blue_bomb",
+  "name": "Blue Bomb",
+  "category": "bomb",
+  "color": "blue",
+  "cooldown": 8.0,
+  "retry": 4.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Collects 10 pollen (+10% per level) from 13 blue flowers.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "blue_bomb_plus",
+  "name": "Blue Bomb+",
+  "category": "bomb",
+  "color": "blue",
+  "cooldown": 8.0,
+  "retry": 4.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Collects 10 pollen (+10% per level) from 29 blue flowers.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "red_bomb",
+  "name": "Red Bomb",
+  "category": "bomb",
+  "color": "red",
+  "cooldown": 8.0,
+  "retry": 4.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Collects 10 pollen (+10% per level) from 13 red flowers.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "red_bomb_plus",
+  "name": "Red Bomb+",
+  "category": "bomb",
+  "color": "red",
+  "cooldown": 8.0,
+  "retry": 4.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Collects 10 pollen (+10% per level) from 29 red flowers.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "buzz_bomb",
+  "name": "Buzz Bomb",
+  "category": "bomb",
+  "color": "colorless",
+  "cooldown": 8.0,
+  "retry": 4.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Collects 7 pollen (+10% per level) from 13 flowers.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "buzz_bomb_plus",
+  "name": "Buzz Bomb+",
+  "category": "bomb",
+  "color": "colorless",
+  "cooldown": 8.0,
+  "retry": 4.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Collects 7 pollen (+10% per level) from 29 flowers.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "blue_boost",
+  "name": "Blue Boost",
+  "category": "boost",
+  "color": "blue",
+  "cooldown": 4.5,
+  "retry": 4.5,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "x1.2 blue pollen per stack, up to x3 at 10, 15 s.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "red_boost",
+  "name": "Red Boost",
+  "category": "boost",
+  "color": "red",
+  "cooldown": 4.5,
+  "retry": 4.5,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "x1.2 red pollen per stack, up to x3 at 10, 15 s.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "white_boost",
+  "name": "White Boost",
+  "category": "boost",
+  "color": "colorless",
+  "cooldown": 4.5,
+  "retry": 4.5,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "x1.2 white pollen per stack, up to x3 at 10, 15 s.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "haste",
+  "name": "Haste",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 4.5,
+  "retry": 4.5,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": true,
+  "idle": true,
+  "text": "x1.1 player movespeed per stack, up to 10, 20 s. Does not speed up bees.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "focus",
+  "name": "Focus",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 4.5,
+  "retry": 4.5,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "+3% critical chance per stack, up to 10, 20 s.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "rage",
+  "name": "Rage",
+  "category": "other",
+  "color": "red",
+  "cooldown": 50.0,
+  "retry": 15.0,
+  "chance": 1.0,
+  "lifespan": 24.0,
+  "gather": false,
+  "battle": true,
+  "idle": false,
+  "text": "+1 bee attack per stack. No direct honey effect.",
+  "modelled": "none",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "token_link",
+  "name": "Token Link",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 5.0,
+  "retry": 5.0,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "Collects every other ability token on the field.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "pollen_mark",
+  "name": "Pollen Mark",
+  "category": "mark",
+  "color": "colorless",
+  "cooldown": 20.0,
+  "retry": 5.0,
+  "chance": 0.25,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "x1.5 pollen while standing in it, up to x2.5 with 3 linked marks. 7 s (+0.2 s per level), 14 studs.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "pollen_mark_plus",
+  "name": "Pollen Mark+",
+  "category": "mark",
+  "color": "colorless",
+  "cooldown": 20.0,
+  "retry": 5.0,
+  "chance": 0.25,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Pollen Mark, 8 s (+0.25 s per level), 18 studs.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "honey_mark",
+  "name": "Honey Mark",
+  "category": "mark",
+  "color": "colorless",
+  "cooldown": 20.0,
+  "retry": 5.0,
+  "chance": 0.25,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "x1.25 convert rate and 2 conversion links in the field, up to x1.75 and 6 links. 7 s (+0.2 s per level).",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "honey_mark_plus",
+  "name": "Honey Mark+",
+  "category": "mark",
+  "color": "colorless",
+  "cooldown": 20.0,
+  "retry": 5.0,
+  "chance": 0.25,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Honey Mark, 8 s (+0.25 s per level), 18 studs.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "baby_love",
+  "name": "Baby Love",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 60.0,
+  "retry": 5.0,
+  "chance": 0.11111,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": true,
+  "idle": true,
+  "text": "x2 pollen, +50% loot luck, 30 s.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "melody",
+  "name": "Melody",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 45.0,
+  "retry": 15.0,
+  "chance": 0.33333,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "+100% critical power, 30 s.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "honey_gift",
+  "name": "Honey Gift",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 120.0,
+  "retry": 60.0,
+  "chance": 0.25,
+  "lifespan": 10.0,
+  "gather": true,
+  "battle": false,
+  "idle": true,
+  "text": "100 honey x level squared.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "honey_gift_plus",
+  "name": "Honey Gift+",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 120.0,
+  "retry": 60.0,
+  "chance": 0.25,
+  "lifespan": 10.0,
+  "gather": true,
+  "battle": false,
+  "idle": true,
+  "text": "250 honey x level squared.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "triangulate",
+  "name": "Triangulate",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 20.0,
+  "retry": 10.0,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "After 3 s collects tokens and 10 pollen (+2 per level) from every flower in a triangle.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "mark_surge",
+  "name": "Mark Surge",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 24.0,
+  "retry": 6.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Active marks collect 7 pollen (+10% per level) and last longer.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "inferno",
+  "name": "Inferno",
+  "category": "other",
+  "color": "red",
+  "cooldown": 30.0,
+  "retry": 5.0,
+  "chance": 0.16666,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "6 flames and 2 temporary Fire Bees for 15 s (+1 s per level).",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "flame_fuel",
+  "name": "Flame Fuel",
+  "category": "other",
+  "color": "red",
+  "cooldown": 45.0,
+  "retry": 15.0,
+  "chance": 0.33333,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "x1.5 flame duration for 15 s, and every new flame converts pollen from your bag.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "summon_frog",
+  "name": "Summon Frog",
+  "category": "other",
+  "color": "blue",
+  "cooldown": 50.0,
+  "retry": 10.0,
+  "chance": 0.25,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "A frog for 20 s (+2 s per level) that makes bubbles when it hops or collects tokens. Gifted Tadpole: 10% (+2% per level) gifted frog.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "inflate_balloons",
+  "name": "Inflate Balloons",
+  "category": "other",
+  "color": "blue",
+  "cooldown": 28.0,
+  "retry": 8.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "+5% pollen in your balloons and a Blue Balloon for 20 s (+2 s per level). Gifted: 5% (+0.5% per level) Gold Balloon.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "surprise_party",
+  "name": "Surprise Party",
+  "category": "other",
+  "color": "blue",
+  "cooldown": 360.0,
+  "retry": 15.0,
+  "chance": 0.125,
+  "lifespan": 24.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "1 Gold Balloon (+1 per 5 levels); balloons drop random tokens for a few seconds. 8 min cooldown.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "target_practice",
+  "name": "Target Practice",
+  "category": "other",
+  "color": "red",
+  "cooldown": 24.0,
+  "retry": 6.0,
+  "chance": 0.25,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "3 targets. The ones you touch are shot (29 flowers, x2 attack, more with Flame Heat) and leave Focus; the others leave Red Boost. All 3 give Precision, only the farthest gives a Precise Mark if gifted.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "fuzz_bombs",
+  "name": "Fuzz Bombs",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 20.0,
+  "retry": 10.0,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "2 fuzz bombs (+1 per 5 levels), 29 flowers each, may pollinate.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "pollen_haze",
+  "name": "Pollen Haze",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 75.0,
+  "retry": 15.0,
+  "chance": 0.16666,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "30 s haze: pollinates up to 30 flowers a second and auto-collects bombs. 3 min cooldown.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "beamstorm",
+  "name": "Beamstorm",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 20.0,
+  "retry": 10.0,
+  "chance": 0.33333,
+  "lifespan": 12.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "25 beams (+2 per level) that empty flowers at x2 pollen.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "scratch",
+  "name": "Scratch",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 12.0,
+  "retry": 6.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "7 pollen (+1 per level) from 12 flowers, raised by Tabby Love; always critical if gifted.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "tabby_love",
+  "name": "Tabby Love",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 120.0,
+  "retry": 60.0,
+  "chance": 0.2,
+  "lifespan": 16.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Permanent Tabby stack; at 1000 gives Tabby Blessing: +25% critical power, +1% critical chance, 20 s (+2 s per level).",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "fetch",
+  "name": "Fetch",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 140.0,
+  "retry": 5.0,
+  "chance": 0.5,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "A ball that collects tokens and pollen.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "puppy_love",
+  "name": "Puppy Love",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 80.0,
+  "retry": 10.0,
+  "chance": 0.2,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": false,
+  "idle": true,
+  "text": "+10% bee movespeed and +50% bee gather, 10 s (+1 s per level).",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "bear_morph",
+  "name": "Bear Morph",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 45.0,
+  "retry": 15.0,
+  "chance": 0.5,
+  "lifespan": 15.0,
+  "gather": true,
+  "battle": true,
+  "idle": true,
+  "text": "x2 pollen for 30 s; different bears multiply. Gifted: 20% Mother Bear (x2.5, x1.5 bee gather) or Science Bear.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "blue_pulse",
+  "name": "Blue Pulse",
+  "category": "other",
+  "color": "blue",
+  "cooldown": 12.0,
+  "retry": 6.0,
+  "chance": 0.25,
+  "lifespan": 12.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Hops between blue bees, 9 flowers each.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "red_pulse",
+  "name": "Red Pulse",
+  "category": "other",
+  "color": "red",
+  "cooldown": 12.0,
+  "retry": 6.0,
+  "chance": 0.25,
+  "lifespan": 12.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Hops between red bees, 9 flowers each.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "blue_bomb_sync",
+  "name": "Blue Bomb Sync",
+  "category": "other",
+  "color": "blue",
+  "cooldown": 30.0,
+  "retry": 15.0,
+  "chance": 0.33333,
+  "lifespan": 24.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "+10% blue pollen, blue bombs also take white, 30 s.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "red_bomb_sync",
+  "name": "Red Bomb Sync",
+  "category": "other",
+  "color": "red",
+  "cooldown": 30.0,
+  "retry": 15.0,
+  "chance": 0.33333,
+  "lifespan": 24.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "+10% red pollen, red bombs also take white, 30 s.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "festive_gift",
+  "name": "Festive Gift",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 480.0,
+  "retry": 30.0,
+  "chance": 0.125,
+  "lifespan": 24.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Random gifts for the server.",
+  "modelled": "none",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "glob",
+  "name": "Glob",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 6.0,
+  "retry": 3.0,
+  "chance": 0.33333,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Covers 49 flowers (81 gifted) in goo.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "gumdrop_barrage",
+  "name": "Gumdrop Barrage",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 9.0,
+  "retry": 4.0,
+  "chance": 0.25,
+  "lifespan": 4.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Covers a large area in goo.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "impale",
+  "name": "Impale",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 30.0,
+  "retry": 1.0,
+  "chance": 1.0,
+  "lifespan": 24.0,
+  "gather": false,
+  "battle": true,
+  "idle": false,
+  "text": "Battle ability. No honey effect here.",
+  "modelled": "none",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "rain_cloud",
+  "name": "Rain Cloud",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 45.0,
+  "retry": 20.0,
+  "chance": 0.5,
+  "lifespan": 24.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "A cloud in another field.",
+  "modelled": "none",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "tornado",
+  "name": "Tornado",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 80.0,
+  "retry": 10.0,
+  "chance": 0.33333,
+  "lifespan": 24.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "Spends haste stacks; collects from 49 flowers a second.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "glitch",
+  "name": "Glitch",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 60.0,
+  "retry": 10.0,
+  "chance": 0.33333,
+  "lifespan": 12.0,
+  "gather": true,
+  "battle": true,
+  "idle": false,
+  "text": "Corrupts the field for 20 s, +1 s per level: collected tokens may duplicate, and duplicated ones collect and convert more. Drives make it stronger.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "map_corruption",
+  "name": "Map Corruption",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 360.0,
+  "retry": 15.0,
+  "chance": 0.125,
+  "lifespan": 24.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "Corrupts a random field. Only its effect on your own field would matter, so it is left out.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "mind_hack",
+  "name": "Mind Hack",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 90.0,
+  "retry": 2.0,
+  "chance": 0.33333,
+  "lifespan": 16.0,
+  "gather": false,
+  "battle": true,
+  "idle": false,
+  "text": "Battle ability. It only drops while your bees fight.",
+  "modelled": "none",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "festive_mark",
+  "name": "Festive Mark",
+  "category": "mark",
+  "color": "colorless",
+  "cooldown": 300.0,
+  "retry": 30.0,
+  "chance": 0.16667,
+  "lifespan": 16.0,
+  "gather": true,
+  "battle": false,
+  "idle": true,
+  "text": "Several buffs while inside.",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "snowglobe_shake",
+  "name": "Snowglobe Shake",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 300.0,
+  "retry": 30.0,
+  "chance": 0.16667,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": true,
+  "idle": true,
+  "text": "x1.25 capacity snowflake buff (beequip only).",
+  "modelled": "simplified",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "inspire",
+  "name": "Inspire",
+  "category": "other",
+  "color": "colorless",
+  "cooldown": 60.0,
+  "retry": 5.0,
+  "chance": 0.01,
+  "lifespan": 8.0,
+  "gather": true,
+  "battle": false,
+  "idle": false,
+  "text": "x2 pollen at 1 stack, up to x51 at 50, 5 s. Any gifted bee.",
+  "modelled": "full",
+  "confidence": "datamined",
+  "sources": [
+   "token_sheet",
+   "wiki_tokens"
+  ]
+ }
+]

@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "pinecone",
+  "name": "Pinecone",
+  "level": 9,
+  "limit": 2,
+  "bees": [
+   "bumble",
+   "stubborn",
+   "bucko",
+   "frosty",
+   "carpenter",
+   "bear"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Pine Tree Capacity",
+    "lo": 0.08,
+    "hi": 0.15,
+    "max": 0.25,
+    "wax_only": false,
+    "stat": "field_capacity:pine-tree",
+    "op": "pct"
+   },
+   {
+    "text": "% Pine Tree Pollen",
+    "lo": 0.05,
+    "hi": 0.1,
+    "max": 0.2,
+    "wax_only": false,
+    "stat": "field_pollen:pine-tree",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Convert Amount",
+    "lo": 0.2,
+    "hi": 0.3,
+    "max": 0.7,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.02,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "camphor-lip-balm",
+  "name": "Camphor Lip Balm",
+  "level": 12,
+  "limit": 1,
+  "bees": [
+   "cool",
+   "stubborn",
+   "commander",
+   "bubble",
+   "crimson"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "× Pepper Patch Pollen",
+    "lo": 1.03,
+    "hi": 1.05,
+    "max": 1.08,
+    "wax_only": false
+   },
+   {
+    "text": "% Bubble Pollen",
+    "lo": 0.1,
+    "hi": 0.15,
+    "max": 0.25,
+    "wax_only": false,
+    "stat": "bubble_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Gold Bubble Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.12,
+    "wax_only": true,
+    "stat": "gold_bubble_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Honey From Instant Conversion",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.01,
+    "wax_only": true
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Gather Amount",
+    "lo": 20.0,
+    "hi": 30.0,
+    "max": 75.0,
+    "wax_only": false,
+    "bee_stat": "gather_flat"
+   },
+   {
+    "text": "% Critical Power",
+    "lo": 0.5,
+    "hi": 0.7,
+    "max": 1.45,
+    "wax_only": false,
+    "bee_stat": "crit_power"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "elf-cap",
+  "name": "Elf Cap",
+  "level": 3,
+  "limit": 2,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Convert Rate at Hive",
+    "lo": 0.01,
+    "hi": 0.03,
+    "max": 0.13,
+    "wax_only": false,
+    "stat": "convert_at_hive",
+    "op": "pct"
+   },
+   {
+    "text": "% Honey at Hive",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.2,
+    "wax_only": true,
+    "stat": "honey_at_hive",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Convert Amount",
+    "lo": 25.0,
+    "hi": 50.0,
+    "max": 110.0,
+    "wax_only": false,
+    "bee_stat": "convert_flat"
+   },
+   {
+    "text": "% Convert Rate at Hive",
+    "lo": 0.1,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "candy-ring",
+  "name": "Candy Ring",
+  "level": 14,
+  "limit": 1,
+  "bees": [
+   "stubborn",
+   "bumble",
+   "honey",
+   "diamond",
+   "festive",
+   "gummy"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Honey at Hive",
+    "lo": 0.02,
+    "hi": 0.05,
+    "max": 0.25,
+    "wax_only": false,
+    "stat": "honey_at_hive",
+    "op": "pct"
+   },
+   {
+    "text": "% Honey Per Goo",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.07,
+    "wax_only": false
+   },
+   {
+    "text": "× Honey From Tokens",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 1.01,
+    "wax_only": true
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Energy",
+    "lo": 60.0,
+    "hi": 80.0,
+    "max": 240.0,
+    "wax_only": false
+   },
+   {
+    "text": "% Convert Amount",
+    "lo": 0.2,
+    "hi": 0.3,
+    "max": 0.8,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.02,
+    "max": 0.05,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "snow-tiara",
+  "name": "Snow Tiara",
+  "level": 12,
+  "limit": 1,
+  "bees": [
+   "cool",
+   "stubborn",
+   "shocked",
+   "frosty",
+   "diamond",
+   "windy"
+  ],
+  "needs_gifted": true,
+  "hive": [
+   {
+    "text": "% Blue Field Capacity",
+    "lo": 0.02,
+    "hi": 0.05,
+    "max": 0.15,
+    "wax_only": false,
+    "stat": "blue_field_capacity",
+    "op": "pct"
+   },
+   {
+    "text": "% White Field Capacity",
+    "lo": 0.02,
+    "hi": 0.05,
+    "max": 0.15,
+    "wax_only": false,
+    "stat": "white_field_capacity",
+    "op": "pct"
+   },
+   {
+    "text": "% Honey From Tokens",
+    "lo": 0.02,
+    "hi": 0.05,
+    "max": 0.05,
+    "wax_only": false,
+    "stat": "honey_from_tokens",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Convert Amount",
+    "lo": 0.1,
+    "hi": 0.25,
+    "max": 0.65,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Convert at Hive",
+    "lo": 0.1,
+    "hi": 0.25,
+    "max": 0.65,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Blue Gather Amount",
+    "lo": 0.1,
+    "hi": 0.25,
+    "max": 0.65,
+    "wax_only": false,
+    "bee_stat": "gather_blue"
+   },
+   {
+    "text": "% White Gather Amount",
+    "lo": 0.1,
+    "hi": 0.25,
+    "max": 0.65,
+    "wax_only": false,
+    "bee_stat": "gather_white"
+   },
+   {
+    "text": "% Critical Chance",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false,
+    "bee_stat": "crit_chance"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "reindeer-antlers",
+  "name": "Reindeer Antlers",
+  "level": 8,
+  "limit": 1,
+  "bees": [
+   "puppy"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Capacity",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.2,
+    "wax_only": true,
+    "stat": "capacity",
+    "op": "pct"
+   },
+   {
+    "text": "% Bond From Treats",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.03,
+    "wax_only": true
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Convert Amount",
+    "lo": 0.1,
+    "hi": 0.15,
+    "max": 0.95,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Ability Pollen",
+    "lo": 0.1,
+    "hi": 0.15,
+    "max": 0.95,
+    "wax_only": false,
+    "bee_stat": "ability_pollen"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "focus",
+    "when": "always"
+   },
+   {
+    "ability": "fetch",
+    "when": "always"
+   },
+   {
+    "ability": "baby_love",
+    "when": "wax only (rare)"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "rose-headband",
+  "name": "Rose Headband",
+  "level": 13,
+  "limit": 1,
+  "bees": [
+   "basic",
+   "rascal",
+   "riley",
+   "diamond",
+   "windy",
+   "vicious"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "+ Capacity",
+    "lo": 20000.0,
+    "hi": 30000.0,
+    "max": 55000.0,
+    "wax_only": false,
+    "stat": "capacity",
+    "op": "flat"
+   },
+   {
+    "text": "% Rose Field Pollen",
+    "lo": 0.14,
+    "hi": 0.2,
+    "max": 0.4,
+    "wax_only": false
+   },
+   {
+    "text": "% Red Field Capacity",
+    "lo": 0.06,
+    "hi": 0.1,
+    "max": 0.2,
+    "wax_only": false,
+    "stat": "red_field_capacity",
+    "op": "pct"
+   },
+   {
+    "text": "% Instant Rose Field Conversion",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.06,
+    "wax_only": true
+   },
+   {
+    "text": "% Bee Attack",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.09,
+    "wax_only": true,
+    "stat": "bee_attack",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Attack",
+    "lo": 2.0,
+    "hi": 4.0,
+    "max": 7.0,
+    "wax_only": false,
+    "bee_stat": "attack_flat"
+   },
+   {
+    "text": "% Convert Amount",
+    "lo": 0.4,
+    "hi": 0.6,
+    "max": 1.4,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Gather Pollination Chance",
+    "lo": 0.1,
+    "hi": 0.15,
+    "max": 0.2,
+    "wax_only": false
+   },
+   {
+    "text": "% Critical Chance",
+    "lo": 0.05,
+    "hi": 0.1,
+    "max": 0.2,
+    "wax_only": false,
+    "bee_stat": "crit_chance"
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.02,
+    "max": 0.02,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "toy-drum",
+  "name": "Toy Drum",
+  "level": 7,
+  "limit": 2,
+  "bees": [
+   "brave",
+   "demo",
+   "bucko",
+   "riley"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Bee Ability Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.1,
+    "wax_only": true,
+    "stat": "ability_pollen",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Gather Amount",
+    "lo": 10.0,
+    "hi": 20.0,
+    "max": 60.0,
+    "wax_only": false,
+    "bee_stat": "gather_flat"
+   },
+   {
+    "text": "% Bee Attack",
+    "lo": 0.01,
+    "hi": 0.05,
+    "max": 0.25,
+    "wax_only": false
+   },
+   {
+    "text": "% Energy",
+    "lo": -0.2,
+    "hi": -0.1,
+    "max": -0.1,
+    "wax_only": false,
+    "bee_stat": "energy_pct"
+   },
+   {
+    "text": "% Critical Chance",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false,
+    "bee_stat": "crit_chance"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "haste",
+    "when": "always"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "autumn-sunhat",
+  "name": "Autumn Sunhat",
+  "level": 16,
+  "limit": 1,
+  "bees": [
+   "hasty",
+   "bumble",
+   "looker",
+   "exhausted",
+   "diamond",
+   "puppy"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "+ Capacity",
+    "lo": 40000.0,
+    "hi": 60000.0,
+    "max": 100000.0,
+    "wax_only": false,
+    "stat": "capacity",
+    "op": "flat"
+   },
+   {
+    "text": "% Sunflower Field Pollen",
+    "lo": 0.18,
+    "hi": 0.24,
+    "max": 0.44,
+    "wax_only": false
+   },
+   {
+    "text": "% Pumpkin Patch Pollen",
+    "lo": 0.18,
+    "hi": 0.24,
+    "max": 0.44,
+    "wax_only": false
+   },
+   {
+    "text": "% White Field Capacity",
+    "lo": 0.06,
+    "hi": 0.1,
+    "max": 0.22,
+    "wax_only": false,
+    "stat": "white_field_capacity",
+    "op": "pct"
+   },
+   {
+    "text": "% White Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.3,
+    "wax_only": true,
+    "stat": "white_pollen",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Convert Amount",
+    "lo": 60.0,
+    "hi": 80.0,
+    "max": 200.0,
+    "wax_only": false,
+    "bee_stat": "convert_flat"
+   },
+   {
+    "text": "% Convert Amount",
+    "lo": 0.15,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% White Gather Amount",
+    "lo": 0.4,
+    "hi": 0.6,
+    "max": 1.1,
+    "wax_only": false,
+    "bee_stat": "gather_white"
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.08,
+    "hi": 0.15,
+    "max": 0.25,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "bead-lizard",
+  "name": "Bead Lizard",
+  "level": 9,
+  "limit": 1,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Bubble Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.1,
+    "wax_only": true,
+    "stat": "bubble_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Flame Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.1,
+    "wax_only": true,
+    "stat": "flame_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Bee Ability Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true,
+    "stat": "ability_pollen",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Convert Amount",
+    "lo": 0.2,
+    "hi": 0.3,
+    "max": 1.1,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Flame Chance",
+    "lo": 0.08,
+    "hi": 0.12,
+    "max": 0.52,
+    "wax_only": false,
+    "bee_stat": "flame_chance"
+   },
+   {
+    "text": "% Bubble Chance",
+    "lo": 0.08,
+    "hi": 0.12,
+    "max": 0.52,
+    "wax_only": false,
+    "bee_stat": "bubble_chance"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "token_link",
+    "when": "wax only"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "paperclip",
+  "name": "Paperclip",
+  "level": 7,
+  "limit": 2,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Token Lifespan",
+    "lo": 0.01,
+    "hi": 0.03,
+    "max": 0.09,
+    "wax_only": false,
+    "stat": "token_lifespan",
+    "op": "pct"
+   },
+   {
+    "text": "% Bee Ability Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.03,
+    "wax_only": true,
+    "stat": "ability_pollen",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.03,
+    "max": 0.06,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   },
+   {
+    "text": "% Ability Pollen",
+    "lo": 0.05,
+    "hi": 0.15,
+    "max": 0.65,
+    "wax_only": false,
+    "bee_stat": "ability_pollen"
+   },
+   {
+    "text": "% Convert Rate at Hive",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.3,
+    "wax_only": true,
+    "bee_stat": "convert_pct"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "token_link",
+    "when": "wax only (very rare)"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "beret",
+  "name": "Beret",
+  "level": 11,
+  "limit": 2,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "+ Capacity",
+    "lo": 10000.0,
+    "hi": 35000.0,
+    "max": 50000.0,
+    "wax_only": false,
+    "stat": "capacity",
+    "op": "flat"
+   },
+   {
+    "text": "% Blue Field Capacity",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true,
+    "stat": "blue_field_capacity",
+    "op": "pct"
+   },
+   {
+    "text": "% Capacity",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true,
+    "stat": "capacity",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Convert Amount",
+    "lo": 10.0,
+    "hi": 20.0,
+    "max": 60.0,
+    "wax_only": false,
+    "bee_stat": "convert_flat"
+   },
+   {
+    "text": "% Convert Amount",
+    "lo": 0.05,
+    "hi": 0.1,
+    "max": 0.5,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Ability Pollen",
+    "lo": 0.01,
+    "hi": 0.05,
+    "max": 0.05,
+    "wax_only": false,
+    "bee_stat": "ability_pollen"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "blue_boost",
+    "when": "wax only (rare)"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "whistle",
+  "name": "Whistle",
+  "level": 8,
+  "limit": 1,
+  "bees": [
+   "brave",
+   "commander",
+   "rascal",
+   "demo",
+   "cool",
+   "rage"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Bee Movespeed",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.01,
+    "wax_only": true,
+    "stat": "bee_movespeed",
+    "op": "pct"
+   },
+   {
+    "text": "% Super-Crit Power",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.2,
+    "wax_only": true,
+    "stat": "supercrit_power",
+    "op": "pct"
+   },
+   {
+    "text": "× Player Movespeed",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 1.01,
+    "wax_only": true
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Movespeed",
+    "lo": 0.05,
+    "hi": 0.1,
+    "max": 0.4,
+    "wax_only": false,
+    "bee_stat": "speed_pct"
+   },
+   {
+    "text": "% Critical Power",
+    "lo": 0.15,
+    "hi": 0.25,
+    "max": 0.85,
+    "wax_only": false,
+    "bee_stat": "crit_power"
+   },
+   {
+    "text": "% Energy",
+    "lo": -0.55,
+    "hi": -0.45,
+    "max": -0.45,
+    "wax_only": false,
+    "bee_stat": "energy_pct"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "haste",
+    "when": "always"
+   },
+   {
+    "ability": "melody",
+    "when": "wax only (rare)"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "festive-wreath",
+  "name": "Festive Wreath",
+  "level": 10,
+  "limit": 1,
+  "bees": [
+   "festive"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "+ Capacity",
+    "lo": 10000.0,
+    "hi": 15000.0,
+    "max": 110000.0,
+    "wax_only": false,
+    "stat": "capacity",
+    "op": "flat"
+   },
+   {
+    "text": "% Ticket Chance",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true
+   },
+   {
+    "text": "% Red Bee Convert Rate",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.1,
+    "wax_only": true
+   },
+   {
+    "text": "% Honey at Hive",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.1,
+    "wax_only": true,
+    "stat": "honey_at_hive",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Gather Amount",
+    "lo": 5.0,
+    "hi": 15.0,
+    "max": 55.0,
+    "wax_only": false,
+    "bee_stat": "gather_flat"
+   },
+   {
+    "text": "+ Convert Amount",
+    "lo": 15.0,
+    "hi": 30.0,
+    "max": 110.0,
+    "wax_only": false,
+    "bee_stat": "convert_flat"
+   },
+   {
+    "text": "% Red Bomb Pollen",
+    "lo": 0.2,
+    "hi": 0.4,
+    "max": 0.4,
+    "wax_only": false
+   },
+   {
+    "text": "% Mark Duration",
+    "lo": 0.02,
+    "hi": 0.08,
+    "max": 0.13,
+    "wax_only": false
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "festive_mark",
+    "when": "always"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "beesmas-tree-hat",
+  "name": "Beesmas Tree Hat",
+  "level": 10,
+  "limit": 3,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "+ Capacity",
+    "lo": 10000.0,
+    "hi": 25000.0,
+    "max": 35000.0,
+    "wax_only": false,
+    "stat": "capacity",
+    "op": "flat"
+   },
+   {
+    "text": "% Convert Rate at Hive",
+    "lo": 0.03,
+    "hi": 0.05,
+    "max": 0.15,
+    "wax_only": false,
+    "stat": "convert_at_hive",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Convert Amount",
+    "lo": 0.1,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Critical Chance",
+    "lo": 0.02,
+    "hi": 0.05,
+    "max": 0.1,
+    "wax_only": false,
+    "bee_stat": "crit_chance"
+   },
+   {
+    "text": "% Ability Pollen",
+    "lo": 0.02,
+    "hi": 0.05,
+    "max": 0.1,
+    "wax_only": false,
+    "bee_stat": "ability_pollen"
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.02,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "pink-shades",
+  "name": "Pink Shades",
+  "level": 10,
+  "limit": 1,
+  "bees": [
+   "basic",
+   "rad",
+   "bomber",
+   "demo",
+   "honey",
+   "shy"
+  ],
+  "needs_gifted": true,
+  "hive": [
+   {
+    "text": "% Super-Crit Chance",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.01,
+    "wax_only": true,
+    "stat": "supercrit_chance",
+    "op": "pct"
+   },
+   {
+    "text": "% Super-Crit Power",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.3,
+    "wax_only": true,
+    "stat": "supercrit_power",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Ability Pollen",
+    "lo": 0.15,
+    "hi": 0.25,
+    "max": 0.65,
+    "wax_only": false,
+    "bee_stat": "ability_pollen"
+   },
+   {
+    "text": "% Critical Power",
+    "lo": 0.25,
+    "hi": 0.5,
+    "max": 0.5,
+    "wax_only": false,
+    "bee_stat": "crit_power"
+   },
+   {
+    "text": "% Critical Chance",
+    "lo": 0.2,
+    "hi": 0.3,
+    "max": 0.68,
+    "wax_only": false,
+    "bee_stat": "crit_chance"
+   },
+   {
+    "text": "% Super-Crit Chance",
+    "lo": 0.1,
+    "hi": 0.15,
+    "max": 0.55,
+    "wax_only": false
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "focus",
+    "when": "wax only"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "kazoo",
+  "name": "Kazoo",
+  "level": 9,
+  "limit": 1,
+  "bees": [
+   "brave",
+   "bumble",
+   "bubble",
+   "riley",
+   "shocked",
+   "buoyant"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Critical Power",
+    "lo": 0.02,
+    "hi": 0.05,
+    "max": 0.1,
+    "wax_only": false,
+    "stat": "crit_power",
+    "op": "pct"
+   },
+   {
+    "text": "% Super-Crit Power",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true,
+    "stat": "supercrit_power",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Convert Amount",
+    "lo": 0.2,
+    "hi": 0.3,
+    "max": 0.9,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Critical Power",
+    "lo": 0.2,
+    "hi": 0.3,
+    "max": 0.9,
+    "wax_only": false,
+    "bee_stat": "crit_power"
+   },
+   {
+    "text": "% Energy",
+    "lo": -0.55,
+    "hi": -0.45,
+    "max": -0.45,
+    "wax_only": false,
+    "bee_stat": "energy_pct"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "melody",
+    "when": "always"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "toy-horn",
+  "name": "Toy Horn",
+  "level": 9,
+  "limit": 2,
+  "bees": [
+   "brave",
+   "rage",
+   "lion",
+   "cobalt",
+   "crimson"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Bee Ability Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true,
+    "stat": "ability_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Convert Rate",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.2,
+    "wax_only": true,
+    "stat": "convert_rate",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Convert Amount",
+    "lo": 30.0,
+    "hi": 60.0,
+    "max": 180.0,
+    "wax_only": false,
+    "bee_stat": "convert_flat"
+   },
+   {
+    "text": "% Ability Pollen",
+    "lo": 0.01,
+    "hi": 0.05,
+    "max": 0.25,
+    "wax_only": false,
+    "bee_stat": "ability_pollen"
+   },
+   {
+    "text": "% Energy",
+    "lo": -0.2,
+    "hi": -0.1,
+    "max": -0.1,
+    "wax_only": false,
+    "bee_stat": "energy_pct"
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.04,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "melody",
+    "when": "always"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "smiley-sticker",
+  "name": "Smiley Sticker",
+  "level": 7,
+  "limit": 2,
+  "bees": null,
+  "needs_gifted": true,
+  "hive": [
+   {
+    "text": "% Mark Duration",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.02,
+    "wax_only": false,
+    "stat": "mark_duration",
+    "op": "pct"
+   },
+   {
+    "text": "% Max Bee Energy",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.03,
+    "wax_only": true,
+    "stat": "bee_energy",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Energy",
+    "lo": 0.15,
+    "hi": 0.25,
+    "max": 0.85,
+    "wax_only": false,
+    "bee_stat": "energy_pct"
+   },
+   {
+    "text": "% Bomb Pollen",
+    "lo": 0.1,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false
+   },
+   {
+    "text": "% Mark Duration",
+    "lo": 0.05,
+    "hi": 0.1,
+    "max": 0.3,
+    "wax_only": false
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "honey_mark",
+    "when": "wax only"
+   },
+   {
+    "ability": "blue_bomb",
+    "when": "wax only"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "sweatband",
+  "name": "Sweatband",
+  "level": 5,
+  "limit": 3,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% White Pollen",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.02,
+    "wax_only": false,
+    "stat": "white_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Red Pollen",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.02,
+    "wax_only": false,
+    "stat": "red_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Blue Pollen",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.02,
+    "wax_only": false,
+    "stat": "blue_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Max Bee Energy",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true,
+    "stat": "bee_energy",
+    "op": "pct"
+   },
+   {
+    "text": "% Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.01,
+    "wax_only": true,
+    "stat": "pollen",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Energy",
+    "lo": 0.15,
+    "hi": 0.2,
+    "max": 0.8,
+    "wax_only": false,
+    "bee_stat": "energy_pct"
+   },
+   {
+    "text": "% White Gather Amount",
+    "lo": 0.15,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false,
+    "bee_stat": "gather_white"
+   },
+   {
+    "text": "% Red Gather Amount",
+    "lo": 0.15,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false
+   },
+   {
+    "text": "% Blue Gather Amount",
+    "lo": 0.15,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false,
+    "bee_stat": "gather_blue"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "paper-angel",
+  "name": "Paper Angel",
+  "level": 8,
+  "limit": 2,
+  "bees": [
+   "bomber",
+   "rascal",
+   "shy",
+   "photon"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Bee Ability Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.03,
+    "wax_only": true,
+    "stat": "ability_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Token Lifespan",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true,
+    "stat": "token_lifespan",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% White Gather Amount",
+    "lo": 0.1,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false,
+    "bee_stat": "gather_white"
+   },
+   {
+    "text": "% Ability Pollen",
+    "lo": 0.01,
+    "hi": 0.03,
+    "max": 0.23,
+    "wax_only": false,
+    "bee_stat": "ability_pollen"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "token_link",
+    "when": "always"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "poinsettia",
+  "name": "Poinsettia",
+  "level": null,
+  "limit": null,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Bee Gather Pollen",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.31,
+    "wax_only": false,
+    "stat": "gather_pollen",
+    "op": "pct"
+   },
+   {
+    "text": "% Red Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.25,
+    "wax_only": true,
+    "stat": "red_pollen",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Red Gather Amount",
+    "lo": 0.1,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false
+   },
+   {
+    "text": "% Pollination Chance",
+    "lo": 0.1,
+    "hi": 0.2,
+    "max": 0.4,
+    "wax_only": false
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "peppermint-antennas",
+  "name": "Peppermint Antennas",
+  "level": 7,
+  "limit": 3,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Ability Rate",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.01,
+    "wax_only": true,
+    "stat": "ability_rate",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Convert Amount",
+    "lo": 0.02,
+    "hi": 0.04,
+    "max": 0.44,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Gather Amount",
+    "lo": 0.02,
+    "hi": 0.04,
+    "max": 0.44,
+    "wax_only": false,
+    "bee_stat": "gather_pct"
+   },
+   {
+    "text": "% Ability Pollen",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.06,
+    "wax_only": false,
+    "bee_stat": "ability_pollen"
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.06,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   },
+   {
+    "text": "% Movespeed",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false,
+    "bee_stat": "speed_pct"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "charm-bracelet",
+  "name": "Charm Bracelet",
+  "level": 12,
+  "limit": 1,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Loot Luck",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false
+   },
+   {
+    "text": "% Honey at Hive",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false,
+    "stat": "honey_at_hive",
+    "op": "pct"
+   },
+   {
+    "text": "% Honey From Tokens",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false,
+    "stat": "honey_from_tokens",
+    "op": "pct"
+   },
+   {
+    "text": "% Convert Rate at Hive",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false,
+    "stat": "convert_at_hive",
+    "op": "pct"
+   },
+   {
+    "text": "Field pollen (Mushroom, Blue Flower, Sunflower, Dandelion)",
+    "lo": 1.0,
+    "hi": 1.0,
+    "max": 41.0,
+    "wax_only": false
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Convert Amount",
+    "lo": 0.15,
+    "hi": 0.2,
+    "max": 0.2,
+    "wax_only": false,
+    "bee_stat": "convert_pct"
+   },
+   {
+    "text": "% Critical Chance",
+    "lo": 0.01,
+    "hi": 0.15,
+    "max": 0.15,
+    "wax_only": false,
+    "bee_stat": "crit_chance"
+   },
+   {
+    "text": "% Mark Duration",
+    "lo": 0.04,
+    "hi": 0.08,
+    "max": 0.08,
+    "wax_only": false
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.03,
+    "hi": 0.06,
+    "max": 0.06,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "melody",
+    "when": "wax only"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "lei",
+  "name": "Lei",
+  "level": 14,
+  "limit": 1,
+  "bees": [
+   "basic",
+   "looker",
+   "stubborn",
+   "hasty",
+   "exhausted"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Sunflower / Blue Flower / Rose / Coconut Pollen",
+    "lo": 0.03,
+    "hi": 0.05,
+    "max": 0.25,
+    "wax_only": false
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Gather Amount",
+    "lo": 10.0,
+    "hi": 20.0,
+    "max": 60.0,
+    "wax_only": false,
+    "bee_stat": "gather_flat"
+   },
+   {
+    "text": "% Gather Amount",
+    "lo": 0.1,
+    "hi": 0.2,
+    "max": 0.6,
+    "wax_only": false,
+    "bee_stat": "gather_pct"
+   },
+   {
+    "text": "% Gather Pollination",
+    "lo": 0.2,
+    "hi": 0.3,
+    "max": 0.5,
+    "wax_only": false
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.01,
+    "hi": 0.01,
+    "max": 0.01,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "Boost token (such as Blue Boost)",
+    "when": "wax only"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "snowglobe",
+  "name": "Snowglobe",
+  "level": 7,
+  "limit": 2,
+  "bees": [
+   "basic",
+   "bumble",
+   "cool",
+   "bucko",
+   "frosty",
+   "windy"
+  ],
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Bomb Pollen",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.05,
+    "wax_only": true,
+    "stat": "bomb_pollen",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Bomb Pollen",
+    "lo": 0.3,
+    "hi": 0.5,
+    "max": 0.9,
+    "wax_only": false
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.0,
+    "hi": 0.0,
+    "max": 0.01,
+    "wax_only": true,
+    "bee_stat": "ability_rate"
+   }
+  ],
+  "abilities": [
+   {
+    "ability": "snowglobe_shake",
+    "when": "always"
+   }
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "beesmas-top",
+  "name": "Beesmas Top",
+  "level": null,
+  "limit": null,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "% Critical Power",
+    "lo": 0.02,
+    "hi": 0.05,
+    "max": 0.15,
+    "wax_only": false,
+    "stat": "crit_power",
+    "op": "pct"
+   }
+  ],
+  "bee": [
+   {
+    "text": "% Critical Chance",
+    "lo": 0.05,
+    "hi": 0.1,
+    "max": 0.2,
+    "wax_only": false,
+    "bee_stat": "crit_chance"
+   },
+   {
+    "text": "% Energy",
+    "lo": -0.25,
+    "hi": -0.15,
+    "max": 1.35,
+    "wax_only": false,
+    "bee_stat": "energy_pct"
+   },
+   {
+    "text": "% Ability Rate",
+    "lo": 0.05,
+    "hi": 0.1,
+    "max": 0.2,
+    "wax_only": false,
+    "bee_stat": "ability_rate"
+   },
+   {
+    "text": "+ Attack",
+    "lo": 1.0,
+    "hi": 1.0,
+    "max": 1.0,
+    "wax_only": false,
+    "bee_stat": "attack_flat"
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "bm_beequips"
+  ]
+ },
+ {
+  "id": "single-mitten",
+  "name": "Single Mitten",
+  "level": 6,
+  "limit": 3,
+  "bees": null,
+  "needs_gifted": false,
+  "hive": [
+   {
+    "text": "+ Capacity",
+    "lo": 7500.0,
+    "hi": 15000.0,
+    "max": 15000.0,
+    "wax_only": false,
+    "stat": "capacity",
+    "op": "flat"
+   }
+  ],
+  "bee": [
+   {
+    "text": "+ Gather Amount",
+    "lo": 5.0,
+    "hi": 50.0,
+    "max": 50.0,
+    "wax_only": false,
+    "bee_stat": "gather_flat"
+   },
+   {
+    "text": "% Bomb Pollen",
+    "lo": 0.1,
+    "hi": 0.75,
+    "max": 0.75,
+    "wax_only": false
+   }
+  ],
+  "abilities": [],
+  "confidence": "community",
+  "sources": [
+   "tw_beequips"
+  ]
+ }
+]

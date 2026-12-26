@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>BSS Hive Lab</string>
+<key>CFBundleDisplayName</key><string>BSS Hive Lab</string>
+<key>CFBundleIdentifier</key><string>app.bss-hive-lab</string>
+<key>CFBundleExecutable</key><string>BSS Hive Lab</string>
+<key>CFBundleIconFile</key><string>icon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>@V@</string>
+<key>CFBundleVersion</key><string>@V@</string>
+<key>LSMinimumSystemVersion</key><string>12.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+<key>NSHumanReadableCopyright</key><string>Unofficial fan tool. Not made by or connected to Onett or Roblox.</string>
+<key>NSDesktopFolderUsageDescription</key><string>The Update button looks here for a newer version of BSS Hive Lab.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>The Update button looks here for a newer version of BSS Hive Lab.</string>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+</dict></plist>

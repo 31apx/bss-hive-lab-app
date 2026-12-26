@@ -1,0 +1,4557 @@
+[
+ {
+  "id": "scale.pollen",
+  "label": "Account pollen multiplier not modelled",
+  "value": 1.0,
+  "min": 0.1,
+  "max": 40,
+  "unit": "x",
+  "confidence": "assumption",
+  "sources": [
+   "user"
+  ],
+  "note": "Covers badges, stickers, guards and amulet lines you have not told the app. Fitted when you calibrate; the same number is used for every hive.",
+  "vary": false,
+  "group": "scale",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scale.capacity",
+  "label": "Account capacity multiplier not modelled",
+  "value": 1.0,
+  "min": 0.5,
+  "max": 4,
+  "unit": "x",
+  "confidence": "assumption",
+  "sources": [
+   "user"
+  ],
+  "note": "Covers other amulets, guards and badges you have not told the app. Fitted when you calibrate; the same for every hive.",
+  "vary": false,
+  "group": "scale",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scale.convert",
+  "label": "Account convert rate multiplier not modelled",
+  "value": 1.0,
+  "min": 0.3,
+  "max": 20,
+  "unit": "x",
+  "confidence": "assumption",
+  "sources": [
+   "user"
+  ],
+  "note": "Covers Science Bear quests, badges and amulets. Fitted to the share of time your logs spend converting when you calibrate; the same for every hive.",
+  "vary": false,
+  "group": "scale",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.level_gather",
+  "label": "Gather amount per bee level",
+  "value": 0.1,
+  "min": 0.05,
+  "max": 0.1,
+  "unit": "per level",
+  "confidence": "community",
+  "sources": [
+   "tw_mech",
+   "rosen"
+  ],
+  "note": "Sources disagree: +5% or +10%.",
+  "vary": true,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.level_convert",
+  "label": "Convert amount per bee level",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "per level",
+  "confidence": "community",
+  "sources": [
+   "rosen"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.level_energy",
+  "label": "Energy per bee level",
+  "value": 0.05,
+  "min": 0.05,
+  "max": 0.05,
+  "unit": "per level",
+  "confidence": "community",
+  "sources": [
+   "rosen"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.level_speed",
+  "label": "Movespeed per bee level",
+  "value": 0.03,
+  "min": 0.03,
+  "max": 0.03,
+  "unit": "per level",
+  "confidence": "community",
+  "sources": [
+   "rosen"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.gifted_mult",
+  "label": "Gifted bee gather, convert and attack",
+  "value": 1.5,
+  "min": 1.5,
+  "max": 1.5,
+  "unit": "x",
+  "confidence": "community",
+  "sources": [
+   "bm_gloss"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.energy_per_gather",
+  "label": "Energy used per gather",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "energy",
+  "confidence": "community",
+  "sources": [
+   "wiki_energy",
+   "tw_beemech"
+  ],
+  "note": "Every gather, attack or sip uses one energy.",
+  "vary": false,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.sleep_time",
+  "label": "Sleep before a tired bee returns",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "s",
+  "confidence": "community",
+  "sources": [
+   "tw_beemech",
+   "wiki_energy"
+  ],
+  "note": "A Shocked Bee sleeps half as long; Exhausted and Photon Bees do not tire.",
+  "vary": false,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.sleep_trip",
+  "label": "Flight to the hive and back when tired",
+  "value": 14,
+  "min": 6,
+  "max": 24,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.gather_radius",
+  "label": "How far from you bees pick flowers",
+  "value": 22,
+  "min": 14,
+  "max": 34,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.match_color",
+  "label": "Extra pollen when a bee gathers its own colour",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.5,
+  "unit": "x",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.like_field",
+  "label": "Gather bonus on a liked field",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "x",
+  "confidence": "community",
+  "sources": [
+   "tw_beemech"
+  ],
+  "note": "A liked field gives bond and speed, no extra gather amount.",
+  "vary": false,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "token.miss",
+  "label": "Share of tokens missed for reasons not simulated",
+  "value": 0,
+  "min": 0,
+  "max": 0.9,
+  "unit": "share",
+  "confidence": "assumption",
+  "sources": [
+   "user"
+  ],
+  "note": "Lag, macro drift, tokens landing where you never walk. Fitted when your logs include buff uptimes.",
+  "vary": true,
+  "group": "token",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "token.pickup_radius",
+  "label": "Token pickup distance",
+  "value": 6,
+  "min": 4,
+  "max": 9,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "token",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "token.inspire_life",
+  "label": "Inspire duration",
+  "value": 5,
+  "min": 5,
+  "max": 5,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "token",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "inspire.first",
+  "label": "Inspire at 1 stack",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "x pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "inspire",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "inspire.max_stacks",
+  "label": "Inspire stack limit",
+  "value": 50,
+  "min": 50,
+  "max": 50,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "inspire",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "inspire.max_mult",
+  "label": "Inspire at 50 stacks",
+  "value": 51,
+  "min": 51,
+  "max": 51,
+  "unit": "x pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "inspire",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "blue_boost.per",
+  "label": "Blue Boost per stack",
+  "value": 0.2,
+  "min": 0.2,
+  "max": 0.2,
+  "unit": "x1.2 to x3",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "blue_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "blue_boost.max",
+  "label": "Blue Boost stack limit",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "blue_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "blue_boost.dur",
+  "label": "Blue Boost duration",
+  "value": 15,
+  "min": 15,
+  "max": 15,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "blue_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "red_boost.per",
+  "label": "Red Boost per stack",
+  "value": 0.2,
+  "min": 0.2,
+  "max": 0.2,
+  "unit": "",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "red_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "red_boost.max",
+  "label": "Red Boost stack limit",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "red_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "red_boost.dur",
+  "label": "Red Boost duration",
+  "value": 15,
+  "min": 15,
+  "max": 15,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "red_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "white_boost.per",
+  "label": "White Boost per stack",
+  "value": 0.2,
+  "min": 0.2,
+  "max": 0.2,
+  "unit": "",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "white_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "white_boost.max",
+  "label": "White Boost stack limit",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "white_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "white_boost.dur",
+  "label": "White Boost duration",
+  "value": 15,
+  "min": 15,
+  "max": 15,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "white_boost",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "focus.per",
+  "label": "Focus per stack",
+  "value": 0.03,
+  "min": 0.03,
+  "max": 0.03,
+  "unit": "critical chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "focus",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "focus.max",
+  "label": "Focus stack limit",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "focus",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "focus.dur",
+  "label": "Focus duration",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "focus",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "haste.per",
+  "label": "Haste per stack",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "player movespeed",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "haste",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "haste.max",
+  "label": "Haste stack limit",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "haste",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "haste.dur",
+  "label": "Haste duration",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "haste",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "melody.per",
+  "label": "Melody per stack",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "critical power",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "melody",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "melody.max",
+  "label": "Melody stack limit",
+  "value": 1,
+  "min": 1,
+  "max": 1,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "melody",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "melody.dur",
+  "label": "Melody duration",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "melody",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "baby_love.per",
+  "label": "Baby Love per stack",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "x2 pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "baby_love",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "baby_love.max",
+  "label": "Baby Love stack limit",
+  "value": 1,
+  "min": 1,
+  "max": 1,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "baby_love",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "baby_love.dur",
+  "label": "Baby Love duration",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "baby_love",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bear_morph.per",
+  "label": "Bear Morph per stack",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "x2 pollen per bear type",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bear_morph",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bear_morph.max",
+  "label": "Bear Morph stack limit",
+  "value": 1,
+  "min": 1,
+  "max": 1,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bear_morph",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bear_morph.dur",
+  "label": "Bear Morph duration",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bear_morph",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bomb_combo.per",
+  "label": "Bomb Combo per stack",
+  "value": 0.25,
+  "min": 0.25,
+  "max": 0.25,
+  "unit": "x1.25 to x3.5 bomb power",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bomb_combo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bomb_combo.max",
+  "label": "Bomb Combo stack limit",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bomb_combo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bomb_combo.dur",
+  "label": "Bomb Combo duration",
+  "value": 5,
+  "min": 5,
+  "max": 5,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bomb_combo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "rage.per",
+  "label": "Rage per stack",
+  "value": 1,
+  "min": 1,
+  "max": 1,
+  "unit": "bee attack",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "rage",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "rage.max",
+  "label": "Rage stack limit",
+  "value": 4,
+  "min": 4,
+  "max": 4,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "rage",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "rage.dur",
+  "label": "Rage duration",
+  "value": 45,
+  "min": 45,
+  "max": 45,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "rage",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bear.mother_mult",
+  "label": "Mother Bear Morph pollen",
+  "value": 2.5,
+  "min": 2.5,
+  "max": 2.5,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bear",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bear.rare_chance",
+  "label": "Gifted Bear: Mother or Science Bear",
+  "value": 0.2,
+  "min": 0.2,
+  "max": 0.2,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bear",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "puppy_love.speed",
+  "label": "Puppy Love bee movespeed",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "puppy_love",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "puppy_love.gather",
+  "label": "Puppy Love bee gather",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "puppy_love",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "tabby.crit_power",
+  "label": "Tabby Blessing critical power",
+  "value": 0.25,
+  "min": 0.25,
+  "max": 0.25,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "tabby",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "tabby.crit_chance",
+  "label": "Tabby Blessing critical chance",
+  "value": 0.01,
+  "min": 0.01,
+  "max": 0.01,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "tabby",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "mark.pollen_per",
+  "label": "Pollen Mark per linked mark",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "mark",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "mark.honey_per",
+  "label": "Honey Mark convert rate per mark",
+  "value": 0.25,
+  "min": 0.25,
+  "max": 0.25,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "mark",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "mark.max",
+  "label": "Mark stack limit",
+  "value": 3,
+  "min": 3,
+  "max": 3,
+  "unit": "marks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "mark",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "mark.spread",
+  "label": "How far from you marks land",
+  "value": 30,
+  "min": 15,
+  "max": 50,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "The wiki says a random area on the field; the distance was not found.",
+  "vary": true,
+  "group": "mark",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "crit.base_power",
+  "label": "Base critical power",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "+x",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "A critical hit doubles pollen.",
+  "vary": false,
+  "group": "crit",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "crit.super_power",
+  "label": "Base super-crit power",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "+x",
+  "confidence": "community",
+  "sources": [
+   "user"
+  ],
+  "note": "The game shows 200% Super-Crit Power on an account without any bonus to it.",
+  "vary": false,
+  "group": "crit",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "crit.bubbles",
+  "label": "Bubbles can land critical hits",
+  "value": 1,
+  "min": 0,
+  "max": 1,
+  "unit": "0 or 1",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "Not confirmed by any source.",
+  "vary": true,
+  "group": "crit",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bomb.buzz",
+  "label": "Buzz Bomb pollen",
+  "value": 7,
+  "min": 7,
+  "max": 7,
+  "unit": "per flower",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bomb",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bomb.color",
+  "label": "Red and Blue Bomb pollen",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "per flower",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bomb",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bomb.level",
+  "label": "Bomb pollen per level",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bomb",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bomb.small",
+  "label": "Bomb area",
+  "value": 13,
+  "min": 13,
+  "max": 13,
+  "unit": "flowers",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bomb",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bomb.large",
+  "label": "Bomb+ area",
+  "value": 29,
+  "min": 29,
+  "max": 29,
+  "unit": "flowers",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bomb",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.flowers",
+  "label": "Bubble area",
+  "value": 29,
+  "min": 29,
+  "max": 29,
+  "unit": "flowers",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.red",
+  "label": "Bubble red pollen",
+  "value": 4,
+  "min": 4,
+  "max": 4,
+  "unit": "per flower",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.white",
+  "label": "Bubble white pollen",
+  "value": 6,
+  "min": 6,
+  "max": 6,
+  "unit": "per flower",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.blue",
+  "label": "Bubble blue pollen",
+  "value": 8,
+  "min": 8,
+  "max": 8,
+  "unit": "per flower",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.per_gifted",
+  "label": "Bubble pollen per gifted blue type",
+  "value": 0.15,
+  "min": 0.15,
+  "max": 0.15,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_details"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.per_level",
+  "label": "Bubble pollen per bee level",
+  "value": 0.05,
+  "min": 0.05,
+  "max": 0.05,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "tw_bees"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.life",
+  "label": "Bubble lifetime",
+  "value": 4,
+  "min": 4,
+  "max": 4,
+  "unit": "s",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.touch_radius",
+  "label": "Bubble touch distance",
+  "value": 6,
+  "min": 4,
+  "max": 9,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.regrow",
+  "label": "Share of a flower a popped bubble regrows",
+  "value": 1.0,
+  "min": 0.4,
+  "max": 1.0,
+  "unit": "share",
+  "confidence": "estimate",
+  "sources": [
+   "tw_bees",
+   "wiki_flowers"
+  ],
+  "note": "The text says popped bubbles make flowers grow or refill; the amount is not given.",
+  "vary": true,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bubble.gold_boost",
+  "label": "Golden bubble extra per field boost stack",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "+x",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bubble",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gather.tadpole",
+  "label": "Tadpole bubble chance",
+  "value": 0.65,
+  "min": 0.65,
+  "max": 0.65,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gather",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gather.tadpole_g",
+  "label": "Gifted Tadpole bubble chance",
+  "value": 0.85,
+  "min": 0.85,
+  "max": 0.85,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gather",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gather.bubble",
+  "label": "Bubble Bee bubble chance",
+  "value": 0.35,
+  "min": 0.25,
+  "max": 0.35,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "One wiki page says 25%.",
+  "vary": false,
+  "group": "gather",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gather.bubble_g",
+  "label": "Gifted Bubble Bee bubble chance",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gather",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gather.fire",
+  "label": "Fire Bee flame chance",
+  "value": 0.35,
+  "min": 0.35,
+  "max": 0.35,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gather",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gather.fire_g",
+  "label": "Gifted Fire Bee flame chance",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gather",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gather.demon",
+  "label": "Demon Bee flame chance",
+  "value": 0.65,
+  "min": 0.65,
+  "max": 0.65,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gather",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gather.demon_g",
+  "label": "Gifted Demon Bee flame chance",
+  "value": 0.85,
+  "min": 0.85,
+  "max": 0.85,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gather",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "frog.life",
+  "label": "Frog lifetime",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "frog",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "frog.life_level",
+  "label": "Frog lifetime per level",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "frog",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "frog.gifted",
+  "label": "Gifted frog chance",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "frog",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "frog.gifted_level",
+  "label": "Gifted frog chance per level",
+  "value": 0.02,
+  "min": 0.02,
+  "max": 0.02,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "frog",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "frog.hop",
+  "label": "Seconds between frog hops",
+  "value": 4,
+  "min": 2,
+  "max": 8,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "tw_bees"
+  ],
+  "note": "Source says a frog makes bubbles after hopping or collecting tokens; no rate was found.",
+  "vary": true,
+  "group": "frog",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "frog.hop_studs",
+  "label": "Frog hop distance",
+  "value": 16,
+  "min": 8,
+  "max": 28,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "frog",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "frog.token_radius",
+  "label": "Frog token reach",
+  "value": 8,
+  "min": 4,
+  "max": 14,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "frog",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.blue_cap",
+  "label": "Blue Balloon capacity",
+  "value": 0.1666,
+  "min": 0.1666,
+  "max": 0.1666,
+  "unit": "x bag",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.gold_cap",
+  "label": "Gold Balloon capacity",
+  "value": 1.25,
+  "min": 1.25,
+  "max": 1.25,
+  "unit": "x bag",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.cap_level",
+  "label": "Balloon capacity per bee level",
+  "value": 0,
+  "min": 0,
+  "max": 0.05,
+  "unit": "+%",
+  "confidence": "assumption",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "The wiki says capacity scales with level; no number was found.",
+  "vary": true,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.life",
+  "label": "Balloon lifetime",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.life_level",
+  "label": "Balloon lifetime per level",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.inflate",
+  "label": "Inflate bonus to stored pollen",
+  "value": 0.05,
+  "min": 0.05,
+  "max": 0.05,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.max_inflations",
+  "label": "Inflations per balloon",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "times",
+  "confidence": "community",
+  "sources": [
+   "wiki_balloon"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.gold",
+  "label": "Gold Balloon chance",
+  "value": 0.05,
+  "min": 0.05,
+  "max": 0.05,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.gold_level",
+  "label": "Gold Balloon chance per level",
+  "value": 0.005,
+  "min": 0.005,
+  "max": 0.005,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.radius",
+  "label": "Area a balloon collects from (radius)",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "studs",
+  "confidence": "community",
+  "sources": [
+   "wiki_balloon"
+  ],
+  "note": "The shadow covers a radius of 5 flowers. Where shadows overlap, the balloon with the least pollen collects.",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.gold_radius",
+  "label": "Gold Balloon area (radius)",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "studs",
+  "confidence": "community",
+  "sources": [
+   "wiki_balloon"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.spread",
+  "label": "How far from you balloons appear",
+  "value": 18,
+  "min": 8,
+  "max": 36,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.drift",
+  "label": "Balloon drift speed",
+  "value": 1.5,
+  "min": 0.5,
+  "max": 4,
+  "unit": "studs/s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.divert",
+  "label": "Pollen under a balloon goes in the balloon, not the bag",
+  "value": 1,
+  "min": 1,
+  "max": 1,
+  "unit": "0 or 1",
+  "confidence": "community",
+  "sources": [
+   "wiki_balloon",
+   "user",
+   "tw_mech"
+  ],
+  "note": "1 = instead of the bag, 0 = in both. One player's logs fit 1.",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.unique_first",
+  "label": "Unique instant conversion also cuts balloon pollen",
+  "value": 0,
+  "min": 0,
+  "max": 0,
+  "unit": "0 or 1",
+  "confidence": "community",
+  "sources": [
+   "bm_blue"
+  ],
+  "note": "A blue guide says it only protects the bag.",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.deflate_k",
+  "label": "Hive balloon deflation at 1x bag",
+  "value": 5.65e-05,
+  "min": 3e-05,
+  "max": 0.0001,
+  "unit": "per s",
+  "confidence": "estimate",
+  "sources": [
+   "bm_blue"
+  ],
+  "note": "Fitted to two published points: a 1x balloon loses 3.33% in 10 min, a 100x balloon 99.9%.",
+  "vary": true,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.deflate_p",
+  "label": "Deflation growth with balloon size",
+  "value": 1.155,
+  "min": 1.0,
+  "max": 1.3,
+  "unit": "power",
+  "confidence": "estimate",
+  "sources": [
+   "bm_blue"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.party_tokens",
+  "label": "Tokens each balloon drops in a Surprise Party",
+  "value": 3,
+  "min": 1,
+  "max": 6,
+  "unit": "tokens",
+  "confidence": "assumption",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "balloon.party_cd",
+  "label": "Surprise Party cooldown",
+  "value": 480,
+  "min": 480,
+  "max": 480,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "balloon",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "aura.per",
+  "label": "Balloon Aura per balloon",
+  "value": 0.02,
+  "min": 0.02,
+  "max": 0.02,
+  "unit": "x pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "aura",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "aura.max",
+  "label": "Balloon Aura limit",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "aura",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "blessing.full",
+  "label": "Balloon pollen for 100 blessing stacks",
+  "value": 10000000000000.0,
+  "min": 10000000000000.0,
+  "max": 10000000000000.0,
+  "unit": "pollen",
+  "confidence": "community",
+  "sources": [
+   "wiki_balloon"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "blessing",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "blessing.exp",
+  "label": "Blessing curve exponent",
+  "value": 0.169,
+  "min": 0.15,
+  "max": 0.19,
+  "unit": "power",
+  "confidence": "estimate",
+  "sources": [
+   "wiki_balloon"
+  ],
+  "note": "Fits three community points: 7,500 pollen = 3 stacks, 165B = 50, 10T = 100.",
+  "vary": true,
+  "group": "blessing",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "blessing.cap",
+  "label": "Blessing capacity per stack",
+  "value": 0.03,
+  "min": 0.03,
+  "max": 0.03,
+  "unit": "+x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "blessing",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "blessing.honey",
+  "label": "Blessing honey at hive per stack",
+  "value": 0.015,
+  "min": 0.015,
+  "max": 0.015,
+  "unit": "+x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "blessing",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "blessing.dur",
+  "label": "Blessing duration",
+  "value": 3600,
+  "min": 3600,
+  "max": 3600,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "blessing",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "popstar.need",
+  "label": "Boost tokens for Pop Star",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "popstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "popstar.cd",
+  "label": "Pop Star cooldown",
+  "value": 60,
+  "min": 60,
+  "max": 60,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "popstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "popstar.dur",
+  "label": "Pop Star duration",
+  "value": 45,
+  "min": 45,
+  "max": 45,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "popstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "popstar.base",
+  "label": "Pop Star blue pollen",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "popstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "popstar.per_pop",
+  "label": "Pop Star per bubble",
+  "value": 0.01,
+  "min": 0.01,
+  "max": 0.01,
+  "unit": "+x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "popstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "popstar.max",
+  "label": "Pop Star limit",
+  "value": 4.5,
+  "min": 4.5,
+  "max": 4.5,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "popstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "popstar.instant",
+  "label": "Pop Star instant blue conversion",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "popstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "popstar.end_bubbles",
+  "label": "Bubbles when Pop Star ends",
+  "value": 8,
+  "min": 3,
+  "max": 20,
+  "unit": "bubbles",
+  "confidence": "assumption",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "The wiki says several, more with more pops.",
+  "vary": true,
+  "group": "popstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bloat.start",
+  "label": "Bubble Bloat from Pop Star start",
+  "value": 120,
+  "min": 120,
+  "max": 120,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bloat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bloat.pop",
+  "label": "Bubble Bloat per pop",
+  "value": 4,
+  "min": 4,
+  "max": 4,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bloat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bloat.gold",
+  "label": "Bubble Bloat per golden pop",
+  "value": 6,
+  "min": 6,
+  "max": 6,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bloat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bloat.full",
+  "label": "Bubble Bloat time limit",
+  "value": 9000,
+  "min": 9000,
+  "max": 9000,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bloat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bloat.max",
+  "label": "Bubble Bloat limit",
+  "value": 6,
+  "min": 6,
+  "max": 6,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bloat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bloat.convert",
+  "label": "Bubble Bloat also raises convert rate at the hive",
+  "value": 1,
+  "min": 1,
+  "max": 1,
+  "unit": "0 or 1",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives",
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bloat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bloat.exp",
+  "label": "Bubble Bloat curve exponent",
+  "value": 0.7,
+  "min": 0.4,
+  "max": 1.0,
+  "unit": "power",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "The curve between x1 and x6 was not found; 0.7 is the published nectar exponent.",
+  "vary": true,
+  "group": "bloat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.need",
+  "label": "Tokens for Star Shower",
+  "value": 40,
+  "min": 40,
+  "max": 40,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.cd",
+  "label": "Star Shower cooldown",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.count",
+  "label": "Stars per shower",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stars",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.flat",
+  "label": "Pollen converted per caught star",
+  "value": 1000000.0,
+  "min": 1000000.0,
+  "max": 1000000.0,
+  "unit": "pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.share",
+  "label": "Convert Total per caught star",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.pollen",
+  "label": "Star pollen",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "per flower",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.per_gifted",
+  "label": "Star pollen per gifted type",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.spread",
+  "label": "How far from you stars land",
+  "value": 28,
+  "min": 12,
+  "max": 55,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.radius",
+  "label": "Star catch distance",
+  "value": 8,
+  "min": 5,
+  "max": 12,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drain.need",
+  "label": "Blue tokens for Diamond Drain",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drain",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drain.cd",
+  "label": "Diamond Drain cooldown",
+  "value": 45,
+  "min": 45,
+  "max": 45,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drain",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drain.flat",
+  "label": "Diamond Drain flat conversion",
+  "value": 5000000.0,
+  "min": 5000000.0,
+  "max": 5000000.0,
+  "unit": "pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drain",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drain.per_blue",
+  "label": "Diamond Drain per blue bee",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drain",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drain.per_gifted",
+  "label": "Diamond Drain per gifted blue type",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drain",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "storm.need",
+  "label": "Boost tokens for Petal Storm",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "storm",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "storm.cd",
+  "label": "Petal Storm cooldown",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "storm",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "storm.hits",
+  "label": "Bee hits per Petal Storm",
+  "value": 25,
+  "min": 10,
+  "max": 60,
+  "unit": "hits",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "storm",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "shuriken.flat",
+  "label": "Shuriken conversion per hit",
+  "value": 10000.0,
+  "min": 10000.0,
+  "max": 10000.0,
+  "unit": "pollen",
+  "confidence": "datamined",
+  "sources": [
+   "bm_details"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "shuriken",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "shuriken.share",
+  "label": "Shuriken share of convert amount",
+  "value": 0.06,
+  "min": 0.06,
+  "max": 0.07,
+  "unit": "x",
+  "confidence": "community",
+  "sources": [
+   "bm_details",
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "shuriken",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "shuriken.range",
+  "label": "Shuriken flight distance",
+  "value": 45,
+  "min": 25,
+  "max": 70,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "shuriken",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "shuriken.hits",
+  "label": "Bee hits per wand shuriken",
+  "value": 1.5,
+  "min": 0.5,
+  "max": 4,
+  "unit": "hits",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "shuriken",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bbomb.need",
+  "label": "Bomb tokens for Bubble Bombs",
+  "value": 25,
+  "min": 25,
+  "max": 25,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bbomb",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bbomb.cd",
+  "label": "Bubble Bombs cooldown",
+  "value": 120,
+  "min": 120,
+  "max": 120,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bbomb",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bbomb.count",
+  "label": "Bubbles per Bubble Bombs",
+  "value": 25,
+  "min": 25,
+  "max": 25,
+  "unit": "bubbles",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "bbomb",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "coconut.count",
+  "label": "Coconuts per 5 Inspires",
+  "value": 5,
+  "min": 5,
+  "max": 5,
+  "unit": "coconuts",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "coconut",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "coconut.radius",
+  "label": "Coconut catch distance",
+  "value": 8,
+  "min": 5,
+  "max": 12,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "coconut",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flower.pool",
+  "label": "Pollen a small flower holds",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "base pollen",
+  "confidence": "community",
+  "sources": [
+   "wiki_flowers"
+  ],
+  "note": "30, 45, 60, 75 and 90 pollen at sizes x1 to x5.",
+  "vary": false,
+  "group": "flower",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flower.regrow",
+  "label": "Natural regrowth per flower",
+  "value": 1.0,
+  "min": 0.3,
+  "max": 3,
+  "unit": "base pollen/s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "flower",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flower.sprinkler",
+  "label": "Regrowth per sprinkler power",
+  "value": 1.0,
+  "min": 0.4,
+  "max": 2.5,
+  "unit": "base pollen",
+  "confidence": "assumption",
+  "sources": [
+   "bm_details"
+  ],
+  "note": "Supreme Saturator: radius 16, power 10, every second. What one power is worth was not found.",
+  "vary": true,
+  "group": "flower",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flower.tier2",
+  "label": "Flowers that start at tier 2",
+  "value": 0.35,
+  "min": 0.2,
+  "max": 0.45,
+  "unit": "share",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "flower",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flower.tier3",
+  "label": "Flowers that start at tier 3",
+  "value": 0.15,
+  "min": 0.05,
+  "max": 0.3,
+  "unit": "share",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "flower",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flower.polltime",
+  "label": "Pollination level duration",
+  "value": 60,
+  "min": 60,
+  "max": 60,
+  "unit": "s",
+  "confidence": "community",
+  "sources": [
+   "tw_mech",
+   "wiki_flowers"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "flower",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flower.max_tier",
+  "label": "Highest flower tier",
+  "value": 5,
+  "min": 5,
+  "max": 5,
+  "unit": "tier",
+  "confidence": "community",
+  "sources": [
+   "wiki_flowers"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "flower",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flame.flowers",
+  "label": "Flame area",
+  "value": 9,
+  "min": 9,
+  "max": 9,
+  "unit": "flowers",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "flame",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flame.life",
+  "label": "Flame lifetime",
+  "value": 4,
+  "min": 4,
+  "max": 4,
+  "unit": "s",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "flame",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "goo.honey",
+  "label": "Old flat goo bonus",
+  "value": 0.25,
+  "min": 0.25,
+  "max": 0.25,
+  "unit": "+%",
+  "confidence": "assumption",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "Not used since 1.5.0. The puddle rule below replaced it.",
+  "vary": false,
+  "group": "goo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "lob.bounces",
+  "label": "Times a lobbed bomb goes off",
+  "value": 2,
+  "min": 1,
+  "max": 3,
+  "unit": "landings",
+  "confidence": "community",
+  "sources": [
+   "bm_combos"
+  ],
+  "note": "Lobs bounce twice since Dec 19. Whether every landing works was not confirmed.",
+  "vary": true,
+  "group": "lob",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "lob.catch",
+  "label": "Chance you run to a lob in time when you play by hand",
+  "value": 0.5,
+  "min": 0.2,
+  "max": 1.0,
+  "unit": "chance",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "A macro never runs to a lob.",
+  "vary": true,
+  "group": "lob",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "lob.spread",
+  "label": "How far lobs land",
+  "value": 20,
+  "min": 8,
+  "max": 40,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "lob",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "lob.counts",
+  "label": "Share of lobbed abilities that count as collected tokens",
+  "value": 0,
+  "min": 0,
+  "max": 1,
+  "unit": "share",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "Decides whether lobbed boosts charge Pop Star and Star Shower. No source says.",
+  "vary": true,
+  "group": "lob",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "star.fall",
+  "label": "Seconds for a star to land",
+  "value": 2.5,
+  "min": 1.5,
+  "max": 4,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "star",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "combo.bomb_copy",
+  "label": "Power of the small bomb copies (Boom, Boom, Boom, Boom!!)",
+  "value": 0.5,
+  "min": 0.2,
+  "max": 1.0,
+  "unit": "x",
+  "confidence": "assumption",
+  "sources": [
+   "bm_combos"
+  ],
+  "note": "The text only says small copies.",
+  "vary": true,
+  "group": "combo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "dupe.life",
+  "label": "Duplicated token lifetime",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "dupe",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "fuzz.pollinate",
+  "label": "Fuzzy Coat pollination chance",
+  "value": 0.5,
+  "min": 0.2,
+  "max": 1.0,
+  "unit": "chance",
+  "confidence": "assumption",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "fuzz",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "haze.flowers",
+  "label": "Pollen Haze flowers per second",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "flowers",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "haze",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "haze.dur",
+  "label": "Pollen Haze duration",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "haze",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "haze.cd",
+  "label": "Pollen Haze cooldown",
+  "value": 180,
+  "min": 180,
+  "max": 180,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "haze",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "shimmer.base",
+  "label": "Shimmering Honey",
+  "value": 0.25,
+  "min": 0.25,
+  "max": 0.25,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "shimmer",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "shimmer.level",
+  "label": "Shimmering Honey per level",
+  "value": 0.025,
+  "min": 0.025,
+  "max": 0.025,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "shimmer",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "buoyant.balloon_convert",
+  "label": "Buoyant convert from balloons",
+  "value": 3,
+  "min": 3,
+  "max": 3,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "buoyant",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "convert.start",
+  "label": "Seconds before bees start converting",
+  "value": 4,
+  "min": 2,
+  "max": 8,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "convert",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "convert.science",
+  "label": "Science Enhancement per stack",
+  "value": 0.25,
+  "min": 0.25,
+  "max": 0.25,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "convert",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "energy.polar",
+  "label": "Polar Power energy per stack",
+  "value": 0.05,
+  "min": 0.05,
+  "max": 0.05,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "energy",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "nectar.exp",
+  "label": "Nectar curve exponent",
+  "value": 0.7,
+  "min": 0.7,
+  "max": 0.7,
+  "unit": "power",
+  "confidence": "community",
+  "sources": [
+   "bm_planters"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "nectar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.need",
+  "label": "Red Boost tokens for Scorching Star",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.dur",
+  "label": "Scorching Star duration",
+  "value": 45,
+  "min": 45,
+  "max": 45,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.cd",
+  "label": "Scorching Star cooldown",
+  "value": 60,
+  "min": 60,
+  "max": 60,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.base",
+  "label": "Scorching Star red pollen",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.top",
+  "label": "Scorching Star red pollen at its limit",
+  "value": 5,
+  "min": 5,
+  "max": 5,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.full",
+  "label": "Stacks for the limit",
+  "value": 250,
+  "min": 250,
+  "max": 250,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.rate",
+  "label": "Stacks per second near a flame",
+  "value": 5,
+  "min": 2,
+  "max": 10,
+  "unit": "stacks/s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "The wiki only says it grows the longer you stand near flames.",
+  "vary": true,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.flame",
+  "label": "Scorching Star instant flame conversion",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "heat.base",
+  "label": "Flame Heat red pollen",
+  "value": 1.2,
+  "min": 1.2,
+  "max": 1.2,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "heat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "heat.top",
+  "label": "Flame Heat red pollen at its limit",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "heat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "heat.full",
+  "label": "Seconds near flames for full Flame Heat",
+  "value": 20,
+  "min": 10,
+  "max": 20,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "The wiki lists up to 20 seconds and x2 at the limit; how it grows is assumed to be even.",
+  "vary": true,
+  "group": "heat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "heat.radius",
+  "label": "How close to a flame counts",
+  "value": 8,
+  "min": 5,
+  "max": 12,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "heat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "lob.reach",
+  "label": "How close a lob must land to touch you",
+  "value": 6,
+  "min": 4,
+  "max": 9,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "bm_combos"
+  ],
+  "note": "You must touch a lob before it lands, and creators say a macro misses nearly all of them. The distance itself is assumed to be that of other tokens.",
+  "vary": true,
+  "group": "lob",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "lob.alone",
+  "label": "Share of missed lobbed bombs that still go off",
+  "value": 0,
+  "min": 0,
+  "max": 0,
+  "unit": "share",
+  "confidence": "community",
+  "sources": [
+   "bm_combos"
+  ],
+  "note": "A lob you do not touch does nothing.",
+  "vary": false,
+  "group": "lob",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "target.radius",
+  "label": "How close you must walk to touch a target",
+  "value": 8,
+  "min": 5,
+  "max": 12,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "target",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "target.wait",
+  "label": "Seconds until the targets are shot",
+  "value": 4,
+  "min": 3,
+  "max": 6,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "The wiki says \"after a few seconds\".",
+  "vary": true,
+  "group": "target",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "precision.per",
+  "label": "Precision super-crit chance per stack",
+  "value": 0.02,
+  "min": 0.02,
+  "max": 0.02,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "precision",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "precision.max",
+  "label": "Precision stack limit",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "stacks",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "precision",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "precision.dur",
+  "label": "Precision duration",
+  "value": 60,
+  "min": 60,
+  "max": 60,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "precision",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "precise_mark.per",
+  "label": "Precise Mark critical and super-crit chance per mark",
+  "value": 0.07,
+  "min": 0.07,
+  "max": 0.07,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "precise_mark",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.level_attack",
+  "label": "Bee attack per bee level",
+  "value": 0.1,
+  "min": 0.05,
+  "max": 0.1,
+  "unit": "per level",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "Taken to grow like gather amount. It sets how much target shots and Star Saw collect.",
+  "vary": true,
+  "group": "bee",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "darkheat.instant",
+  "label": "Dark Heat instant red ability conversion, first dark flame",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "wiki_buffs",
+   "wiki_scythe"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "darkheat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "darkheat.per",
+  "label": "Dark Heat instant red ability conversion, each further dark flame",
+  "value": 0.01,
+  "min": 0.01,
+  "max": 0.01,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "wiki_scythe"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "darkheat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "darkheat.power",
+  "label": "Dark Heat super-crit power per dark flame",
+  "value": 0.05,
+  "min": 0.05,
+  "max": 0.05,
+  "unit": "x",
+  "confidence": "community",
+  "sources": [
+   "wiki_buffs",
+   "wiki_scythe"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "darkheat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "darkheat.max",
+  "label": "Dark flames that count",
+  "value": 100,
+  "min": 100,
+  "max": 100,
+  "unit": "flames",
+  "confidence": "community",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "The wiki lists x6 super-crit power and +109% at the limit, which is 100 dark flames.",
+  "vary": false,
+  "group": "darkheat",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "darkflame.flowers",
+  "label": "Dark flame area",
+  "value": 13,
+  "min": 13,
+  "max": 13,
+  "unit": "flowers",
+  "confidence": "community",
+  "sources": [
+   "wiki_flame"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "darkflame",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "darkflame.scorch",
+  "label": "Dark flames grow Scorching Star faster",
+  "value": 1.33,
+  "min": 1.33,
+  "max": 1.33,
+  "unit": "x",
+  "confidence": "community",
+  "sources": [
+   "wiki_flame",
+   "wiki_scythe"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "darkflame",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "fuel.flat",
+  "label": "Flame Fuel conversion per new flame",
+  "value": 50000.0,
+  "min": 50000.0,
+  "max": 50000.0,
+  "unit": "pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "fuel",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "fuel.share",
+  "label": "Flame Fuel conversion per new flame, share of Convert Total",
+  "value": 0.05,
+  "min": 0.05,
+  "max": 0.1,
+  "unit": "share",
+  "confidence": "community",
+  "sources": [
+   "wiki_buffs",
+   "wiki_tokens"
+  ],
+  "note": "One wiki page says 5%, another 10%.",
+  "vary": true,
+  "group": "fuel",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "fuel.life",
+  "label": "Flame Fuel flame duration",
+  "value": 1.5,
+  "min": 1.5,
+  "max": 1.5,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "fuel",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "fuel.dur",
+  "label": "Flame Fuel duration",
+  "value": 15,
+  "min": 15,
+  "max": 15,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "fuel",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "xflame.need",
+  "label": "Battle tokens for X-Flame",
+  "value": 25,
+  "min": 25,
+  "max": 25,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "xflame",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "xflame.cd",
+  "label": "X-Flame cooldown",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "xflame",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "ignite.need",
+  "label": "Red tokens for Ignite",
+  "value": 15,
+  "min": 15,
+  "max": 15,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "ignite",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.links",
+  "label": "Scorching Star conversion links",
+  "value": 5,
+  "min": 5,
+  "max": 5,
+  "unit": "links",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.links_top",
+  "label": "Scorching Star conversion links at its limit",
+  "value": 30,
+  "min": 30,
+  "max": 30,
+  "unit": "links",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scorch.any",
+  "label": "Any Boost token counts for Scorching Star",
+  "value": 0,
+  "min": 0,
+  "max": 1,
+  "unit": "0 or 1",
+  "confidence": "assumption",
+  "sources": [
+   "wiki_passives",
+   "wiki_buffs"
+  ],
+  "note": "One wiki page says Boost tokens, another says Red Boost tokens.",
+  "vary": true,
+  "group": "scorch",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "saw.pollen",
+  "label": "Star Saw pollen per flower",
+  "value": 3,
+  "min": 3,
+  "max": 3,
+  "unit": "pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "saw",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "saw.attack",
+  "label": "Star Saw extra pollen per 100 Total Attack",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "pollen",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "saw",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scatter.need",
+  "label": "Mark tokens for Coin Scatter",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scatter",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scatter.cd",
+  "label": "Coin Scatter cooldown",
+  "value": 120,
+  "min": 120,
+  "max": 120,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scatter",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scatter.share",
+  "label": "Coin Scatter conversion",
+  "value": 3,
+  "min": 3,
+  "max": 3,
+  "unit": "x Convert Total",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "scatter",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "morph.need",
+  "label": "Gummy Bee tokens for Gummy Morph",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "tokens",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "morph",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "morph.dur",
+  "label": "Gummy Morph duration",
+  "value": 10,
+  "min": 10,
+  "max": 10,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "morph",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "morph.gather",
+  "label": "Gummy Bee gather amount in Gummy Morph",
+  "value": 11,
+  "min": 11,
+  "max": 11,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "morph",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "target.level",
+  "label": "Target shot pollen per bee level",
+  "value": 0.1,
+  "min": 0,
+  "max": 0.1,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "The wiki gives x2 attack, +10% per level. Whether that is on top of the bee's own attack growth was not confirmed.",
+  "vary": true,
+  "group": "target",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flame.per_red",
+  "label": "Flame pollen per red bee",
+  "value": 0.02,
+  "min": 0.02,
+  "max": 0.02,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "flame",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flame.per_gifted",
+  "label": "Flame pollen per gifted red bee",
+  "value": 0.04,
+  "min": 0.04,
+  "max": 0.04,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "tw_mech"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "flame",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "goo.size",
+  "label": "Goo-covered flowers for a full +100% honey",
+  "value": 200,
+  "min": 200,
+  "max": 200,
+  "unit": "flowers",
+  "confidence": "community",
+  "sources": [
+   "wiki_goo"
+  ],
+  "note": "Extra honey = pollen from goo x the square root of (goo-covered flowers / 200).",
+  "vary": false,
+  "group": "goo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "goo.life",
+  "label": "How long goo stays on a flower",
+  "value": 10,
+  "min": 5,
+  "max": 20,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "Its bonus is taken to fade evenly over this time.",
+  "vary": true,
+  "group": "goo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "goo.trail",
+  "label": "Flowers the Gummy Boots cover as you walk",
+  "value": 5,
+  "min": 5,
+  "max": 5,
+  "unit": "flowers",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "goo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gball.per",
+  "label": "Gummyball stacks from one fresh goo flower",
+  "value": 2,
+  "min": 1,
+  "max": 5,
+  "unit": "stacks",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "No number was found, and white honey depends on it a lot: above about 3 the combo never runs out. The low value is on purpose.",
+  "vary": true,
+  "group": "gball",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gball.full",
+  "label": "Gummyball stacks for a launch",
+  "value": 1000,
+  "min": 1000,
+  "max": 1000,
+  "unit": "stacks",
+  "confidence": "community",
+  "sources": [
+   "wiki_buffs",
+   "bm_details"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gball",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gball.dur",
+  "label": "Gummyball stack duration",
+  "value": 12,
+  "min": 12,
+  "max": 12,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gball",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gball.white",
+  "label": "White pollen at full Gummyball or Combo",
+  "value": 0.1,
+  "min": 0.1,
+  "max": 0.1,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gball",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gball.life",
+  "label": "How long a Gummyball bounces",
+  "value": 15,
+  "min": 8,
+  "max": 25,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "gball",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gball.speed",
+  "label": "Gummyball speed",
+  "value": 60,
+  "min": 40,
+  "max": 90,
+  "unit": "studs/s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "gball",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gball.radius",
+  "label": "How close a Gummyball must pass to hit something",
+  "value": 8,
+  "min": 6,
+  "max": 10,
+  "unit": "studs",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "gball",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gcombo.goo",
+  "label": "Goo at a full Gummyball Combo",
+  "value": 11,
+  "min": 11,
+  "max": 11,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs",
+   "bm_details"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gcombo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gcombo.dur",
+  "label": "Gummyball Combo duration",
+  "value": 8,
+  "min": 8,
+  "max": 8,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gcombo",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gstar.chance",
+  "label": "Gummy Star chance per Gumdrop",
+  "value": 0.02,
+  "min": 0.02,
+  "max": 0.02,
+  "unit": "chance",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gstar.need",
+  "label": "Gumdrops that always give a Gummy Star",
+  "value": 75,
+  "min": 75,
+  "max": 75,
+  "unit": "Gumdrops",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gstar.cd",
+  "label": "Gummy Star cooldown",
+  "value": 60,
+  "min": 60,
+  "max": 60,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gstar.dur",
+  "label": "Gummy Star duration",
+  "value": 45,
+  "min": 45,
+  "max": 45,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gstar.top",
+  "label": "White pollen and goo at the Gummy Star limit",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gstar.grow",
+  "label": "Seconds of collecting goo until a Gummy Star is full",
+  "value": 30,
+  "min": 15,
+  "max": 45,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "gstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gstar.end",
+  "label": "Goo paid back when a Gummy Star pops, per gifted white bee type",
+  "value": 0.015,
+  "min": 0.015,
+  "max": 0.015,
+  "unit": "share",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_passives"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "gstar",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gumdrop.every",
+  "label": "Seconds between Gumdrops while you use them",
+  "value": 2,
+  "min": 1.5,
+  "max": 3,
+  "unit": "s",
+  "confidence": "community",
+  "sources": [
+   "bm_white"
+  ],
+  "note": "1,200 Gumdrops for a 40 minute boost.",
+  "vary": false,
+  "group": "gumdrop",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "gumdrop.flowers",
+  "label": "Flowers one Gumdrop covers",
+  "value": 30,
+  "min": 15,
+  "max": 50,
+  "unit": "flowers",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "gumdrop",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "scale.honey",
+  "label": "Account honey per pollen not modelled",
+  "value": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "unit": "x",
+  "confidence": "assumption",
+  "sources": [
+   "user"
+  ],
+  "note": "Only set when your account was read from the game: the Honey Per Pollen the game showed against what your listed gear gives.",
+  "vary": false,
+  "group": "scale",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "hand.marks",
+  "label": "Share of marks you stay in when you play by hand",
+  "value": 0.5,
+  "min": 0.2,
+  "max": 0.8,
+  "unit": "share",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "hand",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "hand.targets",
+  "label": "How often you do what you want with the targets when you play by hand",
+  "value": 0.8,
+  "min": 0.5,
+  "max": 1.0,
+  "unit": "chance",
+  "confidence": "assumption",
+  "sources": [
+   "bm_red"
+  ],
+  "note": "The red guide keeps 10 Precision and 3 Precise Marks up all the time, and leaves targets alone for Red Boost after that.",
+  "vary": true,
+  "group": "hand",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drive.red",
+  "label": "Digital Bee attack per Red Drive",
+  "value": 0.03,
+  "min": 0.03,
+  "max": 0.03,
+  "unit": "attack",
+  "confidence": "community",
+  "sources": [
+   "wiki_digital"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drive",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drive.blue",
+  "label": "Digital Bee convert amount per Blue Drive",
+  "value": 2,
+  "min": 2,
+  "max": 2,
+  "unit": "pollen",
+  "confidence": "community",
+  "sources": [
+   "wiki_digital"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drive",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drive.white",
+  "label": "Digital Bee gather amount per White Drive",
+  "value": 0.25,
+  "min": 0.25,
+  "max": 0.25,
+  "unit": "pollen",
+  "confidence": "community",
+  "sources": [
+   "wiki_digital"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drive",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drive.glitched",
+  "label": "Digital Bee ability rate per Glitched Drive",
+  "value": 0.0005,
+  "min": 0.0005,
+  "max": 0.0005,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "wiki_digital"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drive",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drive.dupe",
+  "label": "Ability duplication chance per 10 Glitched Drives",
+  "value": 0.00025,
+  "min": 0.0002,
+  "max": 0.0003,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "wiki_digital"
+  ],
+  "note": "Two versions of the wiki disagree: 0.02% and 0.03%.",
+  "vary": true,
+  "group": "drive",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "drive.all_dupe",
+  "label": "Ability duplication chance with all 2,000 drives",
+  "value": 0.005,
+  "min": 0.005,
+  "max": 0.005,
+  "unit": "+%",
+  "confidence": "community",
+  "sources": [
+   "wiki_digital"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "drive",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.dur",
+  "label": "Glitch corrupts the field for",
+  "value": 20,
+  "min": 20,
+  "max": 20,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.dur_level",
+  "label": "Glitch corruption per bee level",
+  "value": 1,
+  "min": 1,
+  "max": 1,
+  "unit": "s",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_tokens"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.base",
+  "label": "Field corruption without any drives",
+  "value": 0.05,
+  "min": 0,
+  "max": 0.2,
+  "unit": "share",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "The wiki gives what the lowest and the highest corruption do, not how much each drive adds.",
+  "vary": true,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.glitched",
+  "label": "Field corruption from 500 Glitched Drives",
+  "value": 0.5,
+  "min": 0.3,
+  "max": 0.7,
+  "unit": "share",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "No source gives the amount per drive.",
+  "vary": true,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.color",
+  "label": "Field corruption from 500 drives of the field's color",
+  "value": 0.45,
+  "min": 0.2,
+  "max": 0.6,
+  "unit": "share",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "The wiki says drives count in fields with flowers of their color, without a number.",
+  "vary": true,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.chance",
+  "label": "Duplication chance in a corrupted field, lowest",
+  "value": 0.08,
+  "min": 0.08,
+  "max": 0.08,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.chance_top",
+  "label": "Duplication chance in a corrupted field, highest",
+  "value": 0.2,
+  "min": 0.2,
+  "max": 0.2,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.pollen",
+  "label": "Duplicated ability pollen in a corrupted field, lowest",
+  "value": 1.1,
+  "min": 1.1,
+  "max": 1.1,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.pollen_top",
+  "label": "Duplicated ability pollen in a corrupted field, highest",
+  "value": 3,
+  "min": 3,
+  "max": 3,
+  "unit": "x",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.instant",
+  "label": "Instant conversion of duplicated abilities, lowest",
+  "value": 0.2,
+  "min": 0.2,
+  "max": 0.2,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "corrupt.instant_top",
+  "label": "Instant conversion of duplicated abilities, highest",
+  "value": 0.9,
+  "min": 0.9,
+  "max": 0.9,
+  "unit": "+%",
+  "confidence": "datamined",
+  "sources": [
+   "wiki_buffs"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "corrupt",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "smile.every",
+  "label": "Seconds between Smile Tokens in a corrupted field",
+  "value": 22,
+  "min": 22,
+  "max": 22,
+  "unit": "s",
+  "confidence": "community",
+  "sources": [
+   "wiki_digital"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "smile",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "smile.fast",
+  "label": "The same with 500 Glitched Drives",
+  "value": 14,
+  "min": 14,
+  "max": 14,
+  "unit": "s",
+  "confidence": "community",
+  "sources": [
+   "wiki_digital"
+  ],
+  "note": "",
+  "vary": false,
+  "group": "smile",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "smile.flowers",
+  "label": "Flowers a Smile Token collects from",
+  "value": 29,
+  "min": 13,
+  "max": 49,
+  "unit": "flowers",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "",
+  "vary": true,
+  "group": "smile",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "hand.window",
+  "label": "By hand: how long you watch your honey before deciding to stay with a full bag",
+  "value": 20,
+  "min": 10,
+  "max": 40,
+  "unit": "s",
+  "confidence": "assumption",
+  "sources": [
+   "assume"
+  ],
+  "note": "You go home only when a trip pays more than staying.",
+  "vary": true,
+  "group": "hand",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "flower.pool_tier",
+  "label": "Extra pollen a flower holds per size",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "of a small flower",
+  "confidence": "community",
+  "sources": [
+   "wiki_flowers"
+  ],
+  "note": "30 pollen at x1 and 15 more for each size. Regrowth is taken to grow in the same proportion.",
+  "vary": false,
+  "group": "flower",
+  "verified": "2026-12-25"
+ },
+ {
+  "id": "bee.sleep_shocked",
+  "label": "Shocked Bee sleep compared with other bees",
+  "value": 0.5,
+  "min": 0.5,
+  "max": 0.5,
+  "unit": "x",
+  "confidence": "community",
+  "sources": [
+   "tw_beemech"
+  ],
+  "note": "15 seconds in place of 30.",
+  "vary": false,
+  "group": "bee",
+  "verified": "2026-12-25"
+ }
+]

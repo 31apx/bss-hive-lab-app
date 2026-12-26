@@ -1,0 +1,9 @@
+[package]
+name = "bss-scan"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+[lib]
+name = "bss_scan"
+[dependencies]
+serde_json = "1"

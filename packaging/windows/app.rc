@@ -1,0 +1,16 @@
+1 ICON "../icon/icon.ico"
+1 VERSIONINFO
+FILEVERSION @C@
+PRODUCTVERSION @C@
+{
+ BLOCK "StringFileInfo" { BLOCK "040904b0" {
+  VALUE "FileDescription", "BSS Hive Lab"
+  VALUE "ProductName", "BSS Hive Lab"
+  VALUE "FileVersion", "@V@"
+  VALUE "ProductVersion", "@V@"
+  VALUE "InternalName", "bss-hive-lab"
+  VALUE "OriginalFilename", "BSS Hive Lab.exe"
+  VALUE "LegalCopyright", "Unofficial fan tool"
+ } }
+ BLOCK "VarFileInfo" { VALUE "Translation", 0x409, 1200 }
+}

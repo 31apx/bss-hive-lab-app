@@ -1,0 +1,750 @@
+[
+ {
+  "id": "moon",
+  "name": "Moon Amulet",
+  "lines": [
+   {
+    "stat": "Capacity",
+    "range": "+25,000 - +250,000",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Ticket Chance",
+    "range": "+1% - +5%",
+    "selection": "Potentially"
+   },
+   {
+    "stat": "Movement Collection",
+    "range": "+1 - +3",
+    "selection": "Potentially"
+   },
+   {
+    "stat": "Bond From Treats",
+    "range": "+3% - +10%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+20% - +50%"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+1% - +5%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Honey Per Pollen",
+    "range": "+2% - +8%"
+   },
+   {
+    "stat": "Instant Conversion",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Bond From Battle",
+    "range": "+5% - +12%"
+   },
+   {
+    "stat": "Pollen From Tools",
+    "range": "+10% - +20%"
+   },
+   {
+    "stat": "Bee Gather Pollen",
+    "range": "+10% - +25%"
+   },
+   {
+    "stat": "Pineapple Patch Pollen",
+    "range": "+50% - +150%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Spend 100 Moon Charms at the Moon Amulet Generator.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "ant",
+  "name": "Ant Amulet",
+  "lines": [
+   {
+    "stat": "Convert Rate",
+    "range": "+90% - +110%",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Player Movespeed",
+    "range": "+2 - +3",
+    "selection": "Select 3"
+   },
+   {
+    "stat": "Critical Chance",
+    "range": "+2% - +3%"
+   },
+   {
+    "stat": "Critical Power",
+    "range": "+35% - +50%"
+   },
+   {
+    "stat": "Bee Attack",
+    "range": "+1"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+20% - +30%",
+    "selection": "Select 2"
+   },
+   {
+    "stat": "Red Pollen",
+    "range": "+20% - +30%"
+   },
+   {
+    "stat": "Blue Pollen",
+    "range": "+20% - +30%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Earn an Ant Challenge score. The score determines the tier.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "king-beetle",
+  "name": "King Beetle Amulet",
+  "lines": [
+   {
+    "stat": "Convert Rate",
+    "range": "+25% - +100%",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Red Bee Attack",
+    "range": "+0 - +1",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Blue Bee Attack",
+    "range": "+0 - +1"
+   },
+   {
+    "stat": "Bee Attack",
+    "range": "+0 - +1"
+   },
+   {
+    "stat": "Mushroom Field Pollen",
+    "range": "+20% - +100%",
+    "selection": "Select 2"
+   },
+   {
+    "stat": "Blue Flower Field Pollen",
+    "range": "+20% - +100%"
+   },
+   {
+    "stat": "Clover Field Pollen",
+    "range": "+20% - +100%"
+   },
+   {
+    "stat": "Strawberry Field Pollen",
+    "range": "+20% - +100%"
+   },
+   {
+    "stat": "Bamboo Field Pollen",
+    "range": "+20% - +100%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Obtain it as a possible drop from the King Beetle.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "shell",
+  "name": "Shell Amulet",
+  "lines": [
+   {
+    "stat": "Goo",
+    "range": "+11% - +15%",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Honey From Tokens",
+    "range": "+41% - +50%",
+    "selection": "Select 2"
+   },
+   {
+    "stat": "Bond From Battle",
+    "range": "+16% - +20%"
+   },
+   {
+    "stat": "Convert Amount",
+    "range": "+21 - +25"
+   },
+   {
+    "stat": "Defense",
+    "range": "+5%"
+   },
+   {
+    "stat": "Pollen From Tools",
+    "range": "+16% - +20%"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+4% - +5%"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+32% - +40%"
+   },
+   {
+    "stat": "Goo Conversion",
+    "range": "+8% - +10%"
+   },
+   {
+    "stat": "Stump Field Pollen",
+    "range": "+56% - +65%",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Cactus Field Pollen",
+    "range": "+26% - +30%",
+    "selection": "Select 3"
+   },
+   {
+    "stat": "Pineapple Patch Pollen",
+    "range": "+26% - +30%"
+   },
+   {
+    "stat": "Pumpkin Patch Pollen",
+    "range": "+26% - +30%"
+   },
+   {
+    "stat": "Dandelion Field Pollen",
+    "range": "+26% - +30%"
+   },
+   {
+    "stat": "Clover Field Pollen",
+    "range": "+26% - +30%"
+   },
+   {
+    "stat": "Spider Field Pollen",
+    "range": "+26% - +30%"
+   },
+   {
+    "stat": "Sunflower Field Pollen",
+    "range": "+26% - +30%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Defeat the Stump Snail to earn a Shell Amulet.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "stick-bug",
+  "name": "Stick Bug Amulet",
+  "lines": [
+   {
+    "stat": "Capacity",
+    "range": "+200,000 - +300,000",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Convert Rate",
+    "range": "x1.2 - x1.25",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Pollen From Tools",
+    "range": "+15% - +20%",
+    "selection": "Potentially"
+   },
+   {
+    "stat": "Monster Respawn Time",
+    "range": "+5% - +10%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Bond From Battle",
+    "range": "+8% - +15%"
+   },
+   {
+    "stat": "Bee Attack",
+    "range": "+1"
+   },
+   {
+    "stat": "Red Bee Attack",
+    "range": "+1",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Blue Bee Attack",
+    "range": "+1"
+   },
+   {
+    "stat": "Red Bee Attack",
+    "range": "+2"
+   },
+   {
+    "stat": "Blue Bee Attack",
+    "range": "+2"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+25% - +30%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Red Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Blue Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+8% - +10%"
+   },
+   {
+    "stat": "Honey From Tokens",
+    "range": "+81% - +100%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Bee Attack",
+    "range": "+9% - +10%"
+   },
+   {
+    "stat": "Blue Bomb Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Red Bomb Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Buzz Bomb Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Bomb Pollen",
+    "range": "+15%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Earn a qualifying score and Stick Bug level in the Stick Bug Challenge.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "cog",
+  "name": "Cog Amulet",
+  "lines": [
+   {
+    "stat": "Capacity",
+    "range": "+200,000 - +250,000",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Bee Attack",
+    "range": "+10% - +15%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Red/Colorless/Blue Bee Attack",
+    "range": "+1 - +2"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+25% - +30%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Red Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Blue Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+6% - +10%"
+   },
+   {
+    "stat": "Bubble Pollen",
+    "range": "+25% - +30%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Flame Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Bee Gather Pollen",
+    "range": "+25% - +30%"
+   },
+   {
+    "stat": "Mark Ability Pollen",
+    "range": "+15% - +20%"
+   },
+   {
+    "stat": "Event Bee Ability Pollen",
+    "range": "+15% - +20%"
+   },
+   {
+    "stat": "Super-Crit Power",
+    "range": "+15% - +25%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Honey From Tokens",
+    "range": "+50% - +75%"
+   },
+   {
+    "stat": "Nectar",
+    "range": "+5%"
+   },
+   {
+    "stat": "Ability Token Lifespan",
+    "range": "+5% - +10%"
+   },
+   {
+    "stat": "Instant White Conversion",
+    "range": "+4% - +5%",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Instant Red Conversion",
+    "range": "+4% - +5%"
+   },
+   {
+    "stat": "Instant Blue Conversion",
+    "range": "+4% - +5%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Reach the qualifying rounds of the Robo Bear Challenge.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "bronze-star",
+  "name": "Bronze Star Amulet",
+  "lines": [
+   {
+    "stat": "Capacity",
+    "range": "x1.25",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Convert Rate",
+    "range": "x1.05 - x1.15",
+    "selection": "Select 2"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+5% - +15%"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Red Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Blue Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Bee Ability Rate",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Critical Chance",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Bee Gather Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Instant Conversion",
+    "range": "+3% - +10%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Discover 5 Gifted bee types and spend 25 million Honey in the Star Hall.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "silver-star",
+  "name": "Silver Star Amulet",
+  "lines": [
+   {
+    "stat": "Capacity",
+    "range": "x1.5",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Convert Rate",
+    "range": "x1.05 - x1.15",
+    "selection": "Select 3"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+5% - +15%"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Red Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Blue Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Bee Ability Rate",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Critical Chance",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Bee Gather Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Instant Conversion",
+    "range": "+3% - +10%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Discover 10 Gifted bee types and spend 50 million Honey in the Star Hall.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "gold-star",
+  "name": "Gold Star Amulet",
+  "lines": [
+   {
+    "stat": "Capacity",
+    "range": "x1.75",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Convert Rate",
+    "range": "x1.05 - x1.15",
+    "selection": "Select 4"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+5% - +15%"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Red Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Blue Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Bee Ability Rate",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Critical Chance",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Bee Gather Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Instant Conversion",
+    "range": "+3% - +10%"
+   }
+  ],
+  "passives": [],
+  "obtain": "Discover 20 Gifted bee types and spend 250 million Honey in the Star Hall.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "diamond-star",
+  "name": "Diamond Star Amulet",
+  "lines": [
+   {
+    "stat": "Capacity",
+    "range": "x2",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Convert Rate",
+    "range": "x1.05 - x1.15",
+    "selection": "Select 5"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+5% - +15%"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Red Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Blue Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Bee Ability Rate",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Critical Chance",
+    "range": "+1% - +5%"
+   },
+   {
+    "stat": "Bee Gather Pollen",
+    "range": "+15% - +50%"
+   },
+   {
+    "stat": "Instant Conversion",
+    "range": "+3% - +10%"
+   },
+   {
+    "stat": "Guiding Star",
+    "range": "-",
+    "selection": "Select 1"
+   },
+   {
+    "stat": "Star Shower",
+    "range": "-"
+   }
+  ],
+  "passives": [],
+  "obtain": "Discover 30 Gifted bee types and spend 1 billion Honey in the Star Hall.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ },
+ {
+  "id": "supreme-star",
+  "name": "Supreme Star Amulet",
+  "lines": [
+   {
+    "stat": "Capacity",
+    "range": "x2.5",
+    "selection": "Guaranteed"
+   },
+   {
+    "stat": "Convert Rate",
+    "range": "x1.05 - x1.25",
+    "selection": "Select 5"
+   },
+   {
+    "stat": "Pollen",
+    "range": "+5% - +20%"
+   },
+   {
+    "stat": "White Pollen",
+    "range": "+15% - +70%"
+   },
+   {
+    "stat": "Red Pollen",
+    "range": "+15% - +70%"
+   },
+   {
+    "stat": "Blue Pollen",
+    "range": "+15% - +70%"
+   },
+   {
+    "stat": "Bee Ability Rate",
+    "range": "+1% - +7%"
+   },
+   {
+    "stat": "Critical Chance",
+    "range": "+1% - +7%"
+   },
+   {
+    "stat": "Bee Gather Pollen",
+    "range": "+15% - +70%"
+   },
+   {
+    "stat": "Instant Conversion",
+    "range": "+3% - +12%"
+   },
+   {
+    "stat": "Guiding Star",
+    "range": "-",
+    "selection": "Select 1 or 2"
+   },
+   {
+    "stat": "Pop Star",
+    "range": "-"
+   },
+   {
+    "stat": "Star Shower",
+    "range": "-"
+   },
+   {
+    "stat": "Gummy Star",
+    "range": "-"
+   },
+   {
+    "stat": "Scorching Star",
+    "range": "-"
+   },
+   {
+    "stat": "Star Saw",
+    "range": "-"
+   }
+  ],
+  "passives": [],
+  "obtain": "Discover 40 Gifted bee types and spend 10 billion Honey for a standard roll. The 500 billion option guarantees two passives.",
+  "sources": [
+   "bm_amulets"
+  ],
+  "confidence": "community"
+ }
+]

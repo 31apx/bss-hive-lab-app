@@ -1,0 +1,1951 @@
+[
+ {
+  "id": "basic",
+  "name": "Basic Bee",
+  "rarity": "common",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 14,
+  "attack": 1,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.2 Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "mult",
+    "v": 1.2
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "sunflower",
+   "clover",
+   "mountain-top"
+  ],
+  "dislikes": [
+   "spider"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "bomber",
+  "name": "Bomber Bee",
+  "rarity": "rare",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 15.4,
+  "attack": 2,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 120,
+  "convert_time": 4,
+  "abilities": [
+   "buzz_bomb"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.1 Bomb Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "bomb_pollen",
+    "op": "mult",
+    "v": 1.1
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "dandelion",
+   "cactus"
+  ],
+  "dislikes": [
+   "pumpkin"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "brave",
+  "name": "Brave Bee",
+  "rarity": "rare",
+  "color": "colorless",
+  "energy": 30,
+  "speed": 16.8,
+  "attack": 6,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 200,
+  "convert_time": 4,
+  "abilities": [],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+1 Bee Attack",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "clover",
+   "spider"
+  ],
+  "dislikes": [
+   "dandelion"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "bumble",
+  "name": "Bumble Bee",
+  "rarity": "rare",
+  "color": "blue",
+  "energy": 40,
+  "speed": 10.5,
+  "attack": 1,
+  "gather_amount": 18,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "blue_bomb"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.1 Capacity",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.1
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "blue-flower",
+   "stump"
+  ],
+  "dislikes": [
+   "mushroom"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "cool",
+  "name": "Cool Bee",
+  "rarity": "rare",
+  "color": "blue",
+  "energy": 20,
+  "speed": 14,
+  "attack": 2,
+  "gather_amount": 10,
+  "gather_time": 3,
+  "convert_amount": 120,
+  "convert_time": 4,
+  "abilities": [
+   "blue_boost"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.1 Blue Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "mult",
+    "v": 1.1
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "bamboo",
+   "pine-tree"
+  ],
+  "dislikes": [
+   "strawberry"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "hasty",
+  "name": "Hasty Bee",
+  "rarity": "rare",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 19.6,
+  "attack": 1,
+  "gather_amount": 10,
+  "gather_time": 3,
+  "convert_amount": 80,
+  "convert_time": 3,
+  "abilities": [
+   "haste"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+15% Player Movespeed",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "sunflower",
+   "cactus"
+  ],
+  "dislikes": [
+   "stump",
+   "pumpkin"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "looker",
+  "name": "Looker Bee",
+  "rarity": "rare",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 14,
+  "attack": 1,
+  "gather_amount": 13,
+  "gather_time": 4,
+  "convert_amount": 160,
+  "convert_time": 4,
+  "abilities": [
+   "focus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+25% Critical Power",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "crit_power",
+    "op": "pct",
+    "v": 0.25
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "clover",
+   "mountain-top"
+  ],
+  "dislikes": [
+   "sunflower",
+   "pepper"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "rad",
+  "name": "Rad Bee",
+  "rarity": "rare",
+  "color": "red",
+  "energy": 20,
+  "speed": 14,
+  "attack": 1,
+  "gather_amount": 13,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 3,
+  "abilities": [
+   "red_boost"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.1 Red Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "mult",
+    "v": 1.1
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "mushroom",
+   "rose"
+  ],
+  "dislikes": [
+   "pine-tree"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "rascal",
+  "name": "Rascal Bee",
+  "rarity": "rare",
+  "color": "red",
+  "energy": 20,
+  "speed": 16.1,
+  "attack": 3,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "red_bomb"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.25 Red Bomb Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "red_bomb_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "mushroom",
+   "rose"
+  ],
+  "dislikes": [
+   "pine-tree"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "stubborn",
+  "name": "Stubborn Bee",
+  "rarity": "rare",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 11.9,
+  "attack": 3,
+  "gather_amount": 10,
+  "gather_time": 6,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "pollen_mark"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+15% Ability Token Lifespan",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "token_lifespan",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "dandelion",
+   "clover"
+  ],
+  "dislikes": [
+   "rose"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "bubble",
+  "name": "Bubble Bee",
+  "rarity": "epic",
+  "color": "blue",
+  "energy": 20,
+  "speed": 16.1,
+  "attack": 3,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 160,
+  "convert_time": 4,
+  "abilities": [
+   "blue_bomb"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.25 Bubble Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "bubble_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "passive": "Gathering Bubbles 35% (50% gifted)",
+  "self": {},
+  "likes": [
+   "blue-flower",
+   "pine-tree"
+  ],
+  "dislikes": [
+   "strawberry"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "bucko",
+  "name": "Bucko Bee",
+  "rarity": "epic",
+  "color": "blue",
+  "energy": 30,
+  "speed": 15.4,
+  "attack": 5,
+  "gather_amount": 17,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 3,
+  "abilities": [
+   "blue_boost"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+20% Blue Field Capacity",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "blue_field_capacity",
+    "op": "pct",
+    "v": 0.2
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "blue-flower",
+   "bamboo",
+   "pine-tree"
+  ],
+  "dislikes": [
+   "strawberry",
+   "rose"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "commander",
+  "name": "Commander Bee",
+  "rarity": "epic",
+  "color": "colorless",
+  "energy": 30,
+  "speed": 14,
+  "attack": 4,
+  "gather_amount": 15,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "focus",
+   "buzz_bomb"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+3% Critical Chance",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "crit_chance",
+    "op": "pct",
+    "v": 0.03
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "spider",
+   "cactus"
+  ],
+  "dislikes": [
+   "dandelion"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "demo",
+  "name": "Demo Bee",
+  "rarity": "epic",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 16.8,
+  "attack": 3,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 330,
+  "convert_time": 4,
+  "abilities": [
+   "buzz_bomb_plus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.25 Buzz Bomb Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "buzz_bomb_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "dandelion",
+   "cactus"
+  ],
+  "dislikes": [
+   "rose"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "exhausted",
+  "name": "Exhausted Bee",
+  "rarity": "epic",
+  "color": "colorless",
+  "energy": null,
+  "speed": 10.5,
+  "attack": 2,
+  "gather_amount": 10,
+  "gather_time": 4.6,
+  "convert_amount": 240,
+  "convert_time": 4,
+  "abilities": [
+   "buzz_bomb",
+   "token_link"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+20% White Field Capacity",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "white_field_capacity",
+    "op": "pct",
+    "v": 0.2
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "sunflower",
+   "dandelion",
+   "stump"
+  ],
+  "dislikes": [
+   "cactus"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "fire",
+  "name": "Fire Bee",
+  "rarity": "epic",
+  "color": "red",
+  "energy": 25,
+  "speed": 11.2,
+  "attack": 4,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "red_bomb_plus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.25 Flame Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "flame_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "passive": "Gathering Flames 35% (50% gifted)",
+  "self": {},
+  "likes": [
+   "mushroom",
+   "strawberry"
+  ],
+  "dislikes": [
+   "pine-tree"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "frosty",
+  "name": "Frosty Bee",
+  "rarity": "epic",
+  "color": "blue",
+  "energy": 25,
+  "speed": 11.2,
+  "attack": 1,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "blue_boost",
+   "blue_bomb_plus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.25 Blue Bomb Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "blue_bomb_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "blue-flower",
+   "mountain-top"
+  ],
+  "dislikes": [
+   "mushroom",
+   "pepper"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "honey",
+  "name": "Honey Bee",
+  "rarity": "epic",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 14,
+  "attack": 1,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 360,
+  "convert_time": 2,
+  "abilities": [
+   "honey_gift",
+   "honey_mark"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.5 Honey From Tokens",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "honey_from_tokens",
+    "op": "mult",
+    "v": 1.5
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "pumpkin",
+   "mountain-top"
+  ],
+  "dislikes": [
+   "spider"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "rage",
+  "name": "Rage Bee",
+  "rarity": "epic",
+  "color": "red",
+  "energy": 20,
+  "speed": 15.4,
+  "attack": 5,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "rage",
+   "token_link"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+10% Bee Attack",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "spider",
+   "rose"
+  ],
+  "dislikes": [
+   "blue-flower"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "riley",
+  "name": "Riley Bee",
+  "rarity": "epic",
+  "color": "red",
+  "energy": 25,
+  "speed": 15.4,
+  "attack": 5,
+  "gather_amount": 10,
+  "gather_time": 2,
+  "convert_amount": 140,
+  "convert_time": 4,
+  "abilities": [
+   "red_boost"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+20% Red Field Capacity",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "red_field_capacity",
+    "op": "pct",
+    "v": 0.2
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "mushroom",
+   "strawberry",
+   "rose"
+  ],
+  "dislikes": [
+   "bamboo",
+   "pine-tree"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "shocked",
+  "name": "Shocked Bee",
+  "rarity": "epic",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 19.6,
+  "attack": 2,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 2,
+  "abilities": [
+   "haste",
+   "token_link"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.1 White Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "mult",
+    "v": 1.1
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "spider",
+   "pineapple"
+  ],
+  "dislikes": [
+   "mushroom"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "baby",
+  "name": "Baby Bee",
+  "rarity": "legendary",
+  "color": "colorless",
+  "energy": 15,
+  "speed": 10.5,
+  "attack": 0,
+  "gather_amount": 10,
+  "gather_time": 5,
+  "convert_amount": 80,
+  "convert_time": 5,
+  "abilities": [
+   "baby_love"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+25% Loot Luck",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "loot_luck",
+    "op": "pct",
+    "v": 0.25
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "sunflower",
+   "dandelion",
+   "mushroom",
+   "blue-flower"
+  ],
+  "dislikes": [
+   "spider",
+   "stump",
+   "cactus",
+   "pine-tree",
+   "rose",
+   "pepper"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "carpenter",
+  "name": "Carpenter Bee",
+  "rarity": "legendary",
+  "color": "colorless",
+  "energy": 25,
+  "speed": 11.2,
+  "attack": 5,
+  "gather_amount": 10,
+  "gather_time": 3,
+  "convert_amount": 120,
+  "convert_time": 4,
+  "abilities": [
+   "honey_mark_plus",
+   "pollen_mark"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+25% Pollen From Tools",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "tool_pollen",
+    "op": "pct",
+    "v": 0.25
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "bamboo",
+   "pine-tree"
+  ],
+  "dislikes": [
+   "mountain-top"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "demon",
+  "name": "Demon Bee",
+  "rarity": "legendary",
+  "color": "red",
+  "energy": 20,
+  "speed": 10.5,
+  "attack": 8,
+  "gather_amount": 35,
+  "gather_time": 4,
+  "convert_amount": 60,
+  "convert_time": 4,
+  "abilities": [
+   "red_bomb",
+   "red_bomb_plus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+20% Instant Bomb Conversion",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "instant_bomb",
+    "op": "pct",
+    "v": 0.2
+   }
+  ],
+  "passive": "Gathering Flames 65% (85% gifted)",
+  "self": {
+   "instant": 0.1,
+   "instant_gifted": 0.2
+  },
+  "likes": [
+   "mushroom",
+   "spider"
+  ],
+  "dislikes": [
+   "mountain-top"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "diamond",
+  "name": "Diamond Bee",
+  "rarity": "legendary",
+  "color": "blue",
+  "energy": 20,
+  "speed": 14,
+  "attack": 1,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 1000,
+  "convert_time": 4,
+  "abilities": [
+   "blue_boost",
+   "honey_gift_plus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.2 Convert Rate",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "mult",
+    "v": 1.2
+   }
+  ],
+  "passive": "Shimmering Honey +25% (+2.5% per level) honey at the hive, doubled if gifted",
+  "self": {},
+  "likes": [
+   "blue-flower",
+   "pineapple"
+  ],
+  "dislikes": [
+   "rose"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "lion",
+  "name": "Lion Bee",
+  "rarity": "legendary",
+  "color": "colorless",
+  "energy": 60,
+  "speed": 19.6,
+  "attack": 10,
+  "gather_amount": 20,
+  "gather_time": 4,
+  "convert_amount": 160,
+  "convert_time": 2,
+  "abilities": [
+   "buzz_bomb_plus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+5% Gifted Bee Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "gifted_bee_pollen",
+    "op": "pct",
+    "v": 0.05
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "pineapple",
+   "ant"
+  ],
+  "dislikes": [
+   "clover"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "music",
+  "name": "Music Bee",
+  "rarity": "legendary",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 16.1,
+  "attack": 1,
+  "gather_amount": 16,
+  "gather_time": 4,
+  "convert_amount": 240,
+  "convert_time": 4,
+  "abilities": [
+   "melody",
+   "focus",
+   "token_link"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+25% Pollen From Bee Gathering",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "gather_pollen",
+    "op": "pct",
+    "v": 0.25
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "dandelion",
+   "clover"
+  ],
+  "dislikes": [
+   "cactus"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "ninja",
+  "name": "Ninja Bee",
+  "rarity": "legendary",
+  "color": "blue",
+  "energy": 20,
+  "speed": 21,
+  "attack": 4,
+  "gather_amount": 10,
+  "gather_time": 2,
+  "convert_amount": 80,
+  "convert_time": 2,
+  "abilities": [
+   "haste",
+   "blue_bomb_plus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+5% Bee Movespeed",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "bee_movespeed",
+    "op": "pct",
+    "v": 0.05
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "blue-flower",
+   "bamboo"
+  ],
+  "dislikes": [
+   "mushroom"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "shy",
+  "name": "Shy Bee",
+  "rarity": "legendary",
+  "color": "red",
+  "energy": 40,
+  "speed": 18.2,
+  "attack": 2,
+  "gather_amount": 10,
+  "gather_time": 2,
+  "convert_amount": 320,
+  "convert_time": 4,
+  "abilities": [
+   "red_boost",
+   "red_bomb"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+5% Bee Ability Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "ability_pollen",
+    "op": "pct",
+    "v": 0.05
+   }
+  ],
+  "passive": "Nectar Lover",
+  "self": {},
+  "likes": [
+   "strawberry",
+   "pumpkin"
+  ],
+  "dislikes": [
+   "pine-tree"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "buoyant",
+  "name": "Buoyant Bee",
+  "rarity": "mythic",
+  "color": "blue",
+  "energy": 60,
+  "speed": 14,
+  "attack": 4,
+  "gather_amount": 15,
+  "gather_time": 5,
+  "convert_amount": 150,
+  "convert_time": 3,
+  "abilities": [
+   "blue_bomb",
+   "inflate_balloons"
+  ],
+  "gifted_abilities": [
+   "surprise_party"
+  ],
+  "gifted_bonus_text": "x1.2 Capacity",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.2
+   }
+  ],
+  "passive": "Balloon Enthusiast: x3 convert from balloons",
+  "self": {},
+  "likes": [
+   "blue-flower",
+   "bamboo",
+   "mountain-top",
+   "coconut"
+  ],
+  "dislikes": [],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "fuzzy",
+  "name": "Fuzzy Bee",
+  "rarity": "mythic",
+  "color": "colorless",
+  "energy": 50,
+  "speed": 11.9,
+  "attack": 3,
+  "gather_amount": 100,
+  "gather_time": 6,
+  "convert_amount": 40,
+  "convert_time": 6,
+  "abilities": [
+   "fuzz_bombs",
+   "buzz_bomb_plus"
+  ],
+  "gifted_abilities": [
+   "pollen_haze"
+  ],
+  "gifted_bonus_text": "x1.1 Bomb Power",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "bomb_power",
+    "op": "mult",
+    "v": 1.1
+   }
+  ],
+  "passive": "Fuzzy Coat: may pollinate 5 flowers (9 gifted) when gathering",
+  "self": {},
+  "likes": [
+   "dandelion",
+   "pine-tree"
+  ],
+  "dislikes": [
+   "pepper"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "precise",
+  "name": "Precise Bee",
+  "rarity": "mythic",
+  "color": "red",
+  "energy": 40,
+  "speed": 11.2,
+  "attack": 8,
+  "gather_amount": 20,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "target_practice"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+3% Super-Crit Chance",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "supercrit_chance",
+    "op": "pct",
+    "v": 0.03
+   }
+  ],
+  "passive": "Sniper",
+  "self": {},
+  "likes": [
+   "rose",
+   "mountain-top"
+  ],
+  "dislikes": [
+   "bamboo",
+   "pine-tree"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "spicy",
+  "name": "Spicy Bee",
+  "rarity": "mythic",
+  "color": "red",
+  "energy": 20,
+  "speed": 14,
+  "attack": 5,
+  "gather_amount": 14,
+  "gather_time": 4,
+  "convert_amount": 300,
+  "convert_time": 2,
+  "abilities": [
+   "inferno",
+   "rage"
+  ],
+  "gifted_abilities": [
+   "flame_fuel"
+  ],
+  "gifted_bonus_text": "+25% Flame Duration",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "flame_duration",
+    "op": "pct",
+    "v": 0.25
+   }
+  ],
+  "passive": "Steam Engine",
+  "self": {},
+  "likes": [
+   "pepper"
+  ],
+  "dislikes": [
+   "stump"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "tadpole",
+  "name": "Tadpole Bee",
+  "rarity": "mythic",
+  "color": "blue",
+  "energy": 10,
+  "speed": 11.2,
+  "attack": 1,
+  "gather_amount": 10,
+  "gather_time": 6,
+  "convert_amount": 120,
+  "convert_time": 4,
+  "abilities": [
+   "summon_frog",
+   "blue_boost"
+  ],
+  "gifted_abilities": [
+   "baby_love"
+  ],
+  "gifted_bonus_text": "+25% Bubble Duration",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "bubble_duration",
+    "op": "pct",
+    "v": 0.25
+   }
+  ],
+  "passive": "Gathering Bubbles+ 65% (85% gifted)",
+  "self": {},
+  "likes": [
+   "stump",
+   "pine-tree"
+  ],
+  "dislikes": [
+   "cactus"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "vector",
+  "name": "Vector Bee",
+  "rarity": "mythic",
+  "color": "colorless",
+  "energy": 45.6,
+  "speed": 16.24,
+  "attack": 5,
+  "gather_amount": 18,
+  "gather_time": 4,
+  "convert_amount": 144,
+  "convert_time": 2.72,
+  "abilities": [
+   "pollen_mark_plus",
+   "triangulate"
+  ],
+  "gifted_abilities": [
+   "mark_surge"
+  ],
+  "gifted_bonus_text": "+15% Mark Duration",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "mark_duration",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "spider",
+   "coconut"
+  ],
+  "dislikes": [
+   "pineapple"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "bear",
+  "name": "Bear Bee",
+  "rarity": "event",
+  "color": "colorless",
+  "energy": 35,
+  "speed": 14,
+  "attack": 5,
+  "gather_amount": 15,
+  "gather_time": 2,
+  "convert_amount": 200,
+  "convert_time": 2,
+  "abilities": [
+   "bear_morph"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+10% Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "pumpkin",
+   "pine-tree"
+  ],
+  "dislikes": [
+   "blue-flower"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "cobalt",
+  "name": "Cobalt Bee",
+  "rarity": "event",
+  "color": "blue",
+  "energy": 35,
+  "speed": 18.2,
+  "attack": 7,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 140,
+  "convert_time": 3,
+  "abilities": [
+   "blue_pulse",
+   "blue_bomb_sync"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+15% Instant Blue Conversion",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "instant_blue",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passive": "",
+  "self": {
+   "instant": 0.1,
+   "instant_gifted": 0.1
+  },
+  "likes": [
+   "clover",
+   "pine-tree"
+  ],
+  "dislikes": [
+   "pineapple"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "crimson",
+  "name": "Crimson Bee",
+  "rarity": "event",
+  "color": "red",
+  "energy": 35,
+  "speed": 18.2,
+  "attack": 7,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 140,
+  "convert_time": 3,
+  "abilities": [
+   "red_pulse",
+   "red_bomb_sync"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+15% Instant Red Conversion",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "instant_red",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passive": "",
+  "self": {
+   "instant": 0.1,
+   "instant_gifted": 0.1
+  },
+  "likes": [
+   "clover",
+   "rose"
+  ],
+  "dislikes": [
+   "pineapple"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "digital",
+  "name": "Digital Bee",
+  "rarity": "event",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 11.9,
+  "attack": 1,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "glitch",
+   "mind_hack"
+  ],
+  "gifted_abilities": [
+   "map_corruption"
+  ],
+  "gifted_bonus_text": "+1% Ability Duplication Chance",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "dupe_chance",
+    "op": "pct",
+    "v": 0.01
+   }
+  ],
+  "passive": "Drive Expansion",
+  "self": {},
+  "likes": [
+   "dandelion",
+   "mountain-top",
+   "coconut"
+  ],
+  "dislikes": [
+   "pine-tree"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "festive",
+  "name": "Festive Bee",
+  "rarity": "event",
+  "color": "red",
+  "energy": 20,
+  "speed": 16.1,
+  "attack": 1,
+  "gather_amount": 40,
+  "gather_time": 4,
+  "convert_amount": 150,
+  "convert_time": 1,
+  "abilities": [
+   "festive_gift",
+   "honey_mark",
+   "red_bomb_plus",
+   "festive_mark"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "x1.25 Convert Rate at Hive",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "convert_at_hive",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "mushroom",
+   "pine-tree",
+   "mountain-top"
+  ],
+  "dislikes": [
+   "blue-flower"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "gummy",
+  "name": "Gummy Bee",
+  "rarity": "event",
+  "color": "colorless",
+  "energy": 50,
+  "speed": 14,
+  "attack": 3,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 700,
+  "convert_time": 4,
+  "abilities": [
+   "gumdrop_barrage",
+   "glob"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+5% Honey Per Pollen",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "honey_per_pollen",
+    "op": "pct",
+    "v": 0.05
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "pineapple",
+   "stump",
+   "mountain-top"
+  ],
+  "dislikes": [
+   "pumpkin"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "photon",
+  "name": "Photon Bee",
+  "rarity": "event",
+  "color": "colorless",
+  "energy": null,
+  "speed": 21,
+  "attack": 4,
+  "gather_amount": 20,
+  "gather_time": 2,
+  "convert_amount": 240,
+  "convert_time": 2,
+  "abilities": [
+   "beamstorm",
+   "haste"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+5% Instant Conversion",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "instant",
+    "op": "pct",
+    "v": 0.05
+   }
+  ],
+  "passive": "",
+  "self": {
+   "instant": 0.2,
+   "instant_gifted": 0.2
+  },
+  "likes": [
+   "pineapple",
+   "pumpkin"
+  ],
+  "dislikes": [
+   "clover"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "puppy",
+  "name": "Puppy Bee",
+  "rarity": "event",
+  "color": "colorless",
+  "energy": 40,
+  "speed": 16.1,
+  "attack": 2,
+  "gather_amount": 25,
+  "gather_time": 4,
+  "convert_amount": 280,
+  "convert_time": 4,
+  "abilities": [
+   "fetch",
+   "puppy_love"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+20% Bond from Treats",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "bond",
+    "op": "pct",
+    "v": 0.2
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "clover"
+  ],
+  "dislikes": [
+   "rose"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "tabby",
+  "name": "Tabby Bee",
+  "rarity": "event",
+  "color": "colorless",
+  "energy": 28,
+  "speed": 16.1,
+  "attack": 4,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 160,
+  "convert_time": 3,
+  "abilities": [
+   "scratch",
+   "tabby_love"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+50% Critical Power",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "crit_power",
+    "op": "pct",
+    "v": 0.5
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "clover",
+   "spider"
+  ],
+  "dislikes": [
+   "cactus"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "vicious",
+  "name": "Vicious Bee",
+  "rarity": "event",
+  "color": "blue",
+  "energy": 50,
+  "speed": 17.5,
+  "attack": 9,
+  "gather_amount": 10,
+  "gather_time": 4,
+  "convert_amount": 80,
+  "convert_time": 4,
+  "abilities": [
+   "impale",
+   "blue_bomb_plus"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "-15% Mob Respawn Time",
+  "gifted_bonus": [],
+  "passive": "Stinger Seeker",
+  "self": {},
+  "likes": [
+   "cactus",
+   "rose"
+  ],
+  "dislikes": [
+   "dandelion"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ },
+ {
+  "id": "windy",
+  "name": "Windy Bee",
+  "rarity": "event",
+  "color": "colorless",
+  "energy": 20,
+  "speed": 19.6,
+  "attack": 4,
+  "gather_amount": 10,
+  "gather_time": 3,
+  "convert_amount": 180,
+  "convert_time": 2,
+  "abilities": [
+   "white_boost",
+   "rain_cloud",
+   "tornado"
+  ],
+  "gifted_abilities": [],
+  "gifted_bonus_text": "+15% Instant White Conversion",
+  "gifted_bonus": [
+   {
+    "k": "stat",
+    "stat": "instant_white",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passive": "",
+  "self": {},
+  "likes": [
+   "dandelion",
+   "coconut"
+  ],
+  "dislikes": [
+   "bamboo",
+   "strawberry"
+  ],
+  "confidence": "community",
+  "sources": [
+   "tw_bees",
+   "bm_catalog",
+   "wiki_tokens"
+  ]
+ }
+]

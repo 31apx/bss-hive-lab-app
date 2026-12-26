@@ -1,0 +1,9 @@
+target/
+node_modules/
+ui/dist/
+/userdata/
+/results/
+.DS_Store
+.tools
+/dist
+tools/scan/work/

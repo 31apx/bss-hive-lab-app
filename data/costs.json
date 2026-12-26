@@ -1,0 +1,52 @@
+{
+ "confidence": "community",
+ "sources": [
+  "bm_mut",
+  "bm_level",
+  "colodox"
+ ],
+ "royal_jelly": {
+  "rare": 0.7,
+  "epic": 0.27,
+  "legendary": 0.03,
+  "mythic": 4e-05,
+  "gifted": 0.004,
+  "in_pool": {
+   "rare": 9,
+   "epic": 11,
+   "legendary": 8,
+   "mythic": 6
+  },
+  "honey_each": 1000000,
+  "honey_first": 250000
+ },
+ "star_treat_tickets": 1000,
+ "mythic_egg_tickets": 2500,
+ "event_bee_tickets": 500,
+ "diamond_egg_tickets": 400,
+ "slot_swapper": {
+  "first": 5,
+  "step": 5,
+  "cap": 100,
+  "free_from_quests": 16
+ },
+ "star_jelly": {
+  "royal_jelly": 100,
+  "glitter": 3
+ },
+ "hours_per_ticket": 0.2,
+ "seconds_per_jelly": 1.5,
+ "hours_per_mutation_try": 12,
+ "mutation_chance_radioactive": 0.01,
+ "mutation_kinds": 8,
+ "honey_per_bond": 1000,
+ "level_kept_on_replace": null,
+ "notes": [
+  "Slot Swappers cost 5 Tickets, +5 each time, up to 100. About 16 are free from quests.",
+  "Star Jelly (100 Royal Jelly + 3 Glitter) is always Gifted, so with Glitter a Gifted bee costs about 40% of the jelly shown.",
+  "Hours per Ticket comes from one Star Treat being about 9 days of Wealth Clock. Hours per mutation try and 1.5 seconds per Royal Jelly used are assumptions.",
+  "Whether a replaced bee keeps its level was not confirmed.",
+  "Odds of each mutation type were not found; equal odds are assumed.",
+  "Bear Bee needs a voucher (Robux or trade)."
+ ]
+}

@@ -1,0 +1,10 @@
+[package]
+name = "bss-engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+[lib]
+name = "bss_engine"
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }

@@ -1,0 +1,47 @@
+# Tests BSS Hive Lab on a real Windows machine: the source with all its tests, and the finished download itself.
+# The download comes from this repository's releases. It is built and signed on the maker's Mac, because the signing key is not in here.
+name: windows
+on:
+  push: { branches: [main], paths-ignore: ["docs/**", "**.md"] }
+  workflow_dispatch: { inputs: { tag: { description: "Release to test, for example v1.7.0. Empty: the newest one and all source tests", required: false } } }
+permissions: { contents: read }
+concurrency: { group: "windows-${{ github.event_name }}", cancel-in-progress: true }
+jobs:
+  tests:
+    if: github.event_name == 'push' || inputs.tag == ''
+    strategy: { fail-fast: false, matrix: { part: ["-p bss-engine --lib --test engine", "-p bss-engine --test optimizer", "-p bss-scan -p hive-lab"] } }
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - run: cargo test --release ${{ matrix.part }}
+  app: # started by hand once a release is there: gh workflow run windows.yml -f tag=v1.7.0
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    timeout-minutes: 60
+    defaults: { run: { shell: pwsh } }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - name: Get the finished downloads
+        env: { TAG: "${{ inputs.tag }}" }
+        run: |
+          $tag = if ($env:TAG) { $env:TAG } else { gh release list --limit 1 --json tagName --jq '.[0].tagName' }
+          gh release download $tag --pattern '*-Windows.zip' --dir new; if ($LASTEXITCODE) { throw "no release $tag" }
+          gh release download old-1.6.0 --pattern '*-Windows.zip' --dir old; if ($LASTEXITCODE) { throw "no old release" }
+          Get-FileHash new/*, old/* | Format-List
+      - name: Build this version's program with an old number, to test its own update button
+        run: |
+          (Get-Content Cargo.toml -Raw) -replace '(?m)^version = "[\d.]+"', 'version = "0.0.1"' | Set-Content Cargo.toml -NoNewline
+          cargo build --release -p hive-lab --features packaged; if ($LASTEXITCODE) { throw "build failed" }
+      - run: npm ci
+        working-directory: tests/live
+      - name: Use the app
+        run: node tests/live/windows.mjs (Get-Item new/*.zip) (Get-Item old/*.zip) (Get-Item target/release/hive-lab.exe) shots
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with: { name: pictures, path: shots }

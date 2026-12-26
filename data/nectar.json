@@ -1,0 +1,90 @@
+{
+ "confidence": "community",
+ "sources": [
+  "bm_planters",
+  "tw_mech"
+ ],
+ "note": "bonus = min + (max - min) x (hours left / 24)^0.7. TechWiser lists lower starting values for some rows.",
+ "nectars": {
+  "comforting": [
+   [
+    "blue_pollen",
+    1.1,
+    1.5
+   ],
+   [
+    "convert_at_hive",
+    1.1,
+    2
+   ],
+   [
+    "colorless_convert",
+    1.2,
+    2
+   ]
+  ],
+  "motivating": [
+   [
+    "blue_pollen",
+    1.1,
+    1.5
+   ],
+   [
+    "convert_rate",
+    1.1,
+    1.5
+   ],
+   [
+    "ability_rate+",
+    0.01,
+    0.05
+   ]
+  ],
+  "satisfying": [
+   [
+    "honey_at_hive",
+    1.05,
+    1.5
+   ],
+   [
+    "white_pollen",
+    1.2,
+    2
+   ],
+   [
+    "red_convert",
+    1.2,
+    2
+   ]
+  ],
+  "refreshing": [
+   [
+    "blue_convert",
+    1.2,
+    2
+   ],
+   [
+    "unique_instant+",
+    0.05,
+    0.2
+   ],
+   [
+    "red_pollen",
+    1.1,
+    1.5
+   ]
+  ],
+  "invigorating": [
+   [
+    "convert_rate",
+    1.1,
+    1.5
+   ],
+   [
+    "red_pollen",
+    1.1,
+    1.5
+   ]
+  ]
+ }
+}

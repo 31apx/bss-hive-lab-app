@@ -1,0 +1,19 @@
+[package]
+name = "hive-lab"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+[[bin]]
+name = "hive-lab"
+path = "src/main.rs"
+[features]
+# Built for people to download: finds its files next to itself and keeps user data in the system's app folder.
+packaged = []
+[dependencies]
+bss-engine = { path = "../engine" }
+bss-scan = { path = "../scan" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+tiny_http = "0.12"
+sha2 = "0.10"
+ed25519-compact = { version = "2", default-features = false }

@@ -1,0 +1,619 @@
+{
+ "profile": {
+  "id": "me",
+  "name": "My account",
+  "stage": "",
+  "color": "",
+  "hive_size": 50,
+  "gear": {
+   "tool": "scooper",
+   "bag": "pouch",
+   "mask": "",
+   "belt": "",
+   "boots": "",
+   "guards": []
+  },
+  "owns_bubble_mask": false,
+  "passives": [],
+  "amulet_mods": [],
+  "extra_mods": [],
+  "buffs": [],
+  "science_enhancement": 0,
+  "polar_power": 0,
+  "tabby_love": 0,
+  "wealth_clock": 0,
+  "nectar_hours": {
+   "comforting": 0,
+   "motivating": 0,
+   "satisfying": 0,
+   "refreshing": 0,
+   "invigorating": 0
+  },
+  "field": "sunflower",
+  "sprinkler": {
+   "radius": 7,
+   "power": 7,
+   "interval": 5,
+   "count": 1
+  },
+  "movespeed": 20,
+  "macro": {
+   "pattern": "snake",
+   "size": "m",
+   "width": 1,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "gather_minutes": 10,
+   "bag_return": 0.95,
+   "convert_balloon": true,
+   "convert_max_minutes": 10,
+   "to_hive_s": 30,
+   "to_field_s": 20,
+   "other_min_per_hour": 0
+  },
+  "field_boost": {
+   "stacks": 0,
+   "minutes": 15,
+   "every_minutes": 60
+  },
+  "start": {
+   "blessing": 0,
+   "bloat_seconds": 3600
+  },
+  "resources": {
+   "royal_jelly": 0,
+   "star_treats": 0,
+   "tickets": 0,
+   "mythic_eggs": 0,
+   "mutation_attempts": 0,
+   "honey": 0
+  },
+  "owned_event_bees": [],
+  "observed": {},
+  "unknown": []
+ },
+ "example": {
+  "id": "me",
+  "name": "Example account",
+  "stage": "",
+  "color": "blue",
+  "hive_size": 50,
+  "gear": {
+   "tool": "porcelain-dipper",
+   "bag": "porcelain-port-o-hive",
+   "mask": "bubble-mask",
+   "belt": "honeycomb-belt",
+   "boots": "beekeepers-boots",
+   "guards": []
+  },
+  "owns_bubble_mask": false,
+  "passives": [
+   "pop_star"
+  ],
+  "amulet_mods": [
+   {
+    "text": "Diamond Star Amulet: x2 Capacity",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 2.0,
+    "known": true
+   },
+   {
+    "text": "Pop Star: x1.25 Blue Field Capacity",
+    "stat": "blue_field_capacity",
+    "op": "mult",
+    "v": 1.25,
+    "known": true
+   }
+  ],
+  "extra_mods": [],
+  "buffs": [],
+  "science_enhancement": 0,
+  "polar_power": 0,
+  "tabby_love": 0,
+  "wealth_clock": 0,
+  "nectar_hours": {
+   "comforting": 0,
+   "motivating": 0,
+   "satisfying": 0,
+   "refreshing": 0,
+   "invigorating": 0
+  },
+  "field": "pine-tree",
+  "sprinkler": {
+   "radius": 16,
+   "power": 10,
+   "interval": 1,
+   "count": 1
+  },
+  "movespeed": 25,
+  "macro": {
+   "pattern": "snake",
+   "size": "m",
+   "width": 1,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "gather_minutes": 10,
+   "bag_return": 0.95,
+   "convert_balloon": true,
+   "convert_max_minutes": 10,
+   "to_hive_s": 30,
+   "to_field_s": 20,
+   "other_min_per_hour": 0
+  },
+  "field_boost": {
+   "stacks": 0,
+   "minutes": 15,
+   "every_minutes": 60
+  },
+  "start": {
+   "blessing": 0,
+   "bloat_seconds": 3600
+  },
+  "resources": {
+   "royal_jelly": 1000,
+   "star_treats": 0,
+   "tickets": 500,
+   "mythic_eggs": 0,
+   "mutation_attempts": 0,
+   "honey": 5000000000.0
+  },
+  "owned_event_bees": [],
+  "observed": {},
+  "unknown": []
+ },
+ "hive": {
+  "id": "current",
+  "name": "Example hive",
+  "kind": "current",
+  "note": "The bees of Myshic's level 15 blue guide (Dec 10, 2026) in no special order, all plain. Source: https://www.youtube.com/watch?v=otLU2oEibj0&t=151s",
+  "slots": [
+   {
+    "slot": "A1",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B1",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C1",
+    "bee": "gummy",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D1",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E1",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A2",
+    "bee": "puppy",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B2",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C2",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D2",
+    "bee": "bear",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E2",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A3",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B3",
+    "bee": "festive",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C3",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D3",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E3",
+    "bee": "basic",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A4",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B4",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C4",
+    "bee": "ninja",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D4",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E4",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A5",
+    "bee": "bucko",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B5",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C5",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D5",
+    "bee": "shocked",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E5",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A6",
+    "bee": "music",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B6",
+    "bee": "bubble",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C6",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D6",
+    "bee": "music",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E6",
+    "bee": "diamond",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A7",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B7",
+    "bee": "music",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C7",
+    "bee": "cool",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D7",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E7",
+    "bee": "music",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A8",
+    "bee": "looker",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B8",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C8",
+    "bee": "baby",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D8",
+    "bee": "commander",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E8",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A9",
+    "bee": "baby",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B9",
+    "bee": "stubborn",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C9",
+    "bee": "buoyant",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D9",
+    "bee": "baby",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E9",
+    "bee": "bumble",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "A10",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "B10",
+    "bee": "baby",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "C10",
+    "bee": "fuzzy",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "D10",
+    "bee": "tadpole",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   },
+   {
+    "slot": "E10",
+    "bee": "tabby",
+    "gifted": false,
+    "level": 15,
+    "mutation": null,
+    "beequip": null
+   }
+  ]
+ },
+ "sprinklers": [
+  {
+   "id": "basic",
+   "name": "Basic Sprinkler",
+   "radius": 7,
+   "power": 7,
+   "interval": 5,
+   "count": 1
+  },
+  {
+   "id": "silver",
+   "name": "Silver Soakers",
+   "radius": 7,
+   "power": 7,
+   "interval": 4.5,
+   "count": 2
+  },
+  {
+   "id": "golden",
+   "name": "Golden Gushers",
+   "radius": 8,
+   "power": 8,
+   "interval": 4.5,
+   "count": 3
+  },
+  {
+   "id": "diamond",
+   "name": "Diamond Drenchers",
+   "radius": 8,
+   "power": 9,
+   "interval": 4,
+   "count": 4
+  },
+  {
+   "id": "supreme",
+   "name": "The Supreme Saturator",
+   "radius": 16,
+   "power": 10,
+   "interval": 1,
+   "count": 1
+  }
+ ]
+}

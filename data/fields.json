@@ -1,0 +1,700 @@
+[
+ {
+  "id": "sunflower",
+  "name": "Sunflower Field",
+  "w": 20,
+  "h": 33,
+  "flowers": 660,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.15,
+   "white": 0.7,
+   "blue": 0.15
+  },
+  "main_color": "white",
+  "nectar": "satisfying",
+  "bees_required": "None",
+  "likes": [
+   "basic",
+   "baby",
+   "hasty",
+   "exhausted"
+  ],
+  "dislikes": [
+   "looker"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "dandelion",
+  "name": "Dandelion Field",
+  "w": 36,
+  "h": 18,
+  "flowers": 648,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.05,
+   "white": 0.85,
+   "blue": 0.1
+  },
+  "main_color": "white",
+  "nectar": "comforting",
+  "bees_required": "None",
+  "likes": [
+   "baby",
+   "bomber",
+   "demo",
+   "exhausted",
+   "music",
+   "stubborn",
+   "windy",
+   "fuzzy",
+   "digital"
+  ],
+  "dislikes": [
+   "commander",
+   "brave",
+   "vicious"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "mushroom",
+  "name": "Mushroom Field",
+  "w": 32,
+  "h": 23,
+  "flowers": 736,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.7,
+   "white": 0.3,
+   "blue": 0.0
+  },
+  "main_color": "red",
+  "nectar": "motivating",
+  "bees_required": "None",
+  "likes": [
+   "rad",
+   "rascal",
+   "fire",
+   "riley",
+   "baby",
+   "demon",
+   "festive"
+  ],
+  "dislikes": [
+   "bumble",
+   "frosty",
+   "shocked",
+   "ninja"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "blue-flower",
+  "name": "Blue Flower Field",
+  "w": 43,
+  "h": 17,
+  "flowers": 731,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.0,
+   "white": 0.3,
+   "blue": 0.7
+  },
+  "main_color": "blue",
+  "nectar": "refreshing",
+  "bees_required": "None",
+  "likes": [
+   "bumble",
+   "bubble",
+   "bucko",
+   "frosty",
+   "baby",
+   "diamond",
+   "ninja",
+   "buoyant"
+  ],
+  "dislikes": [
+   "rage",
+   "bear",
+   "festive"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "clover",
+  "name": "Clover Field",
+  "w": 29,
+  "h": 26,
+  "flowers": 754,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.3333,
+   "white": 0.3333,
+   "blue": 0.3333
+  },
+  "main_color": "white",
+  "nectar": "invigorating",
+  "bees_required": "None",
+  "likes": [
+   "basic",
+   "cobalt",
+   "crimson",
+   "brave",
+   "looker",
+   "stubborn",
+   "music",
+   "puppy",
+   "tabby"
+  ],
+  "dislikes": [
+   "lion",
+   "photon"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "spider",
+  "name": "Spider Field",
+  "w": 28,
+  "h": 26,
+  "flowers": 728,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.0,
+   "white": 1.0,
+   "blue": 0.0
+  },
+  "main_color": "white",
+  "nectar": "motivating",
+  "bees_required": "5 bees",
+  "likes": [
+   "brave",
+   "commander",
+   "rage",
+   "shocked",
+   "demon",
+   "vector",
+   "tabby"
+  ],
+  "dislikes": [
+   "basic",
+   "honey",
+   "baby"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "bamboo",
+  "name": "Bamboo Field",
+  "w": 39,
+  "h": 18,
+  "flowers": 702,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.0,
+   "white": 0.25,
+   "blue": 0.75
+  },
+  "main_color": "blue",
+  "nectar": "comforting",
+  "bees_required": "5 bees",
+  "likes": [
+   "cool",
+   "bucko",
+   "buoyant",
+   "carpenter",
+   "ninja"
+  ],
+  "dislikes": [
+   "riley",
+   "precise",
+   "windy"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "strawberry",
+  "name": "Strawberry Field",
+  "w": 22,
+  "h": 26,
+  "flowers": 572,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.75,
+   "white": 0.25,
+   "blue": 0.0
+  },
+  "main_color": "red",
+  "nectar": "refreshing",
+  "bees_required": "5 bees",
+  "likes": [
+   "fire",
+   "riley",
+   "shy"
+  ],
+  "dislikes": [
+   "cool",
+   "bubble",
+   "bucko",
+   "windy"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "pineapple",
+  "name": "Pineapple Patch",
+  "w": 33,
+  "h": 23,
+  "flowers": 759,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.05,
+   "white": 0.9,
+   "blue": 0.05
+  },
+  "main_color": "white",
+  "nectar": "satisfying",
+  "bees_required": "10 bees",
+  "likes": [
+   "shocked",
+   "diamond",
+   "lion",
+   "gummy",
+   "photon"
+  ],
+  "dislikes": [
+   "vector",
+   "cobalt",
+   "crimson"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "stump",
+  "name": "Stump Field",
+  "w": 26,
+  "h": 22,
+  "flowers": 563,
+  "size_estimated": true,
+  "colors": {
+   "red": 0.0667,
+   "white": 0.1778,
+   "blue": 0.7556
+  },
+  "main_color": "blue",
+  "nectar": "motivating",
+  "bees_required": "10 bees",
+  "likes": [
+   "bumble",
+   "exhausted",
+   "tadpole",
+   "gummy"
+  ],
+  "dislikes": [
+   "hasty",
+   "baby",
+   "spicy"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "cactus",
+  "name": "Cactus Field",
+  "w": 33,
+  "h": 18,
+  "flowers": 594,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.46509999999999996,
+   "white": 0.0698,
+   "blue": 0.46509999999999996
+  },
+  "main_color": "red",
+  "nectar": "invigorating",
+  "bees_required": "15 bees",
+  "likes": [
+   "bomber",
+   "hasty",
+   "commander",
+   "demo",
+   "vicious"
+  ],
+  "dislikes": [
+   "exhausted",
+   "baby",
+   "music",
+   "tadpole",
+   "tabby"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "pumpkin",
+  "name": "Pumpkin Patch",
+  "w": 33,
+  "h": 17,
+  "flowers": 561,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.2,
+   "white": 0.6,
+   "blue": 0.2
+  },
+  "main_color": "white",
+  "nectar": "satisfying",
+  "bees_required": "15 bees",
+  "likes": [
+   "honey",
+   "shy",
+   "bear",
+   "photon"
+  ],
+  "dislikes": [
+   "bomber",
+   "hasty",
+   "gummy"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "pine-tree",
+  "name": "Pine Tree Forest",
+  "w": 31,
+  "h": 23,
+  "flowers": 713,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.0,
+   "white": 0.15,
+   "blue": 0.85
+  },
+  "main_color": "blue",
+  "nectar": "comforting",
+  "bees_required": "15 bees",
+  "likes": [
+   "bear",
+   "cool",
+   "bucko",
+   "bubble",
+   "carpenter",
+   "cobalt",
+   "festive",
+   "fuzzy",
+   "tadpole"
+  ],
+  "dislikes": [
+   "rascal",
+   "rad",
+   "riley",
+   "fire",
+   "shy",
+   "precise",
+   "digital",
+   "baby"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "rose",
+  "name": "Rose Field",
+  "w": 31,
+  "h": 20,
+  "flowers": 620,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.85,
+   "white": 0.15,
+   "blue": 0.0
+  },
+  "main_color": "red",
+  "nectar": "motivating",
+  "bees_required": "15 bees",
+  "likes": [
+   "rad",
+   "rascal",
+   "rage",
+   "riley",
+   "precise",
+   "crimson",
+   "vicious"
+  ],
+  "dislikes": [
+   "puppy",
+   "stubborn",
+   "bucko",
+   "demo",
+   "baby",
+   "diamond"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "mountain-top",
+  "name": "Mountain Top Field",
+  "w": 24,
+  "h": 28,
+  "flowers": 672,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.5,
+   "white": 0.0,
+   "blue": 0.5
+  },
+  "main_color": "red",
+  "nectar": "invigorating",
+  "bees_required": "25 bees",
+  "likes": [
+   "basic",
+   "looker",
+   "frosty",
+   "honey",
+   "precise",
+   "buoyant",
+   "digital",
+   "festive",
+   "gummy"
+  ],
+  "dislikes": [
+   "carpenter",
+   "demon"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "coconut",
+  "name": "Coconut Field",
+  "w": 30,
+  "h": 21,
+  "flowers": 630,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.0825,
+   "white": 0.8763,
+   "blue": 0.0412
+  },
+  "main_color": "white",
+  "nectar": "refreshing",
+  "bees_required": "35 bees",
+  "likes": [
+   "vector",
+   "buoyant",
+   "digital",
+   "windy"
+  ],
+  "dislikes": [],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "pepper",
+  "name": "Pepper Patch",
+  "w": 27,
+  "h": 21,
+  "flowers": 567,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.85,
+   "white": 0.15,
+   "blue": 0.0
+  },
+  "main_color": "red",
+  "nectar": "invigorating",
+  "bees_required": "35 bees",
+  "likes": [
+   "spicy"
+  ],
+  "dislikes": [
+   "looker",
+   "frosty",
+   "baby",
+   "fuzzy"
+  ],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "ant",
+  "name": "Ant Field",
+  "w": 32,
+  "h": 12,
+  "flowers": 384,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.4,
+   "white": 0.2,
+   "blue": 0.4
+  },
+  "main_color": "red",
+  "nectar": "invigorating",
+  "bees_required": "20 bees",
+  "likes": [
+   "lion"
+  ],
+  "dislikes": [],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "hub",
+  "name": "Hub Field",
+  "w": 28,
+  "h": 25,
+  "flowers": 697,
+  "size_estimated": true,
+  "colors": {
+   "red": 0.3333,
+   "white": 0.3333,
+   "blue": 0.3333
+  },
+  "main_color": "white",
+  "nectar": "comforting",
+  "bees_required": "20 bees",
+  "likes": [],
+  "dislikes": [],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "mixed-brick",
+  "name": "Mixed Brick Field",
+  "w": 19,
+  "h": 19,
+  "flowers": 361,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.3333,
+   "white": 0.3333,
+   "blue": 0.3333
+  },
+  "main_color": "white",
+  "nectar": "none",
+  "bees_required": "10 bees",
+  "likes": [],
+  "dislikes": [],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "blue-brick",
+  "name": "Blue Brick Field",
+  "w": 19,
+  "h": 19,
+  "flowers": 361,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.0,
+   "white": 0.15,
+   "blue": 0.85
+  },
+  "main_color": "blue",
+  "nectar": "none",
+  "bees_required": "10 bees",
+  "likes": [],
+  "dislikes": [],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "red-brick",
+  "name": "Red Brick Field",
+  "w": 19,
+  "h": 19,
+  "flowers": 361,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.85,
+   "white": 0.15,
+   "blue": 0.0
+  },
+  "main_color": "red",
+  "nectar": "none",
+  "bees_required": "10 bees",
+  "likes": [],
+  "dislikes": [],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ },
+ {
+  "id": "white-brick",
+  "name": "White Brick Field",
+  "w": 19,
+  "h": 19,
+  "flowers": 361,
+  "size_estimated": false,
+  "colors": {
+   "red": 0.05,
+   "white": 0.9,
+   "blue": 0.05
+  },
+  "main_color": "white",
+  "nectar": "none",
+  "bees_required": "10 bees",
+  "likes": [],
+  "dislikes": [],
+  "confidence": "community",
+  "sources": [
+   "bm_details"
+  ]
+ }
+]

@@ -1,0 +1,339 @@
+[
+ {
+  "id": "blue-extract",
+  "name": "Blue Extract",
+  "minutes": 10,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "replaces": [],
+  "text": "x1.25 Blue Pollen",
+  "confidence": "community",
+  "note": "",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ },
+ {
+  "id": "red-extract",
+  "name": "Red Extract",
+  "minutes": 10,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "replaces": [],
+  "text": "x1.25 Red Pollen",
+  "confidence": "community",
+  "note": "",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ },
+ {
+  "id": "glue",
+  "name": "Glue",
+  "minutes": 10,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "gather_pollen",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "tool_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "replaces": [],
+  "text": "x1.25 Pollen From Bees and Tools",
+  "confidence": "community",
+  "note": "",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ },
+ {
+  "id": "oil",
+  "name": "Oil",
+  "minutes": 10,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "mult",
+    "v": 1.2
+   },
+   {
+    "k": "stat",
+    "stat": "bee_movespeed",
+    "op": "mult",
+    "v": 1.2
+   }
+  ],
+  "replaces": [],
+  "text": "x1.2 Player and Bee Movespeed",
+  "confidence": "community",
+  "note": "",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ },
+ {
+  "id": "enzymes",
+  "name": "Enzymes",
+  "minutes": 10,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "instant",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "replaces": [],
+  "text": "+10% Instant Conversion, x1.25 Convert Rate",
+  "confidence": "community",
+  "note": "",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ },
+ {
+  "id": "tropical-drink",
+  "name": "Tropical Drink",
+  "minutes": 10,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "instant",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "crit_chance",
+    "op": "pct",
+    "v": 0.05
+   },
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "replaces": [],
+  "text": "+10% Instant Conversion, +5% Critical Chance, x1.25 White Pollen",
+  "confidence": "community",
+  "note": "One of the two wikis leaves out the Instant Conversion.",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ },
+ {
+  "id": "purple-potion",
+  "name": "Purple Potion",
+  "minutes": 15,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "convert_at_hive",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "gather_pollen",
+    "op": "mult",
+    "v": 1.3
+   },
+   {
+    "k": "stat",
+    "stat": "tool_pollen",
+    "op": "mult",
+    "v": 1.3
+   }
+  ],
+  "replaces": [
+   "red-extract",
+   "blue-extract",
+   "glue"
+  ],
+  "text": "x1.25 Capacity, x1.25 Convert Rate At Hive, x1.5 Red and Blue Pollen, x1.3 Pollen From Bees and Tools",
+  "confidence": "community",
+  "note": "",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ },
+ {
+  "id": "super-smoothie",
+  "name": "Super Smoothie",
+  "minutes": 20,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "mult",
+    "v": 1.6
+   },
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "mult",
+    "v": 1.6
+   },
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "mult",
+    "v": 1.6
+   },
+   {
+    "k": "stat",
+    "stat": "gather_pollen",
+    "op": "mult",
+    "v": 1.4
+   },
+   {
+    "k": "stat",
+    "stat": "tool_pollen",
+    "op": "mult",
+    "v": 1.4
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "instant",
+    "op": "pct",
+    "v": 0.2
+   },
+   {
+    "k": "stat",
+    "stat": "crit_chance",
+    "op": "pct",
+    "v": 0.06
+   },
+   {
+    "k": "stat",
+    "stat": "supercrit_chance",
+    "op": "pct",
+    "v": 0.01
+   },
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "bee_movespeed",
+    "op": "mult",
+    "v": 1.25
+   }
+  ],
+  "replaces": [
+   "purple-potion",
+   "red-extract",
+   "blue-extract",
+   "glue",
+   "tropical-drink"
+  ],
+  "text": "x1.5 Capacity, x1.6 Pollen of every color, x1.4 Pollen From Bees and Tools, x1.5 Convert Rate, +20% Instant Conversion, +6% Critical Chance, +1% Super-Crit Chance, x1.25 Movespeed",
+  "confidence": "community",
+  "note": "That it also replaces Tropical Drink follows from its recipe; that Enzymes and Oil still add to it is an assumption.",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ },
+ {
+  "id": "marshmallow-bee",
+  "name": "Marshmallow Bee",
+  "minutes": 30,
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 2.5
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "pct",
+    "v": 0.5
+   }
+  ],
+  "replaces": [],
+  "text": "+250% Convert Rate, +50% Capacity, +50% White Pollen",
+  "confidence": "community",
+  "note": "",
+  "sources": [
+   "bm_details",
+   "wiki_buffs"
+  ]
+ }
+]

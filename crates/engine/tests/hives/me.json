@@ -1,0 +1,137 @@
+{
+ "id": "me",
+ "name": "Test account",
+ "stage": "Made up for the tests",
+ "color": "blue",
+ "hive_size": 50,
+ "gear": {
+  "tool": "petal-wand",
+  "bag": "coconut-canister",
+  "mask": "diamond-mask",
+  "belt": "petal-belt",
+  "boots": "coconut-clogs",
+  "guards": []
+ },
+ "owns_bubble_mask": true,
+ "passives": [
+  "pop_star",
+  "star_shower"
+ ],
+ "amulet_mods": [
+  {
+   "text": "Supreme Star Amulet: x2.5 Capacity",
+   "stat": "capacity",
+   "op": "mult",
+   "v": 2.5,
+   "known": true
+  },
+  {
+   "text": "Star Shower: x1.25 Capacity",
+   "stat": "capacity",
+   "op": "mult",
+   "v": 1.25,
+   "known": true
+  },
+  {
+   "text": "Pop Star: x1.25 Blue Field Capacity",
+   "stat": "blue_field_capacity",
+   "op": "mult",
+   "v": 1.25,
+   "known": true
+  },
+  {
+   "text": "SSA Blue Pollen (15-70%), middle value",
+   "stat": "blue_pollen",
+   "op": "pct",
+   "v": 0.425,
+   "known": false
+  },
+  {
+   "text": "SSA Convert Rate (x1.05-x1.25), middle value",
+   "stat": "convert_rate",
+   "op": "mult",
+   "v": 1.15,
+   "known": false
+  },
+  {
+   "text": "SSA Bee Ability Rate (1-7%), middle value",
+   "stat": "ability_rate",
+   "op": "pct",
+   "v": 0.04,
+   "known": false
+  },
+  {
+   "text": "SSA Critical Chance (1-7%), middle value",
+   "stat": "crit_chance",
+   "op": "pct",
+   "v": 0.04,
+   "known": false
+  },
+  {
+   "text": "SSA Pollen (5-20%), middle value",
+   "stat": "pollen",
+   "op": "pct",
+   "v": 0.125,
+   "known": false
+  }
+ ],
+ "extra_mods": [],
+ "science_enhancement": 10,
+ "polar_power": 50,
+ "tabby_love": 500,
+ "wealth_clock": 3,
+ "nectar_hours": {
+  "comforting": 20,
+  "motivating": 0,
+  "satisfying": 0,
+  "refreshing": 4,
+  "invigorating": 0
+ },
+ "field": "pine-tree",
+ "sprinkler": {
+  "radius": 16,
+  "power": 10,
+  "interval": 1
+ },
+ "movespeed": 26,
+ "macro": {
+  "pattern": "skillet",
+  "size": "s",
+  "width": 1,
+  "anchor": [
+   0.3,
+   0.32
+  ],
+  "gather_minutes": 15,
+  "bag_return": 0.95,
+  "convert_balloon": true,
+  "convert_max_minutes": 10,
+  "to_hive_s": 45,
+  "to_field_s": 14,
+  "other_min_per_hour": 4
+ },
+ "field_boost": {
+  "stacks": 0,
+  "minutes": 15,
+  "every_minutes": 60
+ },
+ "start": {
+  "blessing": 0,
+  "bloat_seconds": 3600
+ },
+ "resources": {
+  "royal_jelly": 1000,
+  "star_treats": 0,
+  "tickets": 100,
+  "mythic_eggs": 0,
+  "mutation_attempts": 0,
+  "honey": 5000000000.0
+ },
+ "owned_event_bees": [
+  "bear",
+  "gummy",
+  "tabby"
+ ],
+ "observed": {},
+ "unknown": []
+}

@@ -1,0 +1,408 @@
+{
+ "id": "max-balloons",
+ "name": "Balloon test hive",
+ "kind": "generated",
+ "note": "Made up for the tests: the bees of Myshic's level 15 blue guide, one of each kind gifted.",
+ "slots": [
+  {
+   "slot": "A1",
+   "bee": "buoyant",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B1",
+   "bee": "tadpole",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C1",
+   "bee": "gummy",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D1",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E1",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A2",
+   "bee": "puppy",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B2",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C2",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D2",
+   "bee": "bear",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E2",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A3",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B3",
+   "bee": "festive",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C3",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D3",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E3",
+   "bee": "basic",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A4",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B4",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C4",
+   "bee": "ninja",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D4",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E4",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A5",
+   "bee": "bucko",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B5",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C5",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D5",
+   "bee": "shocked",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E5",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A6",
+   "bee": "music",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B6",
+   "bee": "bubble",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C6",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D6",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E6",
+   "bee": "diamond",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A7",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B7",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C7",
+   "bee": "cool",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D7",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E7",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A8",
+   "bee": "looker",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B8",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C8",
+   "bee": "baby",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D8",
+   "bee": "commander",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E8",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A9",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B9",
+   "bee": "stubborn",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C9",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D9",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E9",
+   "bee": "bumble",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "A10",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "B10",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "C10",
+   "bee": "fuzzy",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "D10",
+   "bee": "buoyant",
+   "gifted": false,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  },
+  {
+   "slot": "E10",
+   "bee": "tabby",
+   "gifted": true,
+   "level": 15,
+   "mutation": null,
+   "beequip": null
+  }
+ ]
+}

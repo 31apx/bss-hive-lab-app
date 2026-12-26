@@ -1,0 +1,105 @@
+[
+ {
+  "id": "balloons",
+  "color": "blue",
+  "name": "Balloon hive",
+  "bee": "buoyant",
+  "min": 15,
+  "max": 50,
+  "how": "Buoyant Bees make balloons that collect pollen on top of your bag. It turns into honey at the hive, and big balloons raise Balloon Blessing.",
+  "core": "Guides use 15 to 18 Buoyant, 7 to 10 Tadpole, 3 Music and 4 or more Diamond Bees.",
+  "published": true,
+  "sources": [
+   "bm_meta",
+   "bm_blue_builds",
+   "blue_honeyday"
+  ]
+ },
+ {
+  "id": "blend",
+  "color": "blue",
+  "name": "Half balloons, half direct",
+  "bee": "buoyant",
+  "min": 6,
+  "max": 14,
+  "how": "Fewer balloons, and more pollen that turns into honey the moment it is collected.",
+  "core": "Guides only use 10 to 14 Buoyant Bees on the way to a full balloon hive.",
+  "published": true,
+  "sources": [
+   "bm_blue_builds"
+  ]
+ },
+ {
+  "id": "direct",
+  "color": "blue",
+  "name": "Direct converting",
+  "bee": "buoyant",
+  "min": 0,
+  "max": 5,
+  "how": "Most pollen turns into honey the moment it is collected, through instant conversion. Balloons hardly matter.",
+  "core": "No published blue hive was found that works this way.",
+  "published": false,
+  "sources": [
+   "bm_blue_builds",
+   "bm_combos"
+  ]
+ },
+ {
+  "id": "flames",
+  "color": "red",
+  "name": "Flames and critical hits",
+  "bee": "vector",
+  "min": 0,
+  "max": 11,
+  "how": "Spicy and other red bees keep flames burning, Precise Bees add critical hits, and flames turn pollen into honey.",
+  "core": "Guides use about 11 Precise, 11 Spicy and 9 to 11 Vector Bees.",
+  "published": true,
+  "sources": [
+   "bm_red",
+   "bm_red_builds"
+  ]
+ },
+ {
+  "id": "red-triangles",
+  "color": "red",
+  "name": "Many Vector Bees",
+  "bee": "vector",
+  "min": 12,
+  "max": 50,
+  "how": "Vector Bees collect most of the pollen with Triangulate, with fewer flames.",
+  "core": "One guide uses 14 Vector, 10 Precise and 5 Spicy Bees, for the Robo Bear Challenge.",
+  "published": true,
+  "sources": [
+   "bm_red_builds"
+  ]
+ },
+ {
+  "id": "triangles",
+  "color": "white",
+  "name": "Triangles over marks",
+  "bee": "vector",
+  "min": 15,
+  "max": 50,
+  "how": "Vector Bees draw triangles over pollen, precise and honey marks. Goo adds honey on top.",
+  "core": "Guides use 17 to 19 Vector, 7 to 9 Precise and 4 or 5 Baby Bees.",
+  "published": true,
+  "sources": [
+   "bm_white",
+   "bm_white_builds"
+  ]
+ },
+ {
+  "id": "white-other",
+  "color": "white",
+  "name": "Few Vector Bees",
+  "bee": "vector",
+  "min": 0,
+  "max": 14,
+  "how": "Pollen comes from other bees, bombs and goo instead of triangles.",
+  "core": "No published white hive was found that works this way.",
+  "published": false,
+  "sources": [
+   "bm_white_builds"
+  ]
+ }
+]

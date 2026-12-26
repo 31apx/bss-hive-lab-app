@@ -1,0 +1,162 @@
+{
+ "wiki_tokens": {
+  "label": "Fandom wiki: Ability Tokens (datamined page, saved copy)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Ability_Tokens"
+ },
+ "wiki_buffs": {
+  "label": "Fandom wiki: Buffs & Debuffs (saved copy)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Buffs_%26_Debuffs"
+ },
+ "wiki_passives": {
+  "label": "Fandom wiki: Passive Abilities (saved copy)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Passive_Abilities"
+ },
+ "wiki_scythe": {
+  "label": "Fandom wiki: Dark Scythe (read through search results only)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Dark_Scythe"
+ },
+ "wiki_digital": {
+  "label": "Fandom wiki: Digital Bee and Passive Abilities",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Digital_Bee"
+ },
+ "wiki_flame": {
+  "label": "Fandom wiki: Flame (read through search results only)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Flame"
+ },
+ "wiki_goo": {
+  "label": "Fandom wiki: Goo (read through search results only)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Goo"
+ },
+ "wiki_balloon": {
+  "label": "Fandom wiki: Balloon (read through search results only)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Balloon"
+ },
+ "wiki_flowers": {
+  "label": "Fandom wiki: Flowers (read through search results only)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Flowers"
+ },
+ "wiki_energy": {
+  "label": "Fandom wiki: Energy (read through search results only)",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Energy"
+ },
+ "tw_beemech": {
+  "label": "TechWiser bee mechanics guide, read Dec 26 2026",
+  "url": "https://techwiser.com/bee-swarm-simulator-bee-mechanics-guide/"
+ },
+ "wiki_bond": {
+  "label": "Fandom wiki: Bond",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/Bond"
+ },
+ "token_sheet": {
+  "label": "Token timer datamine sheet (riot003)",
+  "url": "https://docs.google.com/spreadsheets/d/1J_-839-bUuO9hUhTiBzkCQmBhMWAaBb9pqei3RUjTMg/edit"
+ },
+ "tw_bees": {
+  "label": "TechWiser bee list, Jan 8 2026",
+  "url": "https://techwiser.com/bee-swarm-simulator-all-bees-list-stats/"
+ },
+ "tw_mech": {
+  "label": "TechWiser stats and mechanics, Jan 17 2026",
+  "url": "https://techwiser.com/bee-swarm-simulator-stats-mechanics-guide/"
+ },
+ "bt_colors": {
+  "label": "BSS Tools: Best Hive Combos by Color (saved copy, December 24, 2026)",
+  "url": "https://bss-tools.com/hive-combos"
+ },
+ "bm_meta": {
+  "label": "BSSMeta hive meta, checked Nov 20 2026",
+  "url": "https://bssmeta.org/guides/hive-meta"
+ },
+ "bm_blue_builds": {
+  "label": "BSSMeta blue builds, Nov 21 2026",
+  "url": "https://bssmeta.org/guides/hive-builds-blue"
+ },
+ "bm_red_builds": {
+  "label": "BSSMeta red builds, Nov 21 2026",
+  "url": "https://bssmeta.org/guides/hive-builds-red"
+ },
+ "bm_white_builds": {
+  "label": "BSSMeta white builds, Nov 21 2026",
+  "url": "https://bssmeta.org/guides/hive-builds-white"
+ },
+ "bm_red": {
+  "label": "BSSMeta red boosting guide, Nov 21 2026",
+  "url": "https://bssmeta.org/guides/boosting-red"
+ },
+ "bm_white": {
+  "label": "BSSMeta white boosting guide, Nov 21 2026",
+  "url": "https://bssmeta.org/guides/boosting-white"
+ },
+ "blue_honeyday": {
+  "label": "Blue Honeyday Guide (undated)",
+  "url": "https://docs.google.com/document/d/12LLSKMxFF0XK1nBVk4tEKEcrZVBlOmrdLGw-Q20Qwl4/edit"
+ },
+ "bm_combos": {
+  "label": "BSSMeta Hive Combos, checked Dec 25 2026",
+  "url": "https://bssmeta.org/guides/hive-combos"
+ },
+ "bm_catalog": {
+  "label": "BSSMeta hive catalog (bees, mutation ranges)",
+  "url": "https://bssmeta.org/data/hive-catalog.json"
+ },
+ "bm_details": {
+  "label": "BSSMeta gear, items and fields",
+  "url": "https://bssmeta.org/guides/gear"
+ },
+ "bm_blue": {
+  "label": "BSSMeta blue boosting guide, Nov 21 2026",
+  "url": "https://bssmeta.org/guides/boosting-blue"
+ },
+ "bm_planters": {
+  "label": "BSSMeta planters and nectar",
+  "url": "https://bssmeta.org/guides/planters"
+ },
+ "bm_mut": {
+  "label": "BSSMeta mutations and gifted",
+  "url": "https://bssmeta.org/guides/mutations-gifted"
+ },
+ "bm_gloss": {
+  "label": "BSSMeta glossary",
+  "url": "https://bssmeta.org/guides/glossary"
+ },
+ "tw_beequips": {
+  "label": "TechWiser beequip list, Jan 6 2026",
+  "url": "https://techwiser.com/all-bee-swarm-simulator-beequips/"
+ },
+ "bm_beequips": {
+  "label": "BSSMeta beequip pools",
+  "url": "https://bssmeta.org/data/beequips.json"
+ },
+ "bm_amulets": {
+  "label": "BSSMeta amulets",
+  "url": "https://bssmeta.org/guides/amulets"
+ },
+ "bm_level": {
+  "label": "BSSMeta leveling data",
+  "url": "https://bssmeta.org/data/leveling.json"
+ },
+ "cam": {
+  "label": "CamBloxPlays capacity reading, Dec 14 2026",
+  "url": "https://www.youtube.com/watch?v=ofktC9olqfM"
+ },
+ "rosen": {
+  "label": "Rosenberry Rooms bee mechanics (low quality)",
+  "url": "https://www.rosenberryrooms.com/bee-swarm-simulator-bee-mechanics-guide/"
+ },
+ "colodox": {
+  "label": "Colodox, Dec 21-22 2026",
+  "url": "https://www.youtube.com/watch?v=E_fYq8m8Zlc"
+ },
+ "user": {
+  "label": "One player's macro logs, Dec 2026 (summaries only, not included)",
+  "url": ""
+ },
+ "macro": {
+  "label": "Fuzzy Macro walking patterns (BSD 3-Clause license, Fuzzy Team)",
+  "url": ""
+ },
+ "assume": {
+  "label": "No source found: configurable assumption",
+  "url": ""
+ }
+}

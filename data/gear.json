@@ -1,0 +1,2875 @@
+[
+ {
+  "id": "scooper",
+  "name": "Scooper",
+  "category": "Tools",
+  "stats": [
+   "5 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "0 Honey(Default tool)"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/scooper/",
+  "tool": {
+   "flowers": 2.0,
+   "per_flower": 2.0,
+   "time": 0.8,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "rake",
+  "name": "Rake",
+  "category": "Tools",
+  "stats": [
+   "8.57 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "800 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/rake/",
+  "tool": {
+   "flowers": 3.0,
+   "per_flower": 2.0,
+   "time": 0.7,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "clippers",
+  "name": "Clippers",
+  "category": "Tools",
+  "stats": [
+   "15 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "2,200 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/clippers/",
+  "tool": {
+   "flowers": 1.0,
+   "per_flower": 9.0,
+   "time": 0.6,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "magnet",
+  "name": "Magnet",
+  "category": "Tools",
+  "stats": [
+   "22.5 pollen per second (average)"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "5,500 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/magnet/",
+  "tool": {
+   "flowers": 9.0,
+   "per_flower": 2.0,
+   "time": 0.8,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "vacuum",
+  "name": "Vacuum",
+  "category": "Tools",
+  "stats": [
+   "32.5 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "14,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/vacuum/",
+  "tool": {
+   "flowers": 13.0,
+   "per_flower": 2.0,
+   "time": 0.8,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "super-scooper",
+  "name": "Super-Scooper",
+  "category": "Tools",
+  "stats": [
+   "40 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "40,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/super-scooper/",
+  "tool": {
+   "flowers": 5.0,
+   "per_flower": 4.0,
+   "time": 0.5,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "pulsar",
+  "name": "Pulsar",
+  "category": "Tools",
+  "stats": [
+   "58 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "125,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/pulsar/",
+  "tool": {
+   "flowers": 29.0,
+   "per_flower": 2.0,
+   "time": 1.0,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "electro-magnet",
+  "name": "Electro-Magnet",
+  "category": "Tools",
+  "stats": [
+   "72 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "300,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/electro-magnet/",
+  "tool": {
+   "flowers": 9.0,
+   "per_flower": 4.0,
+   "time": 0.5,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "scissors",
+  "name": "Scissors",
+  "category": "Tools",
+  "stats": [
+   "Up to 60 pollen per second from single flowers, rising to 180 from star flowers (digs the whole flower)"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "850,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/scissors/",
+  "tool": {
+   "flowers": 1.0,
+   "per_flower": 30.0,
+   "time": 0.5,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "honey-dipper",
+  "name": "Honey Dipper",
+  "category": "Tools",
+  "stats": [
+   "108.89 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "1,500,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/honey-dipper/",
+  "tool": {
+   "flowers": 49.0,
+   "per_flower": 2.0,
+   "time": 0.9,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "bubble-wand",
+  "name": "Bubble Wand",
+  "category": "Tools",
+  "stats": [
+   "Blue flowers: 240 pollen a second. White and red flowers: 120."
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "3,500,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/bubble-wand/",
+  "tool": {
+   "flowers": 16.0,
+   "per_flower": 6.0,
+   "time": 0.8,
+   "color_mult": [
+    1,
+    1,
+    2
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "scythe",
+  "name": "Scythe",
+  "category": "Tools",
+  "stats": [
+   "139.01 pollen per second on average: 208.51 from red flowers, 104.26 from white and blue flowers."
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "3,500,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/scythe/",
+  "tool": {
+   "flowers": 7.0,
+   "per_flower": 7.0,
+   "time": 0.47,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "sticker-seeker",
+  "name": "Sticker-Seeker",
+  "category": "Tools",
+  "stats": [
+   "130 pollen per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "7,000,000 Honey",
+   "1 Glue",
+   "1 Oil",
+   "5 Soft Waxes",
+   "5 Neonberries",
+   "10 Micro-Converters"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/sticker-seeker/",
+  "tool": {
+   "flowers": 13.0,
+   "per_flower": 10.0,
+   "time": 1.0,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "golden-rake",
+  "name": "Golden Rake",
+  "category": "Tools",
+  "stats": [
+   "About 149.33 pollen a second, or 238.93 when a scoop is supercharged."
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "20,000,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/golden-rake/",
+  "tool": {
+   "flowers": 26.0,
+   "per_flower": 7.0,
+   "time": 0.75,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "spark-staff",
+  "name": "Spark Staff",
+  "category": "Tools",
+  "stats": [
+   "Up to 216 pollen per second from single flowers, rising to 648 from star flowers (digs the 3 fullest nearby flowers, +20%)."
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "60,000,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/spark-staff/",
+  "tool": {
+   "flowers": 81.0,
+   "per_flower": 30.0,
+   "time": 0.5,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "porcelain-dipper",
+  "name": "Porcelain Dipper",
+  "category": "Tools",
+  "stats": [
+   "245 pollen per second on average: 315 from white flowers, 210 from red and blue flowers."
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "150,000,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/porcelain-dipper/",
+  "tool": {
+   "flowers": 49.0,
+   "per_flower": 3.0,
+   "time": 0.7,
+   "color_mult": [
+    1,
+    1.5,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "petal-wand",
+  "name": "Petal Wand",
+  "category": "Tools",
+  "stats": [
+   "634.29 pollen per second on average. Every third swing fires a Petal Shuriken that can trigger instant conversion from bees."
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "1.5B Honey",
+   "1 Spirit Petal",
+   "10 Star Jellies",
+   "25 Glitter",
+   "75 Enzymes"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/petal-wand/",
+  "tool": {
+   "flowers": 37.0,
+   "per_flower": 6.0,
+   "time": 0.7,
+   "color_mult": [
+    2,
+    2,
+    2
+   ],
+   "shuriken_every": 3
+  }
+ },
+ {
+  "id": "tide-popper",
+  "name": "Tide Popper",
+  "category": "Tools",
+  "stats": [
+   "Spike pattern, up to 22 flowers per second"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "250 Gifted Bucko Bee quests",
+   "2.5T Honey",
+   "1,500 Blue Extracts",
+   "150 Stingers",
+   "150 Tropical Drinks",
+   "75 Swirled Waxes",
+   "50 Super Smoothies",
+   "3 Comforting Vials"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/tide-popper/",
+  "tool": {
+   "flowers": 22.0,
+   "per_flower": 5.0,
+   "time": 1.0,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "dark-scythe",
+  "name": "Dark Scythe",
+  "category": "Tools",
+  "stats": [
+   "Crescent pattern, 30–36 flowers per half-second swing"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "250 Gifted Riley Bee quests",
+   "2.5T Honey",
+   "1,500 Red Extracts",
+   "150 Stingers",
+   "100 Hard Waxes",
+   "50 Caustic Waxes",
+   "50 Super Smoothies",
+   "3 Invigorating Vials"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/dark-scythe/",
+  "tool": {
+   "flowers": 30.0,
+   "per_flower": 13.0,
+   "time": 0.5,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "gummyballer",
+  "name": "Gummyballer",
+  "category": "Tools",
+  "stats": [
+   "Gummy projectiles interact with marks and Honey Tokens."
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "10T Honey",
+   "1,500 Glues",
+   "2,000 Gumdrops",
+   "50 Caustic Waxes",
+   "50 Super Smoothies",
+   "5 Turpentines",
+   "3 Satisfying Vials"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/gummyballer/",
+  "tool": {
+   "flowers": 29.0,
+   "per_flower": 9.0,
+   "time": 1.0,
+   "color_mult": [
+    1,
+    1,
+    1
+   ],
+   "shuriken_every": 0
+  }
+ },
+ {
+  "id": "pouch",
+  "name": "Pouch",
+  "category": "Bags",
+  "stats": [
+   "200 pollen capacity"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "0 Honey(Default bag)"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/pouch/"
+ },
+ {
+  "id": "jar",
+  "name": "Jar",
+  "category": "Bags",
+  "stats": [
+   "750 pollen capacity"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "650 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/jar/"
+ },
+ {
+  "id": "backpack",
+  "name": "Backpack",
+  "category": "Bags",
+  "stats": [
+   "3,500 pollen capacity"
+  ],
+  "mods": [],
+  "passives": [],
+  "cost": [
+   "5,500 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/backpack/"
+ },
+ {
+  "id": "canister",
+  "name": "Canister",
+  "category": "Bags",
+  "stats": [
+   "Holds 10,000 pollen. +30% Convert Rate"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 10000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 0.3
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "22,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/canister/"
+ },
+ {
+  "id": "mega-jug",
+  "name": "Mega-Jug",
+  "category": "Bags",
+  "stats": [
+   "Holds 25,000 pollen. +40% Convert Rate"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 25000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 0.4
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "50,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/mega-jug/"
+ },
+ {
+  "id": "compressor",
+  "name": "Compressor",
+  "category": "Bags",
+  "stats": [
+   "Holds 50,000 pollen. +55% Convert Rate"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 50000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 0.55
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "160,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/compressor/"
+ },
+ {
+  "id": "elite-barrel",
+  "name": "Elite Barrel",
+  "category": "Bags",
+  "stats": [
+   "Holds 125,000 pollen. +70% Convert Rate"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 125000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 0.7
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "650,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/elite-barrel/"
+ },
+ {
+  "id": "port-o-hive",
+  "name": "Port-O-Hive",
+  "category": "Bags",
+  "stats": [
+   "Holds 250,000 pollen. +100% Convert Rate",
+   "+5% Instant Conversion."
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 250000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 1.0
+   },
+   {
+    "k": "stat",
+    "stat": "instant",
+    "op": "pct",
+    "v": 0.05
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "1,250,000 Honey"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/port-o-hive/"
+ },
+ {
+  "id": "blue-port-o-hive",
+  "name": "Blue Port-O-Hive",
+  "category": "Bags",
+  "stats": [
+   "Holds 400,000 pollen. +150% Convert Rate",
+   "+10% Blue Bee Convert Rate",
+   "+10% Instant Blue Conversion",
+   "+10% Blue Pollen"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 400000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "blue_convert",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "instant_blue",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "12,500,000 Honey",
+   "2 Blue Extracts",
+   "2 Soft Waxes"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/blue-port-o-hive/"
+ },
+ {
+  "id": "red-port-o-hive",
+  "name": "Red Port-O-Hive",
+  "category": "Bags",
+  "stats": [
+   "Holds 400,000 pollen. +150% Convert Rate",
+   "+10% Red Bee Convert Rate",
+   "+10% Instant Red Conversion",
+   "+10% Red Pollen"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 400000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "red_convert",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "instant_red",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "12,500,000 Honey",
+   "2 Red Extracts",
+   "2 Soft Waxes"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/red-port-o-hive/"
+ },
+ {
+  "id": "porcelain-port-o-hive",
+  "name": "Porcelain Port-O-Hive",
+  "category": "Bags",
+  "stats": [
+   "Holds 600,000 pollen. +250% Convert Rate",
+   "x1.25 Convert Rate at Hive",
+   "+10% Instant Conversion",
+   "+50% White Pollen"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 600000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 2.5
+   },
+   {
+    "k": "stat",
+    "stat": "convert_at_hive",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "instant",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "pct",
+    "v": 0.5
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "250,000,000 Honey",
+   "3 Glitter",
+   "3 Soft Waxes",
+   "10 Moon Charms"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/porcelain-port-o-hive/"
+ },
+ {
+  "id": "coconut-canister",
+  "name": "Coconut Canister",
+  "category": "Bags",
+  "stats": [
+   "Holds 1,000,000 pollen. +400% Convert Rate",
+   "x1.5 Convert Rate at Hive",
+   "+10% Instant Conversion",
+   "+10% Instant White Conversion",
+   "+100% White Pollen",
+   "+Passive: Inspire Coconuts",
+   "+Passive: Emergency Coconut Shield"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 1000000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_rate",
+    "op": "pct",
+    "v": 4.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_at_hive",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "instant",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "instant_white",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "pct",
+    "v": 1.0
+   }
+  ],
+  "passives": [
+   "inspire_coconuts"
+  ],
+  "cost": [
+   "25B Honey",
+   "150 Tropical Drinks",
+   "250 Coconuts",
+   "150 Red Extracts",
+   "150 Blue Extracts",
+   "2 Refreshing Vials"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/coconut-canister/"
+ },
+ {
+  "id": "helmet",
+  "name": "Helmet",
+  "category": "Hats and masks",
+  "stats": [
+   "+10% Pollen",
+   "+25% Defense"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "30,000 Honey",
+   "5 Pineapples",
+   "1 Moon Charm"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/helmet/"
+ },
+ {
+  "id": "propeller-hat",
+  "name": "Propeller Hat",
+  "category": "Hats and masks",
+  "stats": [
+   "+15% Pollen",
+   "+5% Bee Ability Rate",
+   "+10% Defense",
+   "+10 Jump Power"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.15
+   },
+   {
+    "k": "stat",
+    "stat": "ability_rate",
+    "op": "pct",
+    "v": 0.05
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "2,500,000 Honey",
+   "25 Gumdrops",
+   "100 Pineapples",
+   "5 Moon Charms"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/propeller-hat/"
+ },
+ {
+  "id": "beekeepers-mask",
+  "name": "Beekeeper's Mask",
+  "category": "Hats and masks",
+  "stats": [
+   "+20% Pollen",
+   "+20% Bee Gather Pollen",
+   "+10% Bee Ability Rate",
+   "+25% Defense"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.2
+   },
+   {
+    "k": "stat",
+    "stat": "gather_pollen",
+    "op": "pct",
+    "v": 0.2
+   },
+   {
+    "k": "stat",
+    "stat": "ability_rate",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "20,000,000 Honey",
+   "5 Enzymes",
+   "3 Glues",
+   "1 Glitter"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/beekeepers-mask/"
+ },
+ {
+  "id": "honey-mask",
+  "name": "Honey Mask",
+  "category": "Hats and masks",
+  "stats": [
+   "+25% Pollen",
+   "+25% Bee Gather Pollen",
+   "x1.25 Capacity",
+   "+50% Honey From Tokens",
+   "+80 Convert Amount",
+   "+30% Defense",
+   "+15% Bee Ability Rate",
+   "+Passive: Coin Scatter"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "gather_pollen",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "honey_from_tokens",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "convert_amount",
+    "op": "flat",
+    "v": 80.0
+   },
+   {
+    "k": "stat",
+    "stat": "ability_rate",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passives": [
+   "coin_scatter"
+  ],
+  "cost": [
+   "100,000,000 Honey",
+   "9,999 Treats",
+   "50 Oils",
+   "25 Enzymes",
+   "5 Gold Eggs"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/honey-mask/"
+ },
+ {
+  "id": "fire-mask",
+  "name": "Fire Mask",
+  "category": "Hats and masks",
+  "stats": [
+   "x1.5 Red Pollen",
+   "+15% Instant Red Conversion",
+   "x1.5 Capacity",
+   "+50% Instant Flame Conversion",
+   "+15% Bee Attack",
+   "+35% Defense",
+   "+15% Bee Ability Rate",
+   "+Passive: Ignite"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "instant_red",
+    "op": "pct",
+    "v": 0.15
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "instant_flame",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "pct",
+    "v": 0.15
+   },
+   {
+    "k": "stat",
+    "stat": "ability_rate",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passives": [
+   "ignite"
+  ],
+  "cost": [
+   "100,000,000 Honey",
+   "500 Strawberries",
+   "50 Red Extracts",
+   "25 Enzymes",
+   "15 Glues"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/fire-mask/"
+ },
+ {
+  "id": "bubble-mask",
+  "name": "Bubble Mask",
+  "category": "Hats and masks",
+  "stats": [
+   "x1.5 Blue Pollen",
+   "x1.5 Capacity",
+   "x1.25 Blue Field Capacity",
+   "x1.25 Bubble Pollen",
+   "+30% Defense",
+   "+15% Bee Ability Rate",
+   "+Passive: Bubble Bombs"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "blue_field_capacity",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "bubble_pollen",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "ability_rate",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passives": [
+   "bubble_bombs"
+  ],
+  "cost": [
+   "100,000,000 Honey",
+   "500 Blueberries",
+   "50 Blue Extracts",
+   "25 Oils",
+   "15 Glitter"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/bubble-mask/"
+ },
+ {
+  "id": "gummy-mask",
+  "name": "Gummy Mask",
+  "category": "Hats and masks",
+  "stats": [
+   "+75% Goo",
+   "+10% Goo Conversion",
+   "x1.25 White Pollen",
+   "+25% Pollen",
+   "x1.5 Capacity",
+   "x1.5 White Field Capacity",
+   "+30% Defense",
+   "+20% Bee Ability Rate",
+   "+Passive: Coin Scatter (Need Honey Mask)",
+   "+Passive: Gummy Morph"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "goo",
+    "op": "pct",
+    "v": 0.75
+   },
+   {
+    "k": "stat",
+    "stat": "instant_goo",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "white_field_capacity",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "ability_rate",
+    "op": "pct",
+    "v": 0.2
+   }
+  ],
+  "passives": [
+   "coin_scatter",
+   "gummy_morph"
+  ],
+  "cost": [
+   "5B Honey",
+   "250 Glues",
+   "100 Enzymes",
+   "100 Oils",
+   "100 Glitter",
+   "1 Satisfying Vial"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/gummy-mask/"
+ },
+ {
+  "id": "demon-mask",
+  "name": "Demon Mask",
+  "category": "Hats and masks",
+  "stats": [
+   "x1.5 Red Pollen",
+   "+25% Pollen",
+   "x1.5 Capacity",
+   "x1.5 Red Field Capacity",
+   "+20% Instant Red Conversion",
+   "+50% Instant Flame Conversion",
+   "x1.25 Flame Pollen",
+   "+25% Bee Attack",
+   "+35% Defense",
+   "+20% Bee Ability Rate",
+   "+Passive: Ignite (Need Fire Mask)",
+   "+Passive: X-Flame"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "red_field_capacity",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "instant_red",
+    "op": "pct",
+    "v": 0.2
+   },
+   {
+    "k": "stat",
+    "stat": "instant_flame",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "flame_pollen",
+    "op": "mult",
+    "v": 1.25
+   },
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "ability_rate",
+    "op": "pct",
+    "v": 0.2
+   }
+  ],
+  "passives": [
+   "ignite",
+   "x_flame"
+  ],
+  "cost": [
+   "5B Honey",
+   "500 Stingers",
+   "250 Red Extracts",
+   "150 Enzymes",
+   "100 Glues",
+   "1 Invigorating Vial"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/demon-mask/"
+ },
+ {
+  "id": "diamond-mask",
+  "name": "Diamond Mask",
+  "category": "Hats and masks",
+  "stats": [
+   "x1.5 Blue Pollen",
+   "+25% Pollen",
+   "+15% Instant Blue Conversion",
+   "x1.5 Bubble Pollen",
+   "x3 Capacity",
+   "+35% Defense",
+   "+20% Bee Ability Rate",
+   "+Passive: Bubble Bombs (Needs Bubble Mask)",
+   "+Passive: Diamond Drain"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "instant_blue",
+    "op": "pct",
+    "v": 0.15
+   },
+   {
+    "k": "stat",
+    "stat": "bubble_pollen",
+    "op": "mult",
+    "v": 1.5
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "mult",
+    "v": 3.0
+   },
+   {
+    "k": "stat",
+    "stat": "ability_rate",
+    "op": "pct",
+    "v": 0.2
+   }
+  ],
+  "passives": [
+   "bubble_bombs",
+   "diamond_drain"
+  ],
+  "cost": [
+   "5B Honey",
+   "250 Blue Extracts",
+   "150 Oils",
+   "100 Glitter",
+   "5 Diamond Eggs",
+   "1 Comforting Vial"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/diamond-mask/"
+ },
+ {
+  "id": "bubble-bee-man-mask",
+  "name": "Bubble Bee Man Mask",
+  "category": "Hats and masks",
+  "stats": [
+   "+75,000 Capacity",
+   "+25 Convert Amount",
+   "+50% Honey From Tokens",
+   "+1 Blue Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 75000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_amount",
+    "op": "flat",
+    "v": 25.0
+   },
+   {
+    "k": "stat",
+    "stat": "honey_from_tokens",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "blue_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "No longer obtainable. It was the reward for Bubble Bee Man's \"Helping B.B.M.\" quest in Beesmas 2018; past owners can re-equip it by talking to Bubble Bee Man."
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://bee-swarm-simulator.fandom.com/wiki/B.B.M._Mask"
+ },
+ {
+  "id": "brave-guard",
+  "name": "Brave Guard",
+  "category": "Guards",
+  "stats": [
+   "[Right Shoulder]",
+   "+15,000 Capacity",
+   "+5% White Pollen",
+   "+1 Colorless Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 15000.0
+   },
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "pct",
+    "v": 0.05
+   },
+   {
+    "k": "stat",
+    "stat": "white_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "300,000 Honey",
+   "3 Stingers"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/brave-guard/"
+ },
+ {
+  "id": "hasty-guard",
+  "name": "Hasty Guard",
+  "category": "Guards",
+  "stats": [
+   "[Right Shoulder]",
+   "+15,000 Capacity",
+   "+1% Bee Movespeed",
+   "x1.1 Player Movespeed"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 15000.0
+   },
+   {
+    "k": "stat",
+    "stat": "bee_movespeed",
+    "op": "pct",
+    "v": 0.01
+   },
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "mult",
+    "v": 1.1
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "300,000 Honey",
+   "5 Moon Charms"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/hasty-guard/"
+ },
+ {
+  "id": "bomber-guard",
+  "name": "Bomber Guard",
+  "category": "Guards",
+  "stats": [
+   "[Left Shoulder]",
+   "+15,000 Capacity",
+   "+5% White Pollen",
+   "+15% Bomb Pollen"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 15000.0
+   },
+   {
+    "k": "stat",
+    "stat": "white_pollen",
+    "op": "pct",
+    "v": 0.05
+   },
+   {
+    "k": "stat",
+    "stat": "bomb_pollen",
+    "op": "pct",
+    "v": 0.15
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "300,000 Honey",
+   "25 Sunflower Seeds"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/bomber-guard/"
+ },
+ {
+  "id": "looker-guard",
+  "name": "Looker Guard",
+  "category": "Guards",
+  "stats": [
+   "[Left Shoulder]",
+   "+15,000 Capacity",
+   "+1% Critical Chance",
+   "+25% Critical Power"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 15000.0
+   },
+   {
+    "k": "stat",
+    "stat": "crit_chance",
+    "op": "pct",
+    "v": 0.01
+   },
+   {
+    "k": "stat",
+    "stat": "crit_power",
+    "op": "pct",
+    "v": 0.25
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "300,000 Honey",
+   "25 Sunflower Seeds"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/looker-guard/"
+ },
+ {
+  "id": "blue-guard",
+  "name": "Blue Guard",
+  "category": "Guards",
+  "stats": [
+   "[Right Shoulder]",
+   "+25,000 Capacity",
+   "+15% Blue Pollen",
+   "+5% Defense",
+   "+1 Blue Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 25000.0
+   },
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "pct",
+    "v": 0.15
+   },
+   {
+    "k": "stat",
+    "stat": "blue_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "1,000,000 Honey",
+   "50 Blueberries",
+   "1 Royal Jelly",
+   "3 Moon Charms"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/blue-guard/"
+ },
+ {
+  "id": "elite-blue-guard",
+  "name": "Elite Blue Guard",
+  "category": "Guards",
+  "stats": [
+   "[Right Shoulder]",
+   "+75,000 Capacity",
+   "+25% Blue Pollen",
+   "+7% Defense",
+   "+50% Critical Power",
+   "+1 Blue Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 75000.0
+   },
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "crit_power",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "blue_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "5,000,000 Honey",
+   "3 Blue Extracts",
+   "50 Blueberries",
+   "5 Royal Jellies",
+   "15 Moon Charms"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/elite-blue-guard/"
+ },
+ {
+  "id": "bucko-guard",
+  "name": "Bucko Guard",
+  "category": "Guards",
+  "stats": [
+   "[Right Shoulder]",
+   "+150,000 Capacity",
+   "+35% Blue Pollen",
+   "+10% Defense",
+   "+75% Critical Power",
+   "+2 Blue Bee Attack",
+   "+10% Blue Bomb Pollen"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 150000.0
+   },
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "pct",
+    "v": 0.35
+   },
+   {
+    "k": "stat",
+    "stat": "crit_power",
+    "op": "pct",
+    "v": 0.75
+   },
+   {
+    "k": "stat",
+    "stat": "blue_attack",
+    "op": "flat",
+    "v": 2.0
+   },
+   {
+    "k": "stat",
+    "stat": "blue_bomb_pollen",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "30,000,000 Honey",
+   "10 Blue Extracts",
+   "100 Blueberries",
+   "5 Glues",
+   "75 Moon Charms"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/bucko-guard/"
+ },
+ {
+  "id": "red-guard",
+  "name": "Red Guard",
+  "category": "Guards",
+  "stats": [
+   "[Left Shoulder]",
+   "+25,000 Capacity",
+   "+15% Red Pollen",
+   "+5% Defense",
+   "+1 Red Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 25000.0
+   },
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "pct",
+    "v": 0.15
+   },
+   {
+    "k": "stat",
+    "stat": "red_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "750,000 Honey",
+   "50 Strawberries",
+   "1 Royal Jelly",
+   "1 Stinger"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/red-guard/"
+ },
+ {
+  "id": "elite-red-guard",
+  "name": "Elite Red Guard",
+  "category": "Guards",
+  "stats": [
+   "[Left Shoulder]",
+   "+75,000 Capacity",
+   "+25% Red Pollen",
+   "+7% Defense",
+   "+5% Critical Chance",
+   "+1 Red Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 75000.0
+   },
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "crit_chance",
+    "op": "pct",
+    "v": 0.05
+   },
+   {
+    "k": "stat",
+    "stat": "red_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "5,000,000 Honey",
+   "3 Red Extracts",
+   "50 Strawberries",
+   "5 Royal Jellies",
+   "5 Stingers"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/elite-red-guard/"
+ },
+ {
+  "id": "riley-guard",
+  "name": "Riley Guard",
+  "category": "Guards",
+  "stats": [
+   "[Left Shoulder]",
+   "+150,000 Capacity",
+   "+35% Red Pollen",
+   "+10% Defense",
+   "+8% Critical Chance",
+   "+2 Red Bee Attack",
+   "+10% Red Bomb Pollen"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 150000.0
+   },
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "pct",
+    "v": 0.35
+   },
+   {
+    "k": "stat",
+    "stat": "crit_chance",
+    "op": "pct",
+    "v": 0.08
+   },
+   {
+    "k": "stat",
+    "stat": "red_attack",
+    "op": "flat",
+    "v": 2.0
+   },
+   {
+    "k": "stat",
+    "stat": "red_bomb_pollen",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "30,000,000 Honey",
+   "10 Red Extracts",
+   "100 Strawberries",
+   "5 Glues",
+   "25 Stingers"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/riley-guard/"
+ },
+ {
+  "id": "cobalt-guard",
+  "name": "Cobalt Guard",
+  "category": "Guards",
+  "stats": [
+   "[Right Shoulder]",
+   "+250,000 Capacity",
+   "+50% Blue Pollen",
+   "+20% Blue Bomb Pollen",
+   "+3 Blue Bee Attack",
+   "+10% Defense",
+   "+100% Critical Power",
+   "+Passive: Haste Pulser"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 250000.0
+   },
+   {
+    "k": "stat",
+    "stat": "blue_pollen",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "blue_bomb_pollen",
+    "op": "pct",
+    "v": 0.2
+   },
+   {
+    "k": "stat",
+    "stat": "blue_attack",
+    "op": "flat",
+    "v": 3.0
+   },
+   {
+    "k": "stat",
+    "stat": "crit_power",
+    "op": "pct",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "200,000,000 Honey",
+   "100 Blue Extracts",
+   "100 Stingers",
+   "50 Enzymes",
+   "25 Glitter"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/cobalt-guard/"
+ },
+ {
+  "id": "crimson-guard",
+  "name": "Crimson Guard",
+  "category": "Guards",
+  "stats": [
+   "[Left Shoulder]",
+   "+250,000 Capacity",
+   "+50% Red Pollen",
+   "+20% Red Bomb Pollen",
+   "+3 Red Bee Attack",
+   "+10% Defense",
+   "+10% Critical Chance",
+   "+Passive: Focus Pulser"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 250000.0
+   },
+   {
+    "k": "stat",
+    "stat": "red_pollen",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "red_bomb_pollen",
+    "op": "pct",
+    "v": 0.2
+   },
+   {
+    "k": "stat",
+    "stat": "red_attack",
+    "op": "flat",
+    "v": 3.0
+   },
+   {
+    "k": "stat",
+    "stat": "crit_chance",
+    "op": "pct",
+    "v": 0.1
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "200,000,000 Honey",
+   "100 Red Extracts",
+   "100 Stingers",
+   "50 Oils",
+   "25 Glitter"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/crimson-guard/"
+ },
+ {
+  "id": "belt-pocket",
+  "name": "Belt Pocket",
+  "category": "Belts",
+  "stats": [
+   "+5,000 Capacity",
+   "+10 Convert Amount",
+   "+25% Loot Luck"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 5000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_amount",
+    "op": "flat",
+    "v": 10.0
+   },
+   {
+    "k": "stat",
+    "stat": "loot_luck",
+    "op": "pct",
+    "v": 0.25
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "14,000 Honey",
+   "10 Sunflower Seeds"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/belt-pocket/"
+ },
+ {
+  "id": "belt-bag",
+  "name": "Belt Bag",
+  "category": "Belts",
+  "stats": [
+   "+25,000 Capacity",
+   "+20 Convert Amount",
+   "+50% Loot Luck"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 25000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_amount",
+    "op": "flat",
+    "v": 20.0
+   },
+   {
+    "k": "stat",
+    "stat": "loot_luck",
+    "op": "pct",
+    "v": 0.5
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "440,000 Honey",
+   "50 Pineapples",
+   "50 Sunflower Seeds",
+   "3 Stingers"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/belt-bag/"
+ },
+ {
+  "id": "mondo-belt-bag",
+  "name": "Mondo Belt Bag",
+  "category": "Belts",
+  "stats": [
+   "+100,000 Capacity",
+   "+50 Convert Amount",
+   "+75% Loot Luck",
+   "+10% Buzz Bomb Pollen",
+   "+1 Colorless Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 100000.0
+   },
+   {
+    "k": "stat",
+    "stat": "convert_amount",
+    "op": "flat",
+    "v": 50.0
+   },
+   {
+    "k": "stat",
+    "stat": "loot_luck",
+    "op": "pct",
+    "v": 0.75
+   },
+   {
+    "k": "stat",
+    "stat": "buzz_bomb_pollen",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "white_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "12,400,000 Honey",
+   "1 Soft Wax",
+   "150 Pineapples",
+   "150 Sunflower Seeds",
+   "10 Stingers"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/mondo-belt-bag/"
+ },
+ {
+  "id": "honeycomb-belt",
+  "name": "Honeycomb Belt",
+  "category": "Belts",
+  "stats": [
+   "+150,000 Capacity",
+   "+25% Capacity",
+   "+75 Convert Amount",
+   "+100% Loot Luck",
+   "+20% Buzz Bomb Pollen",
+   "+50% Honey From Tokens",
+   "+1 Colorless Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 150000.0
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "convert_amount",
+    "op": "flat",
+    "v": 75.0
+   },
+   {
+    "k": "stat",
+    "stat": "loot_luck",
+    "op": "pct",
+    "v": 1.0
+   },
+   {
+    "k": "stat",
+    "stat": "buzz_bomb_pollen",
+    "op": "pct",
+    "v": 0.2
+   },
+   {
+    "k": "stat",
+    "stat": "honey_from_tokens",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "white_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "75,000,000 Honey",
+   "50 Enzymes",
+   "50 Glues",
+   "25 Oils"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/honeycomb-belt/"
+ },
+ {
+  "id": "petal-belt",
+  "name": "Petal Belt",
+  "category": "Belts",
+  "stats": [
+   "+250,000 Capacity",
+   "+50% Capacity",
+   "+100 Convert Amount",
+   "+101% Loot Luck",
+   "+75% Honey From Tokens",
+   "+30% Buzz Bomb Pollen",
+   "+1 Colorless Bee Attack",
+   "+Passive: Petal Storm"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 250000.0
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "convert_amount",
+    "op": "flat",
+    "v": 100.0
+   },
+   {
+    "k": "stat",
+    "stat": "loot_luck",
+    "op": "pct",
+    "v": 1.01
+   },
+   {
+    "k": "stat",
+    "stat": "honey_from_tokens",
+    "op": "pct",
+    "v": 0.75
+   },
+   {
+    "k": "stat",
+    "stat": "buzz_bomb_pollen",
+    "op": "pct",
+    "v": 0.3
+   },
+   {
+    "k": "stat",
+    "stat": "white_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [
+   "petal_storm"
+  ],
+  "cost": [
+   "15B Honey",
+   "25 Star Jellies",
+   "50 Glitter",
+   "100 Glues",
+   "1 Spirit Petal"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/petal-belt/"
+ },
+ {
+  "id": "coconut-belt",
+  "name": "Coconut Belt",
+  "category": "Belts",
+  "stats": [
+   "+350,000 Capacity",
+   "+75% Capacity",
+   "+120 Convert Amount",
+   "+102% Loot Luck",
+   "+100% Honey From Tokens",
+   "x1.1 Coconut Field Pollen",
+   "+10% Gifted Bee Pollen",
+   "+1 Bee Attack",
+   "+Passive Petal Storm (Needs Petal Belt)",
+   "+Passive Combo Coconuts"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "flat",
+    "v": 350000.0
+   },
+   {
+    "k": "stat",
+    "stat": "capacity",
+    "op": "pct",
+    "v": 0.75
+   },
+   {
+    "k": "stat",
+    "stat": "convert_amount",
+    "op": "flat",
+    "v": 120.0
+   },
+   {
+    "k": "stat",
+    "stat": "loot_luck",
+    "op": "pct",
+    "v": 1.02
+   },
+   {
+    "k": "stat",
+    "stat": "honey_from_tokens",
+    "op": "pct",
+    "v": 1.0
+   },
+   {
+    "k": "stat",
+    "stat": "field_pollen:coconut",
+    "op": "mult",
+    "v": 1.1
+   },
+   {
+    "k": "stat",
+    "stat": "gifted_bee_pollen",
+    "op": "pct",
+    "v": 0.1
+   },
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "7.5T Honey",
+   "500 Coconuts",
+   "1,500 Tropical Drinks",
+   "200 Purple Potions",
+   "200 Hard Waxes",
+   "3 Turpentines",
+   "3 Refreshing Vials"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/coconut-belt/"
+ },
+ {
+  "id": "basic-boots",
+  "name": "Basic Boots",
+  "category": "Boots",
+  "stats": [
+   "+4 Player Movespeed",
+   "+2 Movement Collection"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "flat",
+    "v": 4.0
+   },
+   {
+    "k": "stat",
+    "stat": "movement_collection",
+    "op": "flat",
+    "v": 2.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "4,400 Honey",
+   "3 Sunflower Seeds",
+   "3 Blueberries"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/basic-boots/"
+ },
+ {
+  "id": "hiking-boots",
+  "name": "Hiking Boots",
+  "category": "Boots",
+  "stats": [
+   "+5 Player Movespeed",
+   "+10 Jump Power",
+   "+6 Movement Collection",
+   "+1 Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "flat",
+    "v": 5.0
+   },
+   {
+    "k": "stat",
+    "stat": "movement_collection",
+    "op": "flat",
+    "v": 6.0
+   },
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "2,200,000 Honey",
+   "50 Blueberries",
+   "50 Strawberries"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/hiking-boots/"
+ },
+ {
+  "id": "beekeepers-boots",
+  "name": "Beekeeper's Boots",
+  "category": "Boots",
+  "stats": [
+   "+25% Bee Gather Pollen",
+   "+6 Player Movespeed",
+   "+20 Jump Power",
+   "+10 Movement Collection",
+   "+1 Bee Attack"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "gather_pollen",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "flat",
+    "v": 6.0
+   },
+   {
+    "k": "stat",
+    "stat": "movement_collection",
+    "op": "flat",
+    "v": 10.0
+   },
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "flat",
+    "v": 1.0
+   }
+  ],
+  "passives": [],
+  "cost": [
+   "15,000,000 Honey",
+   "5 Oils",
+   "3 Red Extracts",
+   "3 Blue Extracts"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/beekeepers-boots/"
+ },
+ {
+  "id": "coconut-clogs",
+  "name": "Coconut Clogs",
+  "category": "Boots",
+  "stats": [
+   "+15% Pollen",
+   "x1.15 Coconut Field Pollen",
+   "+25% Honey From Tokens",
+   "+2 Bee Attack",
+   "+7 Player Movespeed",
+   "+22 Jump Power",
+   "+14 Movement Collection",
+   "+Passive: Coconut Haste"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.15
+   },
+   {
+    "k": "stat",
+    "stat": "field_pollen:coconut",
+    "op": "mult",
+    "v": 1.15
+   },
+   {
+    "k": "stat",
+    "stat": "honey_from_tokens",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "flat",
+    "v": 2.0
+   },
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "flat",
+    "v": 7.0
+   },
+   {
+    "k": "stat",
+    "stat": "movement_collection",
+    "op": "flat",
+    "v": 14.0
+   }
+  ],
+  "passives": [
+   "coconut_haste"
+  ],
+  "cost": [
+   "10B Honey",
+   "150 Coconuts",
+   "50 Tropical Drinks",
+   "100 Glues",
+   "100 Oils",
+   "1 Refreshing Vial"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/coconut-clogs/"
+ },
+ {
+  "id": "gummy-boots",
+  "name": "Gummy Boots",
+  "category": "Boots",
+  "stats": [
+   "+25% Goo",
+   "+20% Pollen",
+   "+3 Bee Attack",
+   "+50% Honey From Tokens",
+   "+9 Player Movespeed",
+   "+22 Jump Power",
+   "+16 Movement Collection",
+   "+Passive: Coconut Haste",
+   "+Passive: Goo Trail"
+  ],
+  "mods": [
+   {
+    "k": "stat",
+    "stat": "goo",
+    "op": "pct",
+    "v": 0.25
+   },
+   {
+    "k": "stat",
+    "stat": "pollen",
+    "op": "pct",
+    "v": 0.2
+   },
+   {
+    "k": "stat",
+    "stat": "bee_attack",
+    "op": "flat",
+    "v": 3.0
+   },
+   {
+    "k": "stat",
+    "stat": "honey_from_tokens",
+    "op": "pct",
+    "v": 0.5
+   },
+   {
+    "k": "stat",
+    "stat": "player_movespeed",
+    "op": "flat",
+    "v": 9.0
+   },
+   {
+    "k": "stat",
+    "stat": "movement_collection",
+    "op": "flat",
+    "v": 16.0
+   }
+  ],
+  "passives": [
+   "coconut_haste"
+  ],
+  "cost": [
+   "100B Honey",
+   "500 Glues",
+   "250 Glitter",
+   "250 Red Extracts",
+   "250 Blue Extracts",
+   "1 Satisfying Vial",
+   "1 Motivating Vial"
+  ],
+  "sources": [
+   "bm_details"
+  ],
+  "confidence": "community",
+  "url": "https://beeswarmsimulatorwiki.com/wiki/gummy-boots/"
+ }
+]

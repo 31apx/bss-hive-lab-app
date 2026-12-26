@@ -1,0 +1,41 @@
+{
+ "places": {
+  "icon": 38,
+  "first": 18,
+  "buff_y": 77,
+  "menu_y": 127,
+  "panel_w": 308,
+  "panel_top": 170,
+  "gear_x": 277,
+  "gear_y": 16,
+  "gear_step": 31.2,
+  "menus": {
+   "inventory": 28,
+   "stats": 252
+  }
+ },
+ "words": [
+  "Polar Power",
+  "Science Enhancement",
+  "Tabby Love",
+  "Wealth Clock",
+  "Balloon Blessing",
+  "Comforting Nectar",
+  "Motivating Nectar",
+  "Satisfying Nectar",
+  "Refreshing Nectar",
+  "Invigorating Nectar",
+  "Supreme Star Amulet",
+  "Diamond Star Amulet",
+  "Gold Star Amulet",
+  "Pop Star",
+  "Star Shower",
+  "Gummy Star",
+  "Scorching Star",
+  "Guiding Star",
+  "Star Saw",
+  "Convert Rate",
+  "Instant Conversion",
+  "Capacity"
+ ]
+}
