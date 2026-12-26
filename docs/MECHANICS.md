@@ -8,8 +8,8 @@ Built from `data/` on the last data build. Checked 2026-12-25. 283 mechanics, 46
 |---|---|---|
 | Confirmed (datamined) | Read from game data by the wiki or a datamine sheet | 160 |
 | Community measured | Measured or written down by players | 58 |
-| Estimate | Worked out from other numbers | 4 |
-| Assumption | No source. A guess with a range, and every test varies it | 61 |
+| Estimate | Worked out from other numbers | 5 |
+| Assumption | No source. A guess with a range, and every test varies it | 60 |
 
 ## Mechanics
 
@@ -37,7 +37,7 @@ Built from `data/` on the last data build. Checked 2026-12-25. 283 mechanics, 46
 | How far from you bees pick flowers | 22 studs | 14 to 34 | Assumption | No source found: configurable assumption |
 | Extra pollen when a bee gathers its own colour | 1 x | 1 to 1.5 | Assumption | No source found: configurable assumption |
 | Gather bonus on a liked field — A liked field gives bond and speed, no extra gather amount. | 1 x | fixed | Community measured | [TechWiser bee mechanics guide, read Dec 26 2026](https://techwiser.com/bee-swarm-simulator-bee-mechanics-guide/) |
-| Bee attack per bee level — Taken to grow like gather amount. It sets how much target shots and Star Saw collect. | 0.1 per level | 0.05 to 0.1 | Assumption | No source found: configurable assumption |
+| Bee attack per bee level — Worked out from the Attack Total the game showed for one account with a known hive. +5% fits it, +10% is about a quarter too high, and missing bonuses can only raise it. It sets how much target shots and Star Saw collect. | 0.05 per level | fixed | Estimate | One player's macro logs, Dec 2026 (summaries only, not included) |
 | Shocked Bee sleep compared with other bees — 15 seconds in place of 30. | 0.5 x | fixed | Community measured | [TechWiser bee mechanics guide, read Dec 26 2026](https://techwiser.com/bee-swarm-simulator-bee-mechanics-guide/) |
 
 ### token

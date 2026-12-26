@@ -66,9 +66,9 @@ fn of(h: &Hive, c: &str) -> usize { h.iter().filter(|b| b.species != EMPTY && co
     let go = |hand: f64, v: f64| { let mut p = me(); p.mac.active_collect = hand; let mut w = d.params(); w.set(d, "lob.catch", v).unwrap(); let q = compile(d, &h, &p, &w).unwrap(); (0..6).map(|s| bss_engine::sim::run(&q, &bss_engine::sim::SimOpts { seed: s, hours: 1.0, ..Default::default() }).honey_per_hour).sum::<f64>() }; assert_eq!(go(0.0, 0.2), go(0.0, 1.0)); assert_ne!(go(1.0, 0.2), go(1.0, 1.0));
 }
 #[test] fn the_games_own_stats_set_the_convert_rate() {
-    let d = db(); let h = layout("current"); let mut p = me(); let b = d.params(); assert!(read_convert(d, &h, &p, &b).is_none()); let c = compile(d, &h, &p, &b).unwrap(); let r = c.mods.m(bss_engine::stats::S::ConvertRate); let t = (c.convert_total * 5.0) as u64;
-    p.game_stats = vec![serde_json::json!({"id": "convert_rate", "name": "Convert Rate", "text": "x", "v": r * 2.5}), serde_json::json!({"name": "Convert Total", "text": format!("Convert Total: {},{:03}, {:03}", t / 1_000_000, t / 1000 % 1000, t % 1000), "v": 3.0})]; let (lo, hi) = read_convert(d, &h, &p, &b).unwrap(); assert!((lo - 2.5).abs() < 1e-6 && (hi - 5.0).abs() < 0.01, "{lo} {hi}");
-    p.game_stats[1]["text"] = serde_json::json!("Convert Total: 12"); let (lo, hi) = read_convert(d, &h, &p, &b).unwrap(); assert_eq!(lo, hi); // a misread total is ignored
+    let d = db(); let h = layout("current"); let mut p = me(); let b = d.params(); assert!(read_account(d, &h, &p, &b).convert.is_none()); let c = compile(d, &h, &p, &b).unwrap(); let r = c.mods.m(bss_engine::stats::S::ConvertRate); let t = (c.convert_total * 5.0) as u64;
+    p.game_stats = vec![serde_json::json!({"id": "convert_rate", "name": "Convert Rate", "text": "x", "v": r * 2.5}), serde_json::json!({"name": "Convert Total", "text": format!("Convert Total: {},{:03}, {:03}", t / 1_000_000, t / 1000 % 1000, t % 1000), "v": 3.0})]; let (lo, hi) = read_account(d, &h, &p, &b).convert.unwrap(); assert!((lo - 2.5).abs() < 1e-6 && (hi - 5.0).abs() < 0.01, "{lo} {hi}");
+    p.game_stats[1]["text"] = serde_json::json!("Convert Total: 12"); let (lo, hi) = read_account(d, &h, &p, &b).convert.unwrap(); assert_eq!(lo, hi); // a misread total is ignored
 }
 /// The hive was picked because it did well in the search, so its numbers there flatter it. The ones shown must hold up in runs the search never saw.
 #[test] fn the_promised_gain_holds_on_new_seeds() {

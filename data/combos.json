@@ -705,7 +705,7 @@
   "ops": [
    {
     "k": "stat",
-    "stat": "instant_bomb",
+    "stat": "unique_bomb",
     "op": "pct",
     "v": 0.25,
     "text": "+25% Unique Instant Bomb Conversion"
@@ -5918,7 +5918,7 @@
   "ops": [
    {
     "k": "stat",
-    "stat": "instant_bomb",
+    "stat": "unique_bomb",
     "op": "pct",
     "v": 0.2,
     "text": "+20% Unique Instant Bomb Conversion"
@@ -5981,7 +5981,7 @@
   "ops": [
    {
     "k": "stat",
-    "stat": "instant_bomb",
+    "stat": "unique_bomb",
     "op": "pct",
     "v": 0.25,
     "text": "+25% Unique Instant Bomb Conversion"
@@ -7635,7 +7635,7 @@
    },
    {
     "k": "stat",
-    "stat": "instant_bomb",
+    "stat": "unique_bomb",
     "op": "pct",
     "v": 0.25,
     "text": "+25% Unique Instant Bomb Conversion"
@@ -10190,7 +10190,7 @@
    },
    {
     "k": "stat",
-    "stat": "instant_bomb",
+    "stat": "unique_bomb",
     "op": "pct",
     "v": 0.1,
     "text": "+10% Unique Instant Bomb Conversion"
@@ -11307,7 +11307,7 @@
    },
    {
     "k": "stat",
-    "stat": "instant_bomb",
+    "stat": "unique_bomb",
     "op": "pct",
     "v": 0.2,
     "text": "+20% Unique Instant Bomb Conversion"

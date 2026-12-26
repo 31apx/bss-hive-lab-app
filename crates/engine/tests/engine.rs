@@ -94,9 +94,28 @@ fn mean(h: &Hive, p: &Profile, f: &dyn Fn(&mut Params)) -> (f64, SimResult) { le
     let mut listed = p.clone(); listed.amulet_mods.push(serde_json::from_value(serde_json::json!({"text": "Scorching Star: x1.25 Red Field Capacity", "stat": "red_field_capacity", "op": "mult", "v": 1.25, "known": true})).unwrap()); near(cap(&listed), cap(&p), 1e-9);
 }
 #[test] fn what_the_game_showed_becomes_account_factors() {
-    let d = db(); let h = layout("current"); let mut p = me(); let w = d.params(); assert_eq!(read_gap(d, &h, &p, &w), [None; 3]); let c = compile(d, &h, &p, &w).unwrap(); let j = |id: &str, n: &str, v: f64| serde_json::json!({"id": id, "name": n, "text": n, "v": v});
-    p.game_stats = vec![j("pollen", "Pollen", c.mods.m(S::Pollen) * 2.0), j("honey_per_pollen", "Honey Per Pollen", c.mods.m(S::HoneyPerPollen) * 1.2), j("honey_at_hive", "Honey At Hive", c.mods.m(S::HoneyHive)), j("", "Base Capacity", 1e6), j("", "Capacity Multiplier", c.capacity_hub(0.0) * 1.5 / 1e6)]; let g = read_gap(d, &h, &p, &w); near(g[0].unwrap(), 2.0, 1e-6); near(g[1].unwrap(), 1.2, 1e-6); near(g[2].unwrap(), 1.5, 1e-6);
-    p.game_stats[0] = j("pollen", "Pollen", 900.0); assert_eq!(read_gap(d, &h, &p, &w)[0], None, "a misread number is ignored");
+    let d = db(); let h = layout("current"); let mut p = me(); let w = d.params(); let e = read_account(d, &h, &p, &w); assert!(e.pollen.is_none() && e.extra.is_empty() && e.convert.is_none()); let c = compile(d, &h, &p, &w).unwrap(); let j = |id: &str, n: &str, v: f64| serde_json::json!({"id": id, "name": n, "text": n, "v": v});
+    p.game_stats = vec![j("pollen", "Pollen", c.mods.m(S::Pollen) * 2.0), j("honey_per_pollen", "Honey Per Pollen", c.mods.m(S::HoneyPerPollen) * 1.2), j("honey_at_hive", "Honey At Hive", c.mods.m(S::HoneyHive)), j("", "Base Capacity", 1e6), j("", "Capacity Multiplier", c.capacity_hub(0.0) * 1.5 / 1e6), j("tool_pollen", "Tool Pollen", c.mods.m(S::Tool) + 0.2 * c.mods.mult[S::Tool as usize]), j("crit_chance", "Critical Chance", c.mods.a(S::CritChance) + 0.05), j("flame_pollen", "Flame Pollen", 99.0)];
+    let g = read_account(d, &h, &p, &w); near(g.pollen.unwrap(), 2.0, 1e-6); near(g.honey.unwrap(), 1.2, 1e-6); near(g.capacity.unwrap(), 1.5, 1e-6); assert_eq!(g.extra.len(), 2, "{:?}", g.extra); near(g.extra[0].v, 0.2, 1e-6); near(g.extra[1].v, 0.05, 1e-6);
+    // with those lines the simulator has the numbers of the game, and reading again adds nothing more
+    p.read_extra = g.extra.clone(); let c2 = compile(d, &h, &p, &w).unwrap(); near(c2.mods.a(S::CritChance), c.mods.a(S::CritChance) + 0.05, 1e-9); assert_eq!(read_account(d, &h, &p, &w).extra.len(), 2);
+    // unexplained multipliers wait until the person says that no buff was running
+    p.read_pollen = g.pollen; p.read_honey = g.honey; p.read_capacity = g.capacity; p.read_convert = Some((2.0, 4.0)); assert_eq!(read_scales(&p, 0.0).map(|x| x.1), [1.0; 4]); near(read_scales(&p, 1.0)[0].1, 2.0, 1e-9);
+    // up to the rate the game showed, not the total
+    p.read_steady = true; let v = read_scales(&p, 0.0).map(|x| x.1); near(v[0], 2.0, 1e-9); near(v[1], 2.0, 1e-6); near(v[3], 1.5, 1e-6);
+    p.read_extra = vec![ExtraMod { text: "x".into(), stat: "convert_at_hive".into(), op: "mult".into(), v: 1.5, known: true }]; let on = compile(d, &h, &p, &w).unwrap().convert_bag_s; p.read_steady = false; near(on / compile(d, &h, &p, &w).unwrap().convert_bag_s, 1.5, 1e-9);
+    p.game_stats[0] = j("pollen", "Pollen", 900.0); assert_eq!(read_account(d, &h, &p, &w).pollen, None, "a misread number is ignored");
+}
+#[test] fn a_nectar_the_game_contradicts_was_not_running() {
+    let d = db(); let h = layout("current"); let mut p = me(); let w = d.params(); for v in p.nectar_hours.values_mut() { *v = 0.0; } let c = compile(d, &h, &p, &w).unwrap(); p.game_stats = vec![serde_json::json!({"id": "ability_rate", "name": "Bee Ability Rate", "text": "x", "v": c.ability_rate})]; p.nectar_hours.insert("motivating".into(), 20.0); p.nectar_hours.insert("invigorating".into(), 10.0);
+    let g = read_account(d, &h, &p, &w); assert_eq!(g.nectar_off, ["motivating"]); assert!(g.extra.is_empty());
+}
+#[test] fn attack_follows_the_total_the_game_shows() {
+    // a bee with 4 attack, gifted, level 15: 4 x 1.7 x 1.5, and Invigorating Nectar gives up to x1.1
+    let d = db(); let mut h = [E0; SLOTS]; h[0] = b("tabby", true, 15); let mut p = me(); p.gear.boots = "none".into(); p.gear.belt = "none".into(); p.amulet_mods.clear(); p.nectar_hours.clear(); let go = |p: &Profile| compile(d, &h, p, &d.params()).unwrap().bees[0].attack; near(go(&p), 4.0 * 1.7 * 1.5, 1e-9); p.nectar_hours.insert("invigorating".into(), 24.0); near(go(&p), 4.0 * 1.7 * 1.5 * 1.1, 1e-9);
+}
+#[test] fn normal_and_unique_bomb_conversion_are_kept_apart() {
+    let d = db(); let mut h = layout("current"); h[0] = b("demon", true, 14); let c = compile(d, &h, &me(), &d.params()).unwrap(); near(c.mods.a(S::InstantBomb), 0.2, 1e-9); for x in ["Lickity Split", "White Out", "Malice"] { let o = &d.combos[d.combo(x).unwrap()].ops; assert!(o.iter().any(|o| o.stat == "unique_bomb") && !o.iter().any(|o| o.stat == "instant_bomb"), "{x}"); }
 }
 // ---------- goo ----------
 fn white_hive() -> Hive { let mut h = [E0; SLOTS]; for (i, id) in ["vector", "gummy", "tabby", "photon", "puppy"].iter().cycle().take(SLOTS).enumerate() { h[i] = b(id, true, 20); } h }

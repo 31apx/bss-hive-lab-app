@@ -10,8 +10,8 @@ pub struct Observed { #[serde(default)] pub label: String, #[serde(default)] pub
 #[derive(Clone, Debug, Serialize, Deserialize)] pub struct World { pub params: Params, pub weight: f64, pub loss: f64, pub honey: f64, pub convert_share: f64, pub bag_fill: f64, pub blessing: f64, pub bloat: f64, #[serde(default)] pub up: [f64; 3], #[serde(default)] pub stacks: [f64; 2] }
 #[derive(Clone, Debug, Serialize, Deserialize)] pub struct Shift { pub id: String, pub label: String, pub before: f64, pub after: f64, pub lo: f64, pub hi: f64, pub learned: f64 }
 #[derive(Clone, Debug, Serialize, Deserialize, Default)] pub struct Calibration { pub worlds: Vec<World>, pub draws: usize, pub target: Observed, pub shifts: Vec<Shift>, pub holdout: Vec<Check>, pub fit: Vec<Check>, pub seconds: f64, pub note: String, /** the amulet and other bonus lines the account had when this was fitted; none in fits from before 1.3.1 */ #[serde(default)] pub bonuses: Option<Vec<crate::compile::ExtraMod>>, /** the version of the simulation it was fitted with */ #[serde(default)] pub rules: u32 }
-/// Goes up when the simulation changes so much that an earlier fit should be made again. 2: settled runs, flower sizes and balloon rules of 1.7.0.
-pub const RULES: u32 = 2;
+/// Goes up when the simulation changes so much that an earlier fit should be made again. 2: settled runs, flower sizes and balloon rules of 1.7.0. 3: attack per level, normal and unique bomb conversion, and nectar attack of 1.8.0.
+pub const RULES: u32 = 3;
 #[derive(Clone, Debug, Serialize, Deserialize)] pub struct Check { pub label: String, pub observed: f64, pub low: f64, pub mid: f64, pub high: f64, pub inside: bool, pub note: String }
 pub const FITTED: [(&str, f64, f64); 3] = [("scale.pollen", 0.5, 60.0), ("scale.capacity", 0.5, 4.0), ("scale.convert", 0.3, 20.0)];
 /// Combines several sessions into one target, weighted by hours. Honey is averaged on a log scale.

@@ -3350,16 +3350,16 @@
  {
   "id": "bee.level_attack",
   "label": "Bee attack per bee level",
-  "value": 0.1,
+  "value": 0.05,
   "min": 0.05,
-  "max": 0.1,
+  "max": 0.05,
   "unit": "per level",
-  "confidence": "assumption",
+  "confidence": "estimate",
   "sources": [
-   "assume"
+   "user"
   ],
-  "note": "Taken to grow like gather amount. It sets how much target shots and Star Saw collect.",
-  "vary": true,
+  "note": "Worked out from the Attack Total the game showed for one account with a known hive. +5% fits it, +10% is about a quarter too high, and missing bonuses can only raise it. It sets how much target shots and Star Saw collect.",
+  "vary": false,
   "group": "bee",
   "verified": "2026-12-25"
  },

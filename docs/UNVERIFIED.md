@@ -54,7 +54,7 @@ Nothing here was tested in the game by this project. Everything below has no sol
 | How close a lob must land to touch you | 6 | 4 to 9 | studs |
 | How close you must walk to touch a target | 8 | 5 to 12 | studs |
 | Seconds until the targets are shot | 4 | 3 to 6 | s |
-| Bee attack per bee level | 0.1 | 0.05 to 0.1 | per level |
+| Bee attack per bee level | 0.05 | 0.05 to 0.05 | per level |
 | Any Boost token counts for Scorching Star | 0 | 0 to 1 | 0 or 1 |
 | How long goo stays on a flower | 10 | 5 to 20 | s |
 | Gummyball stacks from one fresh goo flower | 2 | 1 to 5 | stacks |

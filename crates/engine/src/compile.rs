@@ -33,9 +33,11 @@ impl Drives { pub const MAX: f64 = 500.0; pub fn capped(&self) -> Drives { let f
     #[serde(default)] pub game_stats: Vec<serde_json::Value>, /// How much faster the bees convert than the known gear explains (lowest, highest), worked out once when the account was read, and the hive colour then.
     #[serde(default)] pub read_convert: Option<(f64, f64)>, #[serde(default)] pub read_color: String,
     /// What the game showed against the known gear, worked out the same way: pollen, honey per pollen and capacity.
-    #[serde(default)] pub read_pollen: Option<f64>, #[serde(default)] pub read_honey: Option<f64>, #[serde(default)] pub read_capacity: Option<f64> }
+    #[serde(default)] pub read_pollen: Option<f64>, #[serde(default)] pub read_honey: Option<f64>, #[serde(default)] pub read_capacity: Option<f64>, /// Every other stat that was higher in the game than the known gear explains, as bonus lines.
+    #[serde(default)] pub read_extra: Vec<ExtraMod>, /// The person says that no buff was running when the account was read, so unexplained multipliers count too.
+    #[serde(default)] pub read_steady: bool }
 /// Bonus lines that come from exact rolls. A fit made without them has already filled in for them.
-impl Profile { pub fn bonuses(&self) -> Vec<ExtraMod> { self.amulet_mods.iter().filter(|m| m.text.starts_with("Star: ")).chain(self.extra_mods.iter()).cloned().collect() } }
+impl Profile { pub fn bonuses(&self) -> Vec<ExtraMod> { self.amulet_mods.iter().filter(|m| m.text.starts_with("Star: ")).chain(self.extra_mods.iter()).chain(self.read_extra.iter()).cloned().collect() } }
 macro_rules! consts { ($($f:ident = $n:literal),* $(,)?) => { #[derive(Clone, Debug)] pub struct K { $(pub $f: f64),* } impl K { pub fn new(db: &Db, p: &Params) -> K { K { $($f: p.get(db, $n)),* } } } pub const USED: &[&str] = &[$($n),*]; } }
 consts! { scale="scale.pollen", scale_cap="scale.capacity", scale_conv="scale.convert", bt_conv="bloat.convert", uniq_first="balloon.unique_first", lvl_gather="bee.level_gather", lvl_convert="bee.level_convert", lvl_energy="bee.level_energy", lvl_speed="bee.level_speed", gifted="bee.gifted_mult", e_gather="bee.energy_per_gather", sleep="bee.sleep_time", sleep_trip="bee.sleep_trip", gather_radius="bee.gather_radius", match_color="bee.match_color", like="bee.like_field", pickup="token.pickup_radius", tok_miss="token.miss",
  insp_life="token.inspire_life", insp_first="inspire.first", insp_max="inspire.max_stacks", insp_mult="inspire.max_mult", blue_per="blue_boost.per", blue_max="blue_boost.max", blue_dur="blue_boost.dur", red_per="red_boost.per", red_max="red_boost.max", red_dur="red_boost.dur", white_per="white_boost.per", white_max="white_boost.max", white_dur="white_boost.dur",
@@ -82,20 +84,55 @@ fn add(m: &mut Mods, name: &str, op: &str, v: f64, field: &str, notes: &mut Vec<
     if let Some((base, f)) = name.split_once(':') { if f == field { m.add(if base == "field_capacity" { S::FieldCap } else { S::FieldPollen }, op, v); } return; }
     match stat(name) { Some(s) => m.add(s, op, v), None => { if !["loot_luck", "bond", "movement_collection", "instant_pulse", "lob_speed"].contains(&name) { notes.push(format!("stat {name} is not used by the simulator")); } } }
 }
-/// How much faster your bees convert than your known gear and bonuses explain: the game's own Convert Rate and Convert Total against the
-/// computed ones for the hive they were read with. The two do not agree exactly, so this is a range. None when the stats were not read.
-pub fn read_convert(db: &Db, h: &Hive, prof: &Profile, params: &Params) -> Option<(f64, f64)> {
-    let get = |f: &dyn Fn(&serde_json::Value) -> bool| prof.game_stats.iter().find(|x| f(x)); let rate = get(&|x| x["id"] == "convert_rate")?["v"].as_f64()?; let c = compile(db, h, prof, params).ok()?; let a = rate / c.mods.m(S::ConvertRate).max(1e-9); if !(0.3..=20.0).contains(&a) { return None; }
-    let total = get(&|x| x["name"].as_str().map_or(false, |n| n.eq_ignore_ascii_case("convert total")) || x["text"].as_str().map_or(false, |n| n.to_lowercase().starts_with("convert total"))).and_then(|x| x["text"].as_str()).and_then(|t| t.chars().filter(|c| c.is_ascii_digit()).collect::<String>().parse::<f64>().ok());
-    // a total far away from the rate was misread
-    let b = total.map(|t| t / c.convert_total.max(1.0)).filter(|b| (a / 3.0..=a * 3.0).contains(b) && (0.3..=20.0).contains(b)).unwrap_or(a); Some((a.min(b), a.max(b)))
+/// What the game's own stats menu says about an account, compared once with what the known hive and gear give. The rest comes from badges, stickers,
+/// cubs, passes and other bonuses the person never typed in. It belongs to the account, so it stays when the hive or gear changes.
+#[derive(Clone, Debug, Default, Serialize)] pub struct Reading { /// Range of the convert factor: from the Convert Rate, and from the Convert Total.
+    pub convert: Option<(f64, f64)>, pub pollen: Option<f64>, pub honey: Option<f64>, pub capacity: Option<f64>, /// One bonus line for every other stat that was higher in the game.
+    pub extra: Vec<ExtraMod>, /// Nectars that cannot have been running, because the game showed less than they alone would give.
+    pub nectar_off: Vec<String>, /// False when the known hive and gear give more than the game showed in several stats: then they are not the ones that were worn at the reading.
+    pub fits: bool }
+/// The account factors for a hive that is not matched to real honey, for a share x from 0 to 1 of the uncertainty: convert, pollen, honey per pollen, capacity.
+/// Badges and stickers add up with other bonuses, and those lines always count. A multiplier nobody can explain is what a buff looks like that ran during the reading:
+/// in the one account this was checked with, they did not match the logged honey. So multipliers only count when the person says that no buff was running.
+/// Converting is in between: with the gear alone it was too slow.
+pub fn read_scales(p: &Profile, x: f64) -> [(&'static str, f64); 4] {
+    let on = |v: Option<f64>| v.filter(|v| p.read_steady && *v > 0.0).unwrap_or(1.0); let conv = p.read_convert.filter(|(a, b)| *a > 0.0 && b >= a).map_or(1.0, |(a, b)| { let (a, b) = if p.read_steady { (a, b) } else { (a.min(1.0), a.max(1.0)) }; a * (b / a).powf(x) });
+    [("scale.convert", conv), ("scale.pollen", on(p.read_pollen)), ("scale.honey", on(p.read_honey)), ("scale.capacity", on(p.read_capacity))]
 }
-/// The same for pollen, honey per pollen and capacity: what badges, stickers and other bonuses add that you have not told the app.
-/// They stay with the account whatever hive or gear it uses later. Balloon Blessing at the time is taken out of the capacity, using the honey at hive it gives with it.
-pub fn read_gap(db: &Db, h: &Hive, prof: &Profile, params: &Params) -> [Option<f64>; 3] {
-    let Ok(c) = compile(db, h, prof, params) else { return [None; 3] }; let get = |id: &str| prof.game_stats.iter().find(|x| x["id"] == id).and_then(|x| x["v"].as_f64()); let named = |n: &str| prof.game_stats.iter().find(|x| x["name"].as_str().map_or(false, |y| y.eq_ignore_ascii_case(n))).and_then(|x| x["v"].as_f64());
-    let r = |id: &str, s: S| get(id).map(|v| v / c.mods.m(s).max(1e-9)); let pollen = r("pollen", S::Pollen).filter(|x| (0.5..=8.0).contains(x)); let honey = r("honey_per_pollen", S::HoneyPerPollen).filter(|x| (0.5..=3.0).contains(x));
-    let bless = r("honey_at_hive", S::HoneyHive).map_or(0.0, |x| ((x - 1.0) / c.k.bl_honey).clamp(0.0, 100.0)); let cap = named("Base Capacity").zip(named("Capacity Multiplier")).map(|(a, b)| a * b / c.capacity_hub(bless).max(1.0)).filter(|x| (0.5..=6.0).contains(x)); [pollen, honey, cap]
+/// Stats shown as (1 + bonuses) x multipliers. Badge bonuses add up with the others.
+const SHOWN_MULT: [(&str, S); 15] = [("red_pollen", S::RedPollen), ("white_pollen", S::WhitePollen), ("blue_pollen", S::BluePollen), ("tool_pollen", S::Tool), ("gather_pollen", S::Gather), ("ability_pollen", S::Ability), ("bomb_pollen", S::Bomb), ("buzz_bomb_pollen", S::BuzzBomb), ("red_bomb_pollen", S::RedBomb), ("blue_bomb_pollen", S::BlueBomb), ("bubble_pollen", S::Bubble), ("flame_pollen", S::Flame), ("lob_pollen", S::Lob), ("honey_from_tokens", S::HoneyTokens), ("goo", S::Goo)];
+/// Stats shown as a plain sum of bonuses.
+const SHOWN_SUM: [(&str, S); 9] = [("crit_chance", S::CritChance), ("supercrit_chance", S::SuperChance), ("instant", S::Instant), ("instant_white", S::InstantWhite), ("instant_red", S::InstantRed), ("instant_blue", S::InstantBlue), ("instant_bomb", S::InstantBomb), ("instant_flame", S::InstantFlame), ("unique_instant", S::UniqueInstant)];
+pub fn read_account(db: &Db, h: &Hive, prof: &Profile, params: &Params) -> Reading {
+    let mut p = prof.clone(); p.read_extra.clear(); let mut out = Reading::default();
+    let get = |id: &str| prof.game_stats.iter().find(|x| x["id"] == id).and_then(|x| x["v"].as_f64()); let named = |n: &str| prof.game_stats.iter().find(|x| x["name"].as_str().map_or(false, |y| y.eq_ignore_ascii_case(n))).and_then(|x| x["v"].as_f64());
+    let made = |p: &Profile| compile(db, h, p, params).ok();
+    // Missing bonuses can only add. A nectar that alone pushes a stat above what the game showed was not running at that moment.
+    for n in ["motivating", "refreshing", "satisfying", "invigorating", "comforting"] { if p.nectar_hours.get(n).copied().unwrap_or(0.0) <= 0.0 { continue; } let mut q = p.clone(); q.nectar_hours.insert(n.into(), 0.0); let (Some(a), Some(b)) = (made(&p), made(&q)) else { return out };
+        let over = SHOWN_MULT.iter().map(|x| (x.0, a.mods.m(x.1), b.mods.m(x.1))).chain(SHOWN_SUM.iter().map(|x| (x.0, a.mods.a(x.1), b.mods.a(x.1)))).chain([("ability_rate", a.ability_rate, b.ability_rate), ("honey_at_hive", a.mods.m(S::HoneyHive), b.mods.m(S::HoneyHive)), ("convert_rate", a.mods.m(S::ConvertRate), b.mods.m(S::ConvertRate)), ("convert_at_hive", a.mods.m(S::ConvertHive), b.mods.m(S::ConvertHive))]).any(|(id, with, without)| with > without + 1e-9 && get(id).map_or(false, |v| with > v * 1.01 + 0.006));
+        if over { p = q; out.nectar_off.push(n.into()); } }
+    let Some(c) = made(&p) else { return out }; let k = &c.k; let r = |id: &str, s: S| get(id).map(|v| v / c.mods.m(s).max(1e-9));
+    if let Some(a) = r("convert_rate", S::ConvertRate).filter(|a| (0.3..=20.0).contains(a)) {
+        let total = prof.game_stats.iter().find(|x| x["name"].as_str().map_or(false, |n| n.eq_ignore_ascii_case("convert total")) || x["text"].as_str().map_or(false, |n| n.to_lowercase().starts_with("convert total"))).and_then(|x| x["text"].as_str()).and_then(|t| t.chars().filter(|c| c.is_ascii_digit()).collect::<String>().parse::<f64>().ok());
+        // a total far away from the rate was misread
+        let b = total.map(|t| t / c.convert_total.max(1.0)).filter(|b| (a / 3.0..=a * 3.0).contains(b) && (0.3..=20.0).contains(b)).unwrap_or(a); out.convert = Some((a.min(b), a.max(b))); }
+    out.pollen = r("pollen", S::Pollen).filter(|x| (0.5..=8.0).contains(x)); out.honey = r("honey_per_pollen", S::HoneyPerPollen).filter(|x| (0.5..=3.0).contains(x));
+    // Balloon Blessing at the time is taken out of the capacity, using the honey at hive it gives with it
+    let bless = r("honey_at_hive", S::HoneyHive).map_or(0.0, |x| ((x - 1.0) / k.bl_honey).clamp(0.0, 100.0)); out.capacity = named("Base Capacity").zip(named("Capacity Multiplier")).map(|(a, b)| a * b / c.capacity_hub(bless).max(1.0)).filter(|x| (0.5..=6.0).contains(x));
+    out.fits = SHOWN_MULT.iter().filter(|x| get(x.0).map_or(false, |v| c.mods.m(x.1) > v * 1.02 + 0.006)).count() < 3;
+    let mut push = |stat: &str, op: &str, v: f64| out.extra.push(ExtraMod { text: "Shown by the game".into(), stat: stat.into(), op: op.into(), v, known: true });
+    for (id, s) in SHOWN_MULT { if let Some(v) = get(id) { let i = s as usize; let e = v / c.mods.mult[i].max(1e-9) - 1.0 - c.mods.pct[i];
+        // exactly the hive bonus of a gifted bee: that bee was in the hive then, so it is no badge
+        if db.bees.iter().any(|b| b.gifted_bonus.iter().any(|o| o.stat == id && o.op == "mult" && (v / c.mods.m(s) - o.v).abs() < 0.008) && !c.bees.iter().any(|x| x.gifted && db.bees[x.species].id == b.id)) { continue; }
+        if e > 0.012 && v < 4.0 * c.mods.m(s) { push(id, "pct", e); } } }
+    for (id, s) in SHOWN_SUM { if let Some(v) = get(id) { let e = v - c.mods.a(s); if e > 0.006 && v < 1.0 { push(id, "pct", e); } } }
+    if let Some(v) = get("ability_rate") { let e = v - c.ability_rate; if e > 0.006 && e < 1.0 { push("ability_rate", "pct", e); } }
+    if let Some(v) = get("crit_power") { let e = v - (1.0 + k.crit_base + c.mods.a(S::CritPower) + c.mods.mult[S::CritPower as usize] - 1.0); if e > 0.012 && e < 10.0 { push("crit_power", "pct", e); } }
+    // Field capacity: what all three colours share is a bonus of the account. Blue on top of that is Bubble Bloat, which also speeds up converting at the hive.
+    let caps = [r("red_field_capacity", S::RedFieldCap), r("white_field_capacity", S::WhiteFieldCap), r("blue_field_capacity", S::BlueFieldCap)];
+    if let [Some(red), Some(white), Some(blue)] = caps { let all = red.min(white).min(blue).clamp(1.0, 3.0); if all > 1.012 { push("field_capacity", "mult", all); }
+        let bloat = if c.passives.pop_star { (blue / all).clamp(1.0, k.bt_max) } else { 1.0 }; if let Some(x) = r("convert_at_hive", S::ConvertHive) { let x = x / if k.bt_conv >= 0.5 { bloat } else { 1.0 }; if x > 1.02 && x < 6.0 { push("convert_at_hive", "mult", x); } } }
+    out
 }
 pub fn compile(db: &Db, h: &Hive, prof: &Profile, params: &Params) -> Result<Compiled, String> { compile_without(db, h, prof, params, &[]) }
 /// Same, with some combos switched off (for ablation).
@@ -110,7 +147,7 @@ pub fn compile_without(db: &Db, h: &Hive, prof: &Profile, params: &Params, off: 
     // these passives always come with capacity; accounts saved before 1.5.0 do not list it
     for (id, name, s) in [("scorching_star", "Scorching Star:", S::RedFieldCap), ("gummy_star", "Gummy Star:", S::WhiteFieldCap), ("guiding_star", "Guiding Star:", S::Capacity)] { if prof.passives.iter().any(|p| p == id) && !prof.amulet_mods.iter().any(|x| x.text.starts_with(name)) { m.add(s, "mult", 1.25); } }
     let t = tool.ok_or("the chosen tool has no collection data")?;
-    for x in prof.amulet_mods.iter().chain(prof.extra_mods.iter()) { add(&mut m, &x.stat, &x.op, x.v, &field.id, &mut notes); }
+    for x in prof.amulet_mods.iter().chain(prof.extra_mods.iter()).chain(prof.read_extra.iter().filter(|x| prof.read_steady || x.op != "mult")) { add(&mut m, &x.stat, &x.op, x.v, &field.id, &mut notes); }
     let on: Vec<&crate::db::Buff> = { let mut v: Vec<&crate::db::Buff> = vec![]; for id in &prof.buffs { let b = db.buffs.iter().find(|b| b.id == *id).ok_or(format!("unknown buff {id}"))?; if !v.iter().any(|x| x.id == b.id) { v.push(b); } } v };
     for b in &on { if let Some(o) = on.iter().find(|o| o.replaces.contains(&b.id)) { notes.push(format!("{} replaces {}, so only {} counts.", o.name, b.name, o.name)); continue; } for op in &b.mods { apply(&mut m, op, &field.id, &mut notes); } }
     m.add(S::ConvertRate, "pct", prof.science_enhancement * k.science); m.add(S::BeeEnergy, "pct", prof.polar_power * k.polar); m.add(S::HoneyPerPollen, "mult", 1.0 + 0.01 * prof.wealth_clock.min(5.0)); m.add(S::ConvertRate, "mult", k.scale_conv); m.add(S::Capacity, "mult", k.scale_cap); m.add(S::HoneyPerPollen, "mult", k.scale_honey);

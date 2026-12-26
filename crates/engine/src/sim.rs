@@ -429,7 +429,7 @@ impl<'a> Sim<'a> {
         let c = self.c; let k = &c.k; self.add(Bf::Combo, None); self.cur(); let l = 1.0 + k.bomb_lvl * level as f64; let plus = matches!(a, A::BlueBombPlus | A::RedBombPlus | A::BuzzBombPlus); let area = if lobbed { self.m(S::LobSize) } else { 1.0 }; let n = (if plus { k.bomb_large } else { k.bomb_small } * area).round() as usize;
         let (per, src, st, ic) = match a { A::BlueBomb | A::BlueBombPlus => ([0.0, if self.stacks(Bf::Sync) > 0.0 { k.cbomb } else { 0.0 }, k.cbomb], Src::BlueBomb, S::BlueBomb, self.a(S::InstantBlueBomb)), A::RedBomb | A::RedBombPlus => ([k.cbomb, 0.0, 0.0], Src::RedBomb, S::RedBomb, 0.0), _ => ([k.buzz; 3], Src::Buzz, S::BuzzBomb, self.a(S::InstantBuzz)) };
         let m = l * power * self.m(st) * self.m(S::Bomb) * self.m(S::BombPower) * self.m(S::Ability) * (1.0 + k.combo_per * self.stacks(Bf::Combo)) * if lobbed { self.m(S::Lob) } else { 1.0 };
-        let p = self.take(x, y, n, per, 1.0); self.gain(x, y, p, m, src, slot, 0.0, ic + self.a(S::InstantBomb) + if lobbed { self.a(S::InstantLob) } else { 0.0 }, 0.0);
+        let p = self.take(x, y, n, per, 1.0); self.gain(x, y, p, m, src, slot, self.a(S::InstantBomb) + if src == Src::BlueBomb { ic } else { 0.0 }, self.a(S::UniqueBomb) + if src == Src::BlueBomb { 0.0 } else { ic } + if lobbed { self.a(S::InstantLob) } else { 0.0 }, 0.0);
         if power >= 1.0 { if c.bomb_copy && !lobbed { let d = self.r.disc(10.0); self.bomb(a, level, slot, x + d.0, y + d.1, true, k.bomb_copy); } if !lobbed { self.fire(On::AnyBomb, level, false, slot, x, y); } }
     }
     /// What an ability does when its token is collected (or its lob is caught).
