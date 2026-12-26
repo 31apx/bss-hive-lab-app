@@ -41,7 +41,7 @@ Run the tests with `cargo test --release`. The optimizer tests take a few minute
 ## Known limits
 
 - Blue hives are modelled best. Red and white hives rest on more guesses.
-- A field boost that is used once an hour reads about 13 to 21% too low in a 1-hour test. Use 4 hours or more for boosts.
+- With a field boost that comes and goes, a 1-hour test can be up to about 7% off. Use 4 hours or more to compare close hives.
 - Mutations and beequips cannot be read from a screenshot.
 - The full list is in [What is not verified](docs/UNVERIFIED.md).
 

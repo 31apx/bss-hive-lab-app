@@ -88,7 +88,8 @@ struct Sim<'a> {
     seen: std::collections::VecDeque<f64>, bloat: f64, bless: f64, bless_end: f64, bag: f64, hive: f64, honey: [f64; 3], swings: u32, mark_time: f64, star_mult: f64, owed: f64, /** the hive balloon this conversion has counted so far, and the time it may still take */ conv_b: f64, conv_left: f64, cyc_start: f64, tornado_end: f64, conv: (f64, f64), stars: Vec<(f64, f64, f64)>,
     // measuring
     from: f64, until: f64, /// Running in: still going, checks done, when the last one was, bloat seconds earned since then, best blessing earned, and a run-in that takes too long.
-    settle: bool, checks: u32, check_t: f64, bloat_got: f64, bless_got: f64, late: f64, /// Length of a field boost cycle if it comes and goes, and the honey at the start of measuring.
+    settle: bool, checks: u32, check_t: f64, bloat_got: f64, bless_got: f64, late: f64, /// How far into the boost cycle the run starts. Random, or every run would meet the boost at the same point of its hive trips.
+    shift: f64, /// Length of a field boost cycle if it comes and goes, and the honey at the start of measuring.
     period: f64, base: Option<[f64; 3]>, res: SimResult, acc: [f64; 32], secs: f64, fsecs: f64, spawned: [f64; 56], caught: [f64; 56], combo_ev: Vec<f64>, crits: (f64, f64), over: f64, defl: (f64, f64), frames_left: f64, next_frame: f64, opts: SimOpts, star_ct: (f64, f64), l: Ledger,
 }
 const T_STUD: f64 = 4.0;
@@ -111,14 +112,15 @@ impl<'a> Sim<'a> {
             ps: 0.0, pt: 0.0, pv: c.speed, tok: Slab::new(), bub: Slab::new(), frog: Slab::new(), bal: Slab::new(), marks: vec![], st: [0.0; BUFFS], ex: [0.0; BUFFS], bears: [0.0; 6], now: Now::default(), dirty: true, aura: 0.0, mark_n: 0.0, hmark_n: 0.0, m2: c.mods.clone(),
             pop_end: 0.0, pop_n: 0.0, pop_cd: 0.0, star_cd: 0.0, drain_cd: 0.0, storm_cd: 0.0, bomb_cd: 0.0, party_cd: 0.0, haze_cd: 0.0, haze_end: 0.0, cb: 0.0, cs: 0.0, cd: 0.0, cp: 0.0, cbo: 0.0, insp_ct: 0, sc_end: 0.0, sc_n: 0.0, sc_cd: 0.0, sc_ct: 0.0, heat: 0.0, fires: vec![], dark_n: 0.0, shots: Default::default(), pmark_n: 0.0, xf_ct: 0.0, xf_cd: 0.0, ig_ct: 0.0, coin_ct: 0.0, coin_cd: 0.0, gm_ct: 0.0, goo: vec![], goo_n: 0.0, goo_s: 0.0, gb_n: 0.0, gb_end: 0.0, gb_ball: (0.0, 0.0, 0.0, 0.0, 0.0), gc_n: 0.0, gc_end: 0.0, gs_end: 0.0, gs_cd: 0.0, gs_t: 0.0, gs_got: 0.0, gs_ct: 0.0, gd_next: 0.0, saw_p: k.saw + k.saw_att * c.bees.iter().map(|b| b.attack).sum::<f64>() * 1.5 / 100.0,
             glitch_end: 0.0, smile_next: f64::INFINITY, dup: (1.0, 0.0, 0.0), seen: Default::default(), bloat: if settle { 0.4 * k.bt_full } else { start.bloat_seconds }, bless: if settle { 0.0 } else { start.blessing }, bless_end: k.bl_dur, bag: 0.0, hive: 0.0, honey: [0.0; 3], swings: 0, mark_time: 0.0, star_mult: 1.0 + k.st_gift * c.gifted_types as f64, owed: 0.0, conv_b: 0.0, conv_left: 0.0, cyc_start: 0.0, tornado_end: 0.0, conv: (0.0, 0.0), stars: vec![],
-            from: if settle { f64::INFINITY } else { 0.0 }, until: f64::INFINITY, settle, checks: 0, check_t: -1.0, bloat_got: 0.0, bless_got: 0.0, late: (o.warmup_min * 60.0).max(1800.0) * 2.5, period, base: None, res: SimResult { pollen_by_source: vec![0.0; SRC.len()], pollen_by_slot: vec![0.0; 50], balloon_by_slot: vec![0.0; 50], ..Default::default() }, acc: [0.0; 32], secs: 0.0, fsecs: 0.0, spawned: [0.0; 56], caught: [0.0; 56], combo_ev: vec![0.0; c.active.len().max(1) + 300], crits: (0.0, 0.0), over: 0.0, defl: (0.0, 0.0), frames_left: o.frames_s, next_frame: 0.0, opts: o.clone(), star_ct: (0.0, 0.0), l: Ledger::default() }
+            from: if settle { f64::INFINITY } else { 0.0 }, until: f64::INFINITY, settle, checks: 0, check_t: -1.0, bloat_got: 0.0, bless_got: 0.0, late: (o.warmup_min * 60.0).max(1800.0) * 2.5, shift: 0.0, period, base: None, res: SimResult { pollen_by_source: vec![0.0; SRC.len()], pollen_by_slot: vec![0.0; 50], balloon_by_slot: vec![0.0; 50], ..Default::default() }, acc: [0.0; 32], secs: 0.0, fsecs: 0.0, spawned: [0.0; 56], caught: [0.0; 56], combo_ev: vec![0.0; c.active.len().max(1) + 300], crits: (0.0, 0.0), over: 0.0, defl: (0.0, 0.0), frames_left: o.frames_s, next_frame: 0.0, opts: o.clone(), star_ct: (0.0, 0.0), l: Ledger::default() }
     }
     #[inline] fn at(&mut self, t: f64, e: Ev) { self.n += 1; self.q.push(Q { t, n: self.n, e }); }
     #[inline] fn on(&self) -> bool { self.t >= self.from }
     fn note(&mut self, kind: &'static str, text: impl FnOnce() -> String) { if self.opts.trace && self.res.notes.len() < 4000 { self.res.notes.push(Note { t: self.t, kind, text: text() }); } }
     fn go(&mut self) {
-        self.at(0.0, Ev::Phase(0, 0)); self.at(1.0, Ev::Sec); if !self.settle { self.begin(); }
+        self.at(0.0, Ev::Phase(0, 0)); self.at(1.0, Ev::Sec); if !self.settle { self.begin(); } else if self.period > 0.0 { self.shift = self.r.f() * self.period; }
         while let Some(q) = self.q.pop() { if q.t > self.until { self.t = self.until; break; } self.t = q.t; self.res.events += 1; if self.trip_done(q.e) { break; } self.step(q.e); }
+        if self.period > 0.0 { let v = self.stock(); self.honey[0] += v; } // begin() took off what was in the bag and balloon then, so what is in them now counts
         let m = self.base.unwrap_or([0.0; 3]); self.hours = ((self.t - self.from) / 3600.0).max(1e-9); for i in 0..3 { self.honey[i] = (self.honey[i] - m[i]) / self.hours; }
     }
     /// Starts measuring. A hive trip is the natural unit, because honey is booked at the hive. With a field boost that comes and goes, whole boost cycles are measured instead.
@@ -182,7 +184,7 @@ impl<'a> Sim<'a> {
         let ins = self.stacks(Bf::Inspire); let inspire = if ins > 0.0 { k.insp_first + (ins - 1.0) * (k.insp_mult - k.insp_first) / (k.insp_max - 1.0) } else { 1.0 };
         let mut g = k.scale * m.m(S::Pollen) * m.m(S::FieldPollen) * inspire * (1.0 + k.baby_per * self.stacks(Bf::Baby)) * (1.0 + k.aura * self.aura.min(k.aura_max)) * (1.0 + k.pmark * self.mark_n);
         for (i, b) in self.bears.iter().enumerate() { if *b > t { g *= if i == 4 { k.mother } else { 1.0 + k.bear_per } } }
-        let fb = &c.prof.field_boost; let fs = if fb.stacks > 0.0 && (t / 60.0) % fb.every_minutes.max(1.0) < fb.minutes { fb.stacks + if fb.stacks >= 4.0 { c.field_boost_extra } else { 0.0 } } else { 0.0 }; g *= 1.0 + fs;
+        let fb = &c.prof.field_boost; let fs = if self.boosted(t) { fb.stacks + if fb.stacks >= 4.0 { c.field_boost_extra } else { 0.0 } } else { 0.0 }; g *= 1.0 + fs;
         let pop = self.pop_end > t; let ps = if pop { (k.ps_base + k.ps_per * self.pop_n).min(k.ps_max) } else { 1.0 };
         let sync = self.stacks(Bf::Sync); let hot = if self.heat > 0.0 { k.heat_base + (k.heat_top - k.heat_base) * (self.heat / k.heat_full).min(1.0) } else { 1.0 }; let sc = if self.sc_end > t { k.sc_base + (k.sc_top - k.sc_base) * (self.sc_n / k.sc_full).min(1.0) } else { 1.0 };
         self.now = Now { col: [g * m.m(S::RedPollen) * (1.0 + (k.red_per + c.boost_plus[1]) * self.stacks(Bf::Red)) * hot * sc, g * m.m(S::WhitePollen) * (1.0 + (k.white_per + c.boost_plus[2]) * self.stacks(Bf::White)) * self.gummy_white(), g * m.m(S::BluePollen) * (1.0 + (k.blue_per + c.boost_plus[0]) * self.stacks(Bf::Blue)) * ps * (1.0 + 0.1 * sync)],
@@ -302,7 +304,7 @@ impl<'a> Sim<'a> {
         match self.reach(x, y, self.c.k.bub_touch, life) { Some(t) => self.at(t, Ev::Bubble(i, g)), None => self.at(self.t + life, Ev::BubbleEnd(i, g)) }
     }
     fn pop(&mut self, b: Bub, shuriken: bool) {
-        let c = self.c; let k = &c.k; self.cur(); let fb = &c.prof.field_boost; let fs = if fb.stacks > 0.0 && (self.t / 60.0) % fb.every_minutes.max(1.0) < fb.minutes { fb.stacks } else { 0.0 };
+        let c = self.c; let k = &c.k; self.cur(); let fb = &c.prof.field_boost; let fs = if self.boosted(self.t) { fb.stacks } else { 0.0 };
         let mut m = (1.0 + k.bub_gift * c.gifted_blue as f64) * (1.0 + k.bub_lvl * b.level as f64) * self.m(S::Bubble); if b.gold { m *= self.m(S::GoldBubble) * (1.0 + k.bub_gold * fs); }
         let p = self.take(b.x, b.y, k.bub_n as usize, [k.bub_r, k.bub_w, k.bub_b], 1.0); self.gain(b.x, b.y, p, m, Src::Bubble, b.slot, if b.gold { 1.0 } else { 0.0 }, 0.0, 0.0); self.refill(b.x, b.y, k.bub_n as usize, k.bub_regrow);
         if self.pop_end > self.t { self.pop_n += if b.gold { 1.5 } else { 1.0 }; self.add_bloat(if b.gold { k.bt_gold } else { k.bt_pop }); self.dirty = true; }
@@ -353,7 +355,8 @@ impl<'a> Sim<'a> {
         if there { let fs = self.field_stacks().min(4.0); let a = ((0.5 * c.convert_total + 10.0 * me_convert * c.mods.m(S::ConvertRate)) * (1.0 + 9.0 * h) * (1.0 + 0.5 * fs)).min(self.bag); self.heat = 0.0; self.dirty = true; self.drain_bag(a * 0.5); self.bag -= a * 0.5; self.l.from_bag_early += a * 0.5; self.token_honey(a * 0.5); if s.hit != [true; 3] { self.grab_all(); } }
     }
     fn stay(&mut self) -> bool { self.c.prof.mac.by_hand() && self.r.chance(self.c.k.h_marks) }
-    fn field_stacks(&self) -> f64 { let fb = &self.c.prof.field_boost; if fb.stacks > 0.0 && (self.t / 60.0) % fb.every_minutes.max(1.0) < fb.minutes { fb.stacks } else { 0.0 } }
+    fn boosted(&self, t: f64) -> bool { let fb = &self.c.prof.field_boost; fb.stacks > 0.0 && ((t + self.shift) / 60.0) % fb.every_minutes.max(1.0) < fb.minutes }
+    fn field_stacks(&self) -> f64 { let fb = &self.c.prof.field_boost; if self.boosted(self.t) { fb.stacks } else { 0.0 } }
     // ---------- collecting tokens ----------
     fn collect(&mut self, t: Token) { if self.on() { self.caught[t.kind as usize] += 1.0; } self.count(t.kind); let was = self.dup; self.dup = if t.dupe { self.dupe_power() } else { (1.0, 0.0, 0.0) }; self.activate(t.kind, t.level, t.gifted, t.slot, t.x, t.y, false); self.dup = was; if !t.dupe { self.dupe(t); } }
     /// How strongly the field is corrupted right now, if it is.
@@ -484,7 +487,7 @@ impl<'a> Sim<'a> {
     // ---------- once a second ----------
     fn second(&mut self) {
         let c = self.c; let k = &c.k; let t = self.t; if self.bloat > 0.0 { self.bloat -= 1.0; } if self.bless > 0.0 && t >= self.bless_end { self.bless = 0.0; } self.dirty = true; let n = self.cur();
-        if self.settle { if self.t - self.check_t.max(0.0) >= 1500.0 { self.check(); } if self.period > 0.0 && self.settled() && t % self.period < 1.0 { self.begin(); } }
+        if self.settle { if self.t - self.check_t.max(0.0) >= 1500.0 { self.check(); } if self.period > 0.0 && self.settled() && (t + self.shift) % self.period < 1.0 { self.begin(); } }
         if self.ph == Ph::Field && self.period <= 0.0 && t - self.cyc_start >= 1800.0 && (self.settle && t >= self.late || !self.settle && t >= self.from + self.opts.hours * 3600.0 + 1800.0) { let e = self.epoch; self.at(t, Ev::Phase(1, e)); }
         if self.ph != Ph::Convert && self.hive > 0.0 { let left = deflate(self.hive, n.cap, k.defl_k, k.defl_p, 1.0); self.l.deflated += self.hive - left; if self.on() { self.defl.0 += self.hive - left; } self.hive = left; }
         let (w, h) = (c.fw as f64 * T_STUD, c.fh as f64 * T_STUD); for s in self.bal.v.iter_mut() { if let Some(b) = &mut s.1 { b.x += b.vx; b.y += b.vy; if b.x < 4.0 || b.x > w - 4.0 { b.vx = -b.vx; b.x = b.x.clamp(4.0, w - 4.0); } if b.y < 4.0 || b.y > h - 4.0 { b.vy = -b.vy; b.y = b.y.clamp(4.0, h - 4.0); } } }

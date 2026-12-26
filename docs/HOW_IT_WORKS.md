@@ -17,7 +17,7 @@ Nothing is a fixed "average multiplier". Inspire, Melody, Focus, Bubble Bloat an
 ## What is measured
 
 - **A settled session.** Bubble Bloat needs hours to fill up or run out, and it changes honey a lot. Before anything is measured, a run watches how much bloat the hive earns per second, and goes straight to the level it can hold. The blessing is the best one the hive earned itself. So one hour of measuring gives the same honey as a very long session: the difference was at most about 1% in five test hives. Up to version 1.6 the starting bloat still counted, and a red macro hive looked three times too strong.
-- **Whole hive trips.** Most honey is booked at the hive, so a run is measured from the start of one trip to the end of another. A field boost that comes and goes is measured over whole boost cycles.
+- **Whole hive trips.** Most honey is booked at the hive, so a run is measured from the start of one trip to the end of another. A field boost that comes and goes is measured over whole boost cycles. Each run starts at a random point of the cycle, and the pollen in the bag and the balloon counts at both ends. One hour is then within about 7% of a very long session.
 - **A prepared run** (My account, Stacks and nectar) does the opposite: it measures the first hours with the blessing and bloat you have now.
 
 ## Many runs
