@@ -6,18 +6,18 @@ Enter your bees, gear, amulets, buffs and field. The app simulates your hive,
 tries thousands of other hives of your color, and shows step by step what to
 change. For every combo it says whether it is worth it for you, and why.
 
-LET THE APP READ YOUR ACCOUNT (MAC ONLY)
+LET THE APP READ YOUR ACCOUNT
 Press "Read my account" in the setup or under My account. The app opens Bee
-Swarm, puts it in full screen, points at the icons of your buffs, gear and
+Swarm, makes its window large, points at the icons of your buffs, gear and
 amulets, looks through the system menu and your inventory, and takes one
 picture of your hive. Then the window goes back to its old size. Claim your
 hive, stand next to it, and leave the mouse alone for about a minute. Moving
 the mouse or pressing Esc stops it at once. You see everything it read before
 it is saved. It can press only the egg and gear buttons at the top left, and R
 for View Hive. It never uses, buys, feeds, equips or trades anything, and it
-never types. The first time, macOS asks you to allow Screen Recording and
-Accessibility. From version 1.3.3 on, that stays allowed after an update. The
-game does not show your tool or sprinkler there, so choose those yourself, and
+never types. On a Mac, macOS asks you the first time to allow Screen Recording
+and Accessibility. From version 1.3.3 on, that stays allowed after an update.
+Windows uses its own built-in text recognition and asks nothing. The game does not show your tool or sprinkler there, so choose those yourself, and
 check what it read. Roblox does not allow every kind of automation, so using it
 is your own decision. You can skip it and fill things in by hand.
 

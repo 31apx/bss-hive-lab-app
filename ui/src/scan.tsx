@@ -20,6 +20,11 @@ async function read(p: Pic, corners?: P[], top = 0): Promise<J> {
   const v = await r.json(); if (!r.ok) throw new Error(v.error || 'The scan failed'); return v;
 }
 export const blob64 = (s: string) => { const b = atob(s); const a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return new Blob([a], { type: 'image/png' }); };
+/** The picture on the clipboard. */
+export async function clipboard(): Promise<Blob> {
+  if (native()) { const r = await native().postMessage('paste'); if (!r?.png) throw new Error('There is no picture on the clipboard. Copy one first.'); return blob64(r.png); }
+  try { for (const i of await navigator.clipboard.read()) { const t = i.types.find(x => x.startsWith('image/')); if (t) return await i.getType(t); } } catch { throw new Error(`Press ${mac ? '⌘V' : 'Ctrl+V'} to paste.`); } throw new Error('There is no picture on the clipboard. Copy one first.');
+}
 /** Takes one picture of the window or screen the person picks. Stops watching right after. */
 async function snap(): Promise<Blob | null> {
   if (native()) { const r = await native().postMessage('capture'); if (r?.error) throw new Error(r.error); return r?.png ? blob64(r.png) : null; }
@@ -34,10 +39,7 @@ export function ScanHive({ l, use, close, first }: { l: Layout; use: (l: Layout)
   const show = useCallback((h: J) => { setSlots(h ? h.slots.map((s: J) => ({ slot: s.slot, bee: s.bee, gifted: s.gifted, level: s.level, mutation: null, beequip: null })) : []); setDone([]); setSel(null); setShift(0); setGrid(h ? { c: h.corners, top: h.top } : null); }, []);
   const take = useCallback(async (f: () => Promise<Blob | null>) => { setBusy(true); setErr(''); try { const b = await f(); if (b) { const p = await open(b); const r = await read(p); setPic(o => { if (o) URL.revokeObjectURL(o.url); return p; }); setRes(r); setK(0); show(r.hives[0]); setWhole(false); } } catch (e: J) { setErr(e.message); } setBusy(false); }, [show]);
   useEffect(() => { if (first) take(async () => first); }, [first]);
-  const paste = useCallback(() => take(async () => {
-    if (native()) { const r = await native().postMessage('paste'); if (!r?.png) throw new Error('There is no picture on the clipboard. Copy one first.'); return blob64(r.png); }
-    try { for (const i of await navigator.clipboard.read()) { const t = i.types.find(x => x.startsWith('image/')); if (t) return await i.getType(t); } } catch { throw new Error(`Press ${mac ? '⌘V' : 'Ctrl+V'} to paste.`); } throw new Error('There is no picture on the clipboard. Copy one first.');
-  }), [take]);
+  const paste = useCallback(() => take(clipboard), [take]);
   useEffect(() => {
     const typing = (e: Event) => /^(INPUT|TEXTAREA|SELECT)$/.test((e.target as HTMLElement)?.tagName || '') && (e.target as HTMLInputElement).type !== 'file';
     const onPaste = (e: ClipboardEvent) => { const f = [...(e.clipboardData?.files || [])].find(x => x.type.startsWith('image/')); if (f) { e.preventDefault(); take(async () => f); } };

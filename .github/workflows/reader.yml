@@ -1,0 +1,50 @@
+# Lets the Windows app read a drawn stand-in for the game on a real Windows machine: real window, mouse, wheel, key and text recognition. Each case has the desktop of its own machine.
+name: reader
+on:
+  push: { branches: [main, windows-reader], paths: ["crates/server/src/game/**", "crates/server/src/reader.rs", "data/reader.json", "tests/live/reader.mjs", "tests/live/game.cs", ".github/workflows/reader.yml"] }
+  workflow_dispatch: { inputs: { tag: { description: "Release whose finished Windows download is tested, for example v1.9.0. Empty: this source", required: false } } }
+permissions: { contents: read }
+concurrency: { group: "reader-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  build:
+    if: ${{ !inputs.tag }}
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults: { run: { shell: pwsh } }
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - uses: actions/cache@v4
+        with: { path: "target\n~/.cargo/registry", key: "reader-${{ hashFiles('Cargo.lock') }}-${{ github.sha }}", restore-keys: "reader-" }
+      - run: cargo build --release -p hive-lab --features packaged
+      - run: cd ui; npm ci; npm run build
+      - run: |
+          New-Item -ItemType Directory app/ui | Out-Null; Copy-Item target/release/hive-lab.exe 'app/BSS Hive Lab.exe'; Copy-Item -Recurse ui/dist app/ui/dist; Copy-Item -Recurse data app/data; Remove-Item -Recurse -ErrorAction SilentlyContinue app/data/raw, app/data/profiles, app/data/results, app/data/calibration.json, app/data/observed.json; Get-ChildItem app/data/layouts | Where-Object Name -ne 'rexta-budget.json' | Remove-Item # like the finished app: nobody's hive is in it
+      - uses: actions/upload-artifact@v5
+        with: { name: app, path: app, retention-days: 3 }
+  read:
+    needs: build
+    if: ${{ !cancelled() && (needs.build.result == 'success' || inputs.tag) }}
+    strategy: { fail-fast: false, matrix: { case: [bar, hotbar, large, still, nudge, page] } }
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults: { run: { shell: pwsh } }
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - uses: actions/download-artifact@v5
+        if: ${{ !inputs.tag }}
+        with: { name: app, path: app }
+      - if: ${{ inputs.tag }}
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.tag }}" }
+        run: gh release download $env:TAG --pattern '*-Windows.zip' --dir zip; if ($LASTEXITCODE) { throw 'no release' }; Expand-Archive (Get-Item zip/*.zip) out; Rename-Item 'out/BSS Hive Lab' app; Move-Item out/app app
+      - run: npm ci
+        working-directory: tests/live
+      - run: node tests/live/reader.mjs app shots ${{ matrix.case }}
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with: { name: "pictures-${{ matrix.case }}", path: shots }

@@ -2,6 +2,7 @@
 #![cfg_attr(all(windows, feature = "packaged"), windows_subsystem = "windows")]
 mod api;
 mod experiment;
+#[cfg(any(windows, test))] mod game;
 mod reader;
 mod update;
 use std::path::PathBuf;

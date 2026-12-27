@@ -52,7 +52,7 @@ The tags "Creators pick it for blue" come from player guides (BSS Tools and BSSM
 
 The same settings and seed always give the same answer, also after stopping and continuing.
 
-## Reading your account from the game (Mac)
+## Reading your account from the game
 
 `packaging/mac/game.swift` takes pictures of the Roblox window with macOS's own screenshot tool, reads the text with Apple's text recognition on this computer, points at icons and scrolls. Before that it asks macOS to put Roblox in full screen (the `AXFullScreen` setting of the window, no key or click), and afterwards back into its window. A stopped reading leaves the window as it is. It has no way to read or change the game's memory, files or network traffic. What it may press is fixed in that file: the egg button (inventory) and the gear button (system menu) at the top left, and R while the game shows "View Hive". It stops when the mouse is moved, Esc is pressed, or another window comes to the front.
 `crates/server/src/reader.rs` turns the texts into settings, and `ui/src/game.tsx` shows them for checking. Positions on the screen are in `data/reader.json`.
@@ -61,13 +61,15 @@ Run once on the real game (Dec 25, 2026, in an 800 by 923 window, hive not claim
 
 The game shows worn gear and amulets either in the top bar or in rows of four right of the hotbar, so the reader points at both places. The menus never name the tool, the bag or the sprinkler. The bag is worked out from "Base Capacity" minus the capacity of all worn gear and is marked for checking. Tool and sprinkler have to be chosen by hand.
 
+On Windows, `crates/server/src/game` follows the same rules: `mod.rs` decides what is looked at and pressed, `win.rs` does it. It maximizes the Roblox window instead of using full screen, takes pictures of the screen, and reads them with the text recognition built into Windows. The game may or may not follow the display scale of Windows, so the reader works that out from the height of the honey counter. It is tested on a drawn game in a real window on Windows (`tests/live/reader.mjs`), not on the real game. A few lonely numbers, such as a single "5%", can stay unread; the page names them. Numbers whose readings disagree are shown but not ticked.
+
 ## Where the code is
 
 | Part | Folder |
 |---|---|
 | Game data | `data/` |
 | Simulator, Monte Carlo, optimizer, planner | `crates/engine` |
-| Reading the account from the game | `packaging/mac/game.swift`, `crates/server/src/reader.rs` |
+| Reading the account from the game | `packaging/mac/game.swift`, `crates/server/src/game`, `crates/server/src/reader.rs` |
 | Local server and the command line | `crates/server` |
 | Reading a hive from a picture | `crates/scan`, `data/scan`, training in `tools/scan` |
 | App pages and charts | `ui/src` |

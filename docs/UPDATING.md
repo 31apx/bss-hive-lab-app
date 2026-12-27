@@ -17,7 +17,7 @@ Then run `python3 tools/build_docs.py`, which rewrites `MECHANICS.md` and `UNVER
 
 ## When the game moves its menus
 
-`data/reader.json` says where the buff icons and menu buttons are, in points from the top left of the game. `packaging/mac/game.swift` accepts only positions inside the row of menu buttons. Then run `packaging/mac/test/run.sh`, which tests on a drawn game.
+`data/reader.json` says where the buff icons and menu buttons are, in points from the top left of the game. `packaging/mac/game.swift` and `crates/server/src/game/mod.rs` (Windows) accept only positions inside the row of menu buttons. Then run `packaging/mac/test/run.sh`, which tests on a drawn game. `.github/workflows/reader.yml` does the same on Windows.
 
 ## Make your own downloads
 
