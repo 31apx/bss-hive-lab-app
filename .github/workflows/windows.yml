@@ -3,9 +3,9 @@
 name: windows
 on:
   push: { branches: [main], paths-ignore: ["docs/**", "**.md"] }
-  workflow_dispatch: { inputs: { tag: { description: "Release to test, for example v1.7.0. Empty: the newest one and all source tests", required: false } } }
+  workflow_dispatch: { inputs: { tag: { description: "Release to test, for example v1.7.0. Empty: the newest one and all source tests", required: false }, part: { description: "Only this part: start, pages, update or online", required: false } } }
 permissions: { contents: read }
-concurrency: { group: "windows-${{ github.event_name }}", cancel-in-progress: true }
+concurrency: { group: "windows-${{ github.event_name }}-${{ inputs.part }}", cancel-in-progress: true }
 jobs:
   tests:
     if: github.event_name == 'push' || inputs.tag == ''
@@ -18,6 +18,7 @@ jobs:
       - run: cargo test --release ${{ matrix.part }}
   app: # started by hand once a release is there: gh workflow run windows.yml -f tag=v1.7.0
     if: github.event_name == 'workflow_dispatch'
+    strategy: { fail-fast: false, matrix: { part: "${{ fromJSON(inputs.part && format('[\"{0}\"]', inputs.part) || '[\"start\",\"pages\",\"update\",\"online\"]') }}" } }
     runs-on: windows-latest
     timeout-minutes: 60
     defaults: { run: { shell: pwsh } }
@@ -35,13 +36,15 @@ jobs:
           gh release download old-1.6.0 --pattern '*-Windows.zip' --dir old; if ($LASTEXITCODE) { throw "no old release" }
           Get-FileHash new/*, old/* | Format-List
       - name: Build this version's program with an old number, to test its own update button
+        if: matrix.part == 'update' || matrix.part == 'online'
         run: |
           (Get-Content Cargo.toml -Raw) -replace '(?m)^version = "[\d.]+"', 'version = "0.0.1"' | Set-Content Cargo.toml -NoNewline
           cargo build --release -p hive-lab --features packaged; if ($LASTEXITCODE) { throw "build failed" }
       - run: npm ci
         working-directory: tests/live
       - name: Use the app
-        run: node tests/live/windows.mjs (Get-Item new/*.zip) (Get-Item old/*.zip) (Get-Item target/release/hive-lab.exe) shots
+        run: |
+          node tests/live/windows.mjs (Get-Item new/*.zip) (Get-Item old/*.zip) ((Test-Path target/release/hive-lab.exe) ? (Get-Item target/release/hive-lab.exe) : '-') shots ${{ matrix.part }}
       - uses: actions/upload-artifact@v5
         if: always()
-        with: { name: pictures, path: shots }
+        with: { name: "pictures-${{ matrix.part }}", path: shots }

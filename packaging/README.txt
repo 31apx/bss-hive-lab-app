@@ -42,12 +42,13 @@ STARTING ON WINDOWS
 Needs 64-bit Windows 10 or 11. It opens in its own Edge or Chrome window.
 
 UPDATING
-Press Update at the bottom left. The app looks for a newer download in your
-Downloads folder, on your Desktop, and in a "BSS Hive Lab" folder there. It
-checks that the file is genuine, puts it in, and opens again. Your hives and
-settings stay. You can also choose the file yourself. It does not check the
-internet, so get the newer file from the same place as this one.
-Versions before 1.2.0 have no Update button. Replace those once by hand.
+Press Update at the bottom left. The app looks for a newer version on its
+download page on GitHub, in your Downloads folder, on your Desktop, and in a
+"BSS Hive Lab" folder there. It checks that the file is genuine, puts it in, and
+opens again. Your hives and settings stay. You can also choose the file
+yourself. This is the only time the app uses the internet.
+Versions before 1.10.0 do not look on the internet: download the new file once
+yourself, then press Update. Versions before 1.2.0 have no Update button.
 
 YOUR DATA
 Everything stays on your computer. The app has no account, no ads and no

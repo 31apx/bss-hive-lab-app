@@ -84,18 +84,18 @@ final class Reader {
     /// Points at every icon of the bar under the honey: buffs, nectar, worn gear and amulets. Each one opens a dark box with its name and bonuses.
     func buffs() throws {
         let y = at.buffY + top, all = CGRect(origin: .zero, size: h.size); let before = Set(try look(CGRect(x: 0, y: y, width: h.size.width, height: 300)).map { norm($0.t) }); var empty = 0, x = at.first
-        while x < h.size.width - 10 && empty < 3 { h.move(CGPoint(x: x, y: y)); try rest(0.28); guard let i = h.shot(all) else { throw Halt(why: "I could not see the Roblox window any more.") }
+        while x < h.size.width - 10 && empty < 5 { h.move(CGPoint(x: x, y: y)); try rest(0.28); guard let i = h.shot(all) else { throw Halt(why: "I could not see the Roblox window any more.") }
             var l: [Line] = []; for b in boxes(i, CGPoint(x: x, y: y)) { let k = Double(i.width) / h.size.width; guard let c = i.cropping(to: CGRect(x: b.minX * k, y: b.minY * k, width: b.width * k, height: b.height * k).integral) else { continue }; l = ocr(c, k, b.origin, words: words).filter { abs($0.x + $0.w / 2 - b.midX) < 12 } /* every line of the box is centered; stack numbers of the icons behind it shine through at the side */; if let a = l.first, a.t.filter(\.isLetter).count > 3, !before.contains(norm(a.t)) { break }; l = [] }
             if l.isEmpty { empty += 1 } else { empty = 0; let s = l.map(\.t); if (pages.last?["lines"] as? [[String: Any]])?.compactMap({ $0["t"] as? String }) != s { pages.append(["kind": "buff", "lines": l.map(\.json)]) } }; x += at.icon }
         try gear(); h.move(CGPoint(x: h.size.width * 0.45, y: h.size.height * 0.62)); try rest(0.2); if !pages.contains(where: { $0["kind"] as? String == "buff" }) { notes.append("No buff showed a text when I pointed at the top left.") }
     }
-    /// The game shows worn gear and amulets either in the top bar or right of the hotbar, and can change that while you play. There they stand in rows of four, filled from the bottom left. So both places are looked at.
+    /// The game shows worn gear and amulets either in the top bar or right of the hotbar, and can change that while you play. There they stand in rows of four, filled from the bottom left. So both places are looked at. Gamepasses stand first and may show nothing that can be read, so it goes on until two rows in a row stay empty, or one row after the first gear.
     func gear() throws {
         h.move(CGPoint(x: h.size.width * 0.45, y: h.size.height * 0.62)); try rest(0.3); let all = CGRect(origin: .zero, size: h.size); func title(_ p: [String: Any]) -> String { norm((p["lines"] as? [[String: Any]])?.first?["t"] as? String ?? "") }
         func area(_ p: CGPoint) -> CGRect { CGRect(x: p.x - 420, y: p.y - 380, width: 840, height: h.size.height - p.y + 380).intersection(all) }
-        let start = CGPoint(x: h.size.width / 2 + at.gearX, y: h.size.height - at.gearY), before = Set(try look(area(start)).map { norm($0.t) }); var empty = 0
-        for n in 0..<20 where empty < 2 { let p = CGPoint(x: start.x + Double(n % 4) * at.gearStep, y: start.y - Double(n / 4) * at.gearStep); guard p.x < h.size.width - 4 else { continue }; h.move(p); try rest(0.32)
-            var l = try text(near: p, area(p), before); if l.isEmpty { try rest(0.3); l = try text(near: p, area(p), before) }; if l.isEmpty { empty += 1; continue }; empty = 0
+        let start = CGPoint(x: h.size.width / 2 + at.gearX, y: h.size.height - at.gearY), before = Set(try look(area(start)).map { norm($0.t) }); var empty = 0, any = false
+        for n in 0..<24 where empty < (any ? 4 : 8) { let p = CGPoint(x: start.x + Double(n % 4) * at.gearStep, y: start.y - Double(n / 4) * at.gearStep); guard p.x < h.size.width - 4 else { continue }; h.move(p); try rest(0.32)
+            var l = try text(near: p, area(p), before); if l.isEmpty { try rest(0.3); l = try text(near: p, area(p), before) }; if l.isEmpty { empty += 1; continue }; empty = 0; any = true
             let t = norm(l[0].t); if !pages.contains(where: { $0["kind"] as? String == "buff" && title($0) == t }) { pages.append(["kind": "buff", "lines": l.map(\.json)]) } }
         let worn = ["amulet", "guard", "mask", "belt", "boots", "clogs", "hat", "helmet"]; if !pages.contains(where: { p in p["kind"] as? String == "buff" && worn.contains { title(p).contains($0) } }) { notes.append("I found no gear or amulets, neither in the top bar nor next to the hotbar.") }
     }

@@ -102,17 +102,17 @@ impl<'a, H: Hands> Reader<'a, H> {
     /// Points at every icon of the bar under the honey: buffs, nectar, worn gear and amulets. Each one opens a dark box with its name and bonuses.
     fn buffs(&mut self) -> R<()> {
         let y = self.at.buff_y; let (w, _) = self.h.size(); let before: HashSet<String> = self.look(Rect { x: 0.0, y, w, h: 300.0 })?.iter().map(|l| norm(&l.t)).collect(); let (mut empty, mut x) = (0, self.at.first); let mut last: Vec<String> = vec![];
-        while x < w - 10.0 && empty < 3 { self.h.point(x, y); self.rest(0.28)?; let i = self.shot(Rect { x: x - 440.0, y: y - 10.0, w: 880.0, h: 440.0 })?; let mut l = vec![];
+        while x < w - 10.0 && empty < 5 { self.h.point(x, y); self.rest(0.28)?; let i = self.shot(Rect { x: x - 440.0, y: y - 10.0, w: 880.0, h: 440.0 })?; let mut l = vec![];
             for b in boxes(&i, x, y) { let Some(c) = i.crop(b) else { continue }; l = self.lines(&c, b.x + b.w / 2.0); if l.first().map(|a| letters(&a.t) > 3 && !before.contains(&norm(&a.t))).unwrap_or(false) { break; } l.clear(); }
             if l.is_empty() { empty += 1; } else { empty = 0; let s: Vec<String> = l.iter().map(|a| a.t.clone()).collect(); if s != last { self.page("buff", &l); last = s; } } x += self.at.icon; }
         self.gear()?; self.aside(); self.rest(0.2)?; if !self.pages.iter().any(|p| p["kind"] == "buff") { self.notes.push("No buff showed a text when I pointed at the top left.".into()); } Ok(())
     }
-    /// The game shows worn gear and amulets either in the top bar or right of the hotbar, and can change that while you play. There they stand in rows of four, filled from the bottom left. So both places are looked at.
+    /// The game shows worn gear and amulets either in the top bar or right of the hotbar, and can change that while you play. There they stand in rows of four, filled from the bottom left. So both places are looked at. Gamepasses stand first and may show nothing that can be read, so it goes on until two rows in a row stay empty, or one row after the first gear.
     fn gear(&mut self) -> R<()> {
         self.aside(); self.rest(0.3)?; let (w, h) = self.h.size(); let title = |p: &Value| norm(p["lines"][0]["t"].as_str().unwrap_or("")); let area = |x: f64, y: f64| Rect { x: x - 420.0, y: y - 380.0, w: 840.0, h: h - y + 380.0 };
-        let (sx, sy) = (w / 2.0 + self.at.gear_x, h - self.at.gear_y); let before: HashSet<String> = self.look(area(sx, sy))?.iter().map(|l| norm(&l.t)).collect(); let mut empty = 0;
-        for n in 0..20 { if empty >= 2 { break; } let (x, y) = (sx + (n % 4) as f64 * self.at.gear_step, sy - (n / 4) as f64 * self.at.gear_step); if x >= w - 4.0 { continue; } self.h.point(x, y); self.rest(0.32)?;
-            let mut l = self.near(x, area(x, y), &before)?; if l.is_empty() { self.rest(0.3)?; l = self.near(x, area(x, y), &before)?; } if l.is_empty() { empty += 1; continue; } empty = 0;
+        let (sx, sy) = (w / 2.0 + self.at.gear_x, h - self.at.gear_y); let before: HashSet<String> = self.look(area(sx, sy))?.iter().map(|l| norm(&l.t)).collect(); let (mut empty, mut any) = (0, false);
+        for n in 0..24 { if empty >= if any { 4 } else { 8 } { break; } let (x, y) = (sx + (n % 4) as f64 * self.at.gear_step, sy - (n / 4) as f64 * self.at.gear_step); if x >= w - 4.0 { continue; } self.h.point(x, y); self.rest(0.32)?;
+            let mut l = self.near(x, area(x, y), &before)?; if l.is_empty() { self.rest(0.3)?; l = self.near(x, area(x, y), &before)?; } if l.is_empty() { empty += 1; continue; } (empty, any) = (0, true);
             let t = norm(&l[0].t); if !self.pages.iter().any(|p| p["kind"] == "buff" && title(p) == t) { self.page("buff", &l); } }
         let worn = ["amulet", "guard", "mask", "belt", "boots", "clogs", "hat", "helmet"]; if !self.pages.iter().any(|p| p["kind"] == "buff" && worn.iter().any(|k| title(p).contains(k))) { self.notes.push("I found no gear or amulets, neither in the top bar nor next to the hotbar.".into()); } Ok(())
     }

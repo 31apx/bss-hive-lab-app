@@ -23,7 +23,7 @@ The downloads have no paid certificate, so both systems ask before the first sta
 - **Progression Planner**: the exact steps from your hive to the new one.
 - **Comparison Lab** and **Research**: test hives in the same conditions, and match the model to your real honey.
 
-Everything runs on your computer. The app has no account, no ads and no tracking, and never uses the internet. It can read your account from the game's screen, only when you ask. Roblox does not allow every kind of automation, so using that is your own decision.
+Everything runs on your computer. The app has no account, no ads and no tracking. It uses the internet only when you press Update, to get a newer version from this page. It can read your account from the game's screen, only when you ask. Roblox does not allow every kind of automation, so using that is your own decision.
 
 ## Build it yourself
 

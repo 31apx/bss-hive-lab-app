@@ -1,5 +1,6 @@
-//! Updating in place, only when the person presses the button. It does not use the internet: it looks for a newer download in a few folders,
-//! checks that it was signed by the maker of this app, and swaps it in after the app has quit. If anything fails, the old version comes back.
+//! Updating in place, only when the person presses the button. It looks for a newer version on the app's public download page and in a few folders of
+//! this computer, checks that it was signed by the maker of this app, and swaps it in after the app has quit. If anything fails, the old version comes back.
+//! The download page is the only thing on the internet the app ever asks, and it is told nothing about the person.
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
 use std::{collections::BTreeMap, path::{Path, PathBuf}, process::{Command, Stdio}, sync::{atomic::{AtomicBool, AtomicU16, Ordering}, Mutex}, time::Duration};
@@ -17,9 +18,35 @@ fn number(v: &str) -> Option<Version> { let p: Vec<u32> = v.split('.').map(|x| i
 fn mine() -> Version { number(env!("CARGO_PKG_VERSION")).unwrap() }
 /// The version in a download's file name. Browsers add " (1)" to a second copy.
 fn named(n: &str, system: &str) -> Option<Version> { let (kind, end) = if system == "mac" { ("Mac", ".dmg") } else { ("Windows", ".zip") }; let (v, rest) = n.strip_prefix("BSS-Hive-Lab-")?.split_once('-')?; let rest = rest.strip_suffix(end)?.strip_prefix(kind)?; if rest.is_empty() || (rest.starts_with(" (") && rest.ends_with(')')) { number(v) } else { None } }
+/// Desktop and Downloads where Windows really keeps them: people move them to another drive, and OneDrive moves the Desktop.
+#[cfg(windows)] fn known() -> Vec<PathBuf> {
+    use std::os::windows::ffi::OsStringExt; #[repr(C)] struct Id(u32, u16, u16, [u8; 8]);
+    #[link(name = "shell32")] extern "system" { fn SHGetKnownFolderPath(id: *const Id, flags: u32, token: *mut std::ffi::c_void, out: *mut *mut u16) -> i32; } #[link(name = "ole32")] extern "system" { fn CoTaskMemFree(p: *mut std::ffi::c_void); }
+    [Id(0xB4BFCC3A, 0xDB2C, 0x424C, [0xB0, 0x29, 0x7F, 0xE9, 0x9A, 0x87, 0xC6, 0x41]), Id(0x374DE290, 0x123F, 0x4565, [0x91, 0x64, 0x39, 0xC4, 0x92, 0x5E, 0x46, 0x7B])].iter().filter_map(|id| unsafe { let mut p = std::ptr::null_mut(); let ok = SHGetKnownFolderPath(id, 0, std::ptr::null_mut(), &mut p) == 0 && !p.is_null(); let r = ok.then(|| { let n = (0..).take_while(|i| *p.add(*i) != 0).count(); PathBuf::from(std::ffi::OsString::from_wide(std::slice::from_raw_parts(p, n))) }); CoTaskMemFree(p.cast()); r }).collect()
+}
+#[cfg(not(windows))] fn known() -> Vec<PathBuf> { vec![] }
 fn folders() -> Vec<PathBuf> {
     if let Some(p) = std::env::var_os("HIVE_LAB_UPDATES") { return std::env::split_paths(&p).collect(); }
-    let mut v = vec![]; for (k, d) in [(if cfg!(windows) { "USERPROFILE" } else { "HOME" }, &["Desktop", "Downloads"][..]), ("OneDrive", &["Desktop"][..])] { if let Some(h) = std::env::var_os(k).filter(|h| !h.is_empty()) { for x in d { let p = PathBuf::from(&h).join(x); v.push(p.join(NAME)); v.push(p); } } } v
+    let mut v = vec![]; for (k, d) in [(if cfg!(windows) { "USERPROFILE" } else { "HOME" }, &["Desktop", "Downloads"][..]), ("OneDrive", &["Desktop"][..])] { if let Some(h) = std::env::var_os(k).filter(|h| !h.is_empty()) { for x in d { let p = PathBuf::from(&h).join(x); v.push(p.join(NAME)); v.push(p); } } } for p in known() { for x in [p.join(NAME), p] { if !v.contains(&x) { v.push(x); } } } v
+}
+/// The public download page. Tests put their own in its place, or none when they only name folders.
+fn page() -> Option<String> { match std::env::var("HIVE_LAB_RELEASES") { Ok(p) => Some(p).filter(|p| !p.is_empty()), Err(_) if std::env::var_os("HIVE_LAB_UPDATES").is_some() => None, Err(_) => Some("https://github.com/31apx/bss-hive-lab-app/releases".into()) } }
+/// The newest version the download page named when it was last asked.
+static WEB: Mutex<Option<Version>> = Mutex::new(None);
+/// Asks for one address with the curl that comes with macOS and Windows 10 or newer. Gives what it printed, or nothing when it failed.
+fn curl(address: &str, seconds: &str, more: &[&std::ffi::OsStr]) -> Option<String> {
+    let c = if cfg!(windows) { std::env::var_os("SystemRoot").map(PathBuf::from).unwrap_or_else(|| "C:\\Windows".into()).join("System32\\curl.exe") } else { "/usr/bin/curl".into() }; let only = if address.starts_with("http://127.0.0.1:") { "=http" } else { "=https" };
+    let go = |extra: &[&str]| hidden(Command::new(&c).args(["-q", "-s", "-f", "--proto", only, "--proto-redir", only, "--connect-timeout", "10", "--max-time", seconds]).args(extra).args(more).arg(address)).stdin(Stdio::null()).stderr(Stdio::null()).output().ok();
+    let mut o = go(&[])?; if cfg!(windows) && o.status.code() == Some(35) { o = go(&["--ssl-revoke-best-effort"])?; } // some networks block the server that says which certificates were withdrawn; the download itself is still checked by its signature
+    o.status.success().then(|| String::from_utf8_lossy(&o.stdout).trim().to_string())
+}
+/// `<page>/latest` leads to `<page>/tag/v1.2.3`.
+fn tagged(address: &str) -> Option<Version> { number(address.rsplit_once("/tag/v")?.1) }
+/// The newest published version. An error when the page could not be reached.
+fn online() -> R<Option<Version>> { let mut w = WEB.lock().unwrap(); *w = None; let Some(p) = page() else { return Ok(None) }; let o = |s: &'static str| std::ffi::OsStr::new(s); let r = curl(&format!("{p}/latest"), "20", &[o("-I"), o("-o"), o(if cfg!(windows) { "NUL" } else { "/dev/null" }), o("-w"), o("%{redirect_url}")]).ok_or("The download page could not be reached.")?; *w = tagged(&r); Ok(*w) }
+fn fetch(v: Version, to: &Path) -> R<()> {
+    let p = page().ok_or("There is no download page.")?; let v = text(v); let n = format!("BSS-Hive-Lab-{v}-{}", if cfg!(windows) { "Windows.zip" } else { "Mac.dmg" }); std::fs::create_dir_all(to.parent().unwrap()).map_err(|e| format!("There is no room for the update: {e}"))?; let o = std::ffi::OsStr::new;
+    curl(&format!("{p}/download/v{v}/{n}"), "600", &[o("-L"), o("--max-filesize"), o("104857600"), o("--speed-limit"), o("1000"), o("--speed-time"), o("30"), o("-o"), to.as_os_str()]).map(|_| ()).ok_or_else(|| "The new version could not be downloaded. Check your internet connection and try again.".into())
 }
 struct Found { version: Version, file: PathBuf }
 /// The newest download in these folders, and the folders the system did not let the app read.
@@ -39,8 +66,9 @@ fn obstacle() -> Option<String> {
 }
 fn text(v: Version) -> String { format!("{}.{}.{}", v.0, v.1, v.2) }
 pub fn look() -> Value {
-    let (f, blocked) = search(&folders(), SYSTEM); let f = f.filter(|f| f.version > mine());
-    json!({"version": env!("CARGO_PKG_VERSION"), "problem": obstacle(), "blocked": blocked, "found": f.map(|f| json!({"version": text(f.version), "folder": f.file.parent().and_then(|p| p.file_name()).map(|n| n.to_string_lossy().to_string())}))})
+    let (f, blocked) = search(&folders(), SYSTEM); let f = f.filter(|f| f.version > mine()); let problem = obstacle(); let web = if problem.is_none() { online() } else { Ok(None) }; let offline = web.is_err(); let web = web.ok().flatten().filter(|v| *v > mine() && f.as_ref().map(|f| *v > f.version).unwrap_or(true));
+    let found = match (web, f) { (Some(v), _) => Some(json!({"version": text(v), "online": true})), (None, Some(f)) => Some(json!({"version": text(f.version), "folder": f.file.parent().and_then(|p| p.file_name()).map(|n| n.to_string_lossy().to_string())})), _ => None };
+    json!({"version": env!("CARGO_PKG_VERSION"), "problem": problem, "blocked": blocked, "offline": offline, "found": found})
 }
 #[derive(Debug)] struct Info { version: Version, notes: String, files: BTreeMap<String, String> }
 fn unhex(s: &str) -> Option<Vec<u8>> { if s.len() % 2 != 0 || !s.is_ascii() { return None; } (0..s.len() / 2).map(|i| u8::from_str_radix(&s[2 * i..2 * i + 2], 16).ok()).collect() }
@@ -64,7 +92,7 @@ fn hidden(c: &mut Command) -> &mut Command { #[cfg(windows)] { use std::os::wind
 fn unpack(file: &Path, dir: &Path, key: &str) -> R<(PathBuf, Info)> {
     let new = dir.join("new"); let _ = std::fs::remove_dir_all(&new); std::fs::create_dir_all(&new).map_err(|e| format!("There is no room for the update: {e}"))?;
     let (app, raw) = if cfg!(windows) {
-        let tar = std::env::var_os("SystemRoot").map(PathBuf::from).unwrap_or_else(|| "C:\\Windows".into()).join("System32\\tar.exe"); run(hidden(Command::new(tar).arg("-xf").arg(file).arg("-C").arg(&new)), "The download could not be unzipped.")?; let a = new.join(NAME); let r = std::fs::read(a.join("update.json")); (a, r)
+        let tar = std::env::var_os("SystemRoot").map(PathBuf::from).unwrap_or_else(|| "C:\\Windows".into()).join("System32\\tar.exe"); let zip = dir.join("take.zip"); std::fs::copy(file, &zip).map_err(|e| format!("The download could not be read: {e}"))?; run(hidden(Command::new(tar).args(["-xf", "..\\take.zip"]).current_dir(&new)), "The download could not be unzipped.")?; let _ = std::fs::remove_file(&zip); /* tar gets no folder names, because it cannot open some with letters of another language */ let a = new.join(NAME); let r = std::fs::read(a.join("update.json")); (a, r)
     } else {
         let (disk, a) = (dir.join("disk"), new.join(APP)); std::fs::create_dir_all(&disk).map_err(|e| e.to_string())?; run(Command::new("/usr/bin/hdiutil").args(["attach", "-quiet", "-nobrowse", "-noautoopen", "-readonly", "-mountpoint"]).arg(&disk).arg(file), "The download could not be opened.")?;
         let r = std::fs::read(disk.join(".update.json")); let c = if r.is_ok() { run(Command::new("/usr/bin/ditto").arg("--noqtn").arg(disk.join(APP)).arg(&a), "The new version could not be copied.") } else { Ok(()) }; let _ = run(Command::new("/usr/bin/hdiutil").args(["detach", "-quiet", "-force"]).arg(&disk), ""); c?; (a, r)
@@ -75,8 +103,10 @@ fn unpack(file: &Path, dir: &Path, key: &str) -> R<(PathBuf, Info)> {
 pub fn install(user: &Path, chosen: bool) -> R<Value> {
     let Ok(_one) = ONE.try_lock() else { return Err("An update is already running.".into()) }; if LEAVE.load(Ordering::SeqCst) { return Err("An update is already running.".into()); }
     if let Some(p) = obstacle() { return Err(p); } let target = installed().unwrap(); let dir = user.join("update");
-    let file = if chosen { picked(user) } else { search(&folders(), SYSTEM).0.filter(|f| f.version > mine()).ok_or("The new version is no longer there.")?.file };
-    let (app, i) = unpack(&file, &dir, KEY).map_err(|e| { let _ = std::fs::remove_dir_all(&dir); e })?; let _ = std::fs::remove_file(picked(user)); if i.version <= mine() { let _ = std::fs::remove_dir_all(&dir); return Err(format!("That file is version {}. You already have {}.", text(i.version), text(mine()))); }
+    let web = dir.join(if cfg!(windows) { "web.zip" } else { "web.dmg" }); let file = if chosen { picked(user) } else {
+        let here = search(&folders(), SYSTEM).0.filter(|f| f.version > mine()); let v = WEB.lock().unwrap().filter(|v| *v > mine() && here.as_ref().map(|f| *v > f.version).unwrap_or(true));
+        match (v.map(|v| fetch(v, &web)), here) { (Some(Ok(())), _) => web.clone(), (_, Some(f)) => f.file, (Some(Err(e)), None) => { let _ = std::fs::remove_dir_all(&dir); return Err(e); } (None, None) => return Err("The new version is no longer there.".into()) } };
+    let (app, i) = unpack(&file, &dir, KEY).map_err(|e| { let _ = std::fs::remove_dir_all(&dir); e })?; let _ = std::fs::remove_file(picked(user)); let _ = std::fs::remove_file(&web); if i.version <= mine() { let _ = std::fs::remove_dir_all(&dir); return Err(format!("That file is version {}. You already have {}.", text(i.version), text(mine()))); }
     let _ = std::fs::remove_file(dir.join("result.json")); let mut c = Command::new(if cfg!(windows) { app.join(EXE) } else { app.join("Contents/MacOS/hive-lab") });
     #[cfg(unix)] let (shell, c) = { use std::os::unix::process::CommandExt; (std::os::unix::process::parent_id(), c.process_group(0)) }; #[cfg(not(unix))] let (shell, c) = (0u32, hidden(&mut c));
     c.arg("finish-update").arg(&target).arg(shell.to_string()).arg(PORT.load(Ordering::SeqCst).to_string()).current_dir(user).stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null()).spawn().map_err(|e| format!("The update could not be started: {e}"))?;
@@ -105,7 +135,7 @@ pub fn finish(a: &[String], user: &Path) -> R<()> {
         swap(&pairs).err().map(|e| if e.kind() == std::io::ErrorKind::PermissionDenied { "The system did not let the app replace itself. Install the new version by hand this time: open the download and drag it into Applications.".to_string() } else { format!("The new version could not be put in place: {e}") })
     };
     let d = user.join("update"); let _ = std::fs::create_dir_all(&d).and_then(|_| std::fs::write(d.join("result.json"), json!({"version": env!("CARGO_PKG_VERSION"), "error": error}).to_string())); if n > 150 { return Ok(()); }
-    let r = if cfg!(windows) { hidden(&mut Command::new(target.join(EXE))).current_dir(&target).spawn().map(|_| ()) } else { let mut c = Command::new("/usr/bin/open"); for k in ["HIVE_LAB_USER", "HIVE_LAB_UPDATES"] { if let Ok(v) = std::env::var(k) { c.arg("--env").arg(format!("{k}={v}")); } } c.arg(&target).status().map(|_| ()) }; r.map_err(|e| e.to_string())
+    let r = if cfg!(windows) { hidden(&mut Command::new(target.join(EXE))).current_dir(&target).spawn().map(|_| ()) } else { let mut c = Command::new("/usr/bin/open"); for k in ["HIVE_LAB_USER", "HIVE_LAB_UPDATES", "HIVE_LAB_RELEASES"] { if let Ok(v) = std::env::var(k) { c.arg("--env").arg(format!("{k}={v}")); } } c.arg(&target).status().map(|_| ()) }; r.map_err(|e| e.to_string())
 }
 /// What the last update did, told once. Also clears its files away.
 pub fn result(user: &Path) -> Value { let d = user.join("update"); let v = std::fs::read(d.join("result.json")).ok().and_then(|b| serde_json::from_slice::<Value>(&b).ok()); if v.is_some() { let _ = std::fs::remove_file(d.join("result.json")); std::thread::spawn(move || for _ in 0..20 { if std::fs::remove_dir_all(&d).is_ok() || !d.exists() { break; } std::thread::sleep(Duration::from_millis(500)); }); } v.unwrap_or(Value::Null) }
@@ -121,6 +151,8 @@ pub fn result(user: &Path) -> Value { let d = user.join("update"); let v = std::
     fn dir(n: &str) -> PathBuf { let d = std::env::temp_dir().join(format!("hive-lab-update-{}-{n}", std::process::id())); let _ = fs::remove_dir_all(&d); fs::create_dir_all(&d).unwrap(); d }
     fn put(d: &Path, n: &str, t: &str) { let p = d.join(n); fs::create_dir_all(p.parent().unwrap()).unwrap(); fs::write(p, t).unwrap(); }
     #[test] fn file_names_are_understood() { assert_eq!(named("BSS-Hive-Lab-1.10.2-Mac.dmg", "mac"), Some((1, 10, 2))); assert_eq!(named("BSS-Hive-Lab-1.2.0-Mac (1).dmg", "mac"), Some((1, 2, 0))); assert_eq!(named("BSS-Hive-Lab-1.2.0-Windows.zip", "windows"), Some((1, 2, 0))); for bad in ["BSS-Hive-Lab-1.2.0-Windows.zip", "BSS-Hive-Lab-1.2-Mac.dmg", "BSS-Hive-Lab-1.2.x-Mac.dmg", "BSS-Hive-Lab-1.2.0-Mac.dmg.crdownload", "BSS-Hive-Lab-1.2.0-Macaroni.dmg", "other.dmg", ""] { assert_eq!(named(bad, "mac"), None, "{bad}"); } }
+    #[test] fn the_download_page_names_its_newest_version() { assert_eq!(tagged("https://github.com/x/y/releases/tag/v1.10.2"), Some((1, 10, 2))); for bad in ["", "https://github.com/x/y/releases", "https://github.com/x/y/releases/tag/v1.10", "https://github.com/x/y/releases/tag/v1.2.3/../x", "https://github.com/x/y/releases/tag/old-1.6.0"] { assert_eq!(tagged(bad), None, "{bad}"); } }
+    #[test] fn a_page_that_is_not_there_is_no_disaster() { assert_eq!(curl("http://127.0.0.1:9/latest", "5", &[]), None); assert_eq!(curl("file:///etc/hosts", "5", &[]), None); }
     #[test] fn the_newest_download_wins() { let (a, b) = (dir("s1"), dir("s2")); put(&a, "BSS-Hive-Lab-1.9.0-Mac.dmg", ""); put(&b, "BSS-Hive-Lab-1.10.0-Mac.dmg", ""); put(&b, "BSS-Hive-Lab-9.0.0-Windows.zip", ""); fs::create_dir(b.join("BSS-Hive-Lab-8.0.0-Mac.dmg")).unwrap(); let (f, x) = search(&[a.clone(), b.clone(), a.join("missing")], "mac"); assert_eq!(f.unwrap().version, (1, 10, 0)); assert!(x.is_empty()); for d in [a, b] { fs::remove_dir_all(d).unwrap(); } }
     #[test] fn only_signed_and_unchanged_files_are_accepted() {
         let k = ed25519_compact::KeyPair::from_seed(ed25519_compact::Seed::new([7; 32])); let key = hex(&*k.pk); let a = dir("sig"); put(&a, "x/one", "1"); put(&a, "two", "2"); let d = json!({"app": "bss-hive-lab", "system": SYSTEM, "version": "3.0.1", "notes": "n", "files": prints(&a).unwrap()}).to_string();
